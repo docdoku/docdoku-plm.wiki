@@ -45,7 +45,6 @@ Then create the MySQL user for the DocDoku application:
 
 Of course, you may specify a better password or change `localhost` to the hostname of the glassfish server if it's not installed on the same machine than MySQL.
 
-----
 
 ## Glassfish Configuration
 
@@ -66,14 +65,20 @@ On the next screen, check the "Connection Validation" and "Allow Non Component C
     user = docdoku_dbuser
     password = {db password}
 
+Note that, depending on the MySQL Driver version, you may have a long list of parameters. Delete them all, and type only the four ones above. If, for some reasons, you prefer to keep all these parameters, check that the url parameter is valid for JEE conventions.
 
-Save and check your configuration by clicking on "Ping". 
+Note also that default MySQL port is 3306, but you may have another configuration (typically 8889 with MAMP in macOS). You may so need to add the port configuration : 
 
-Go under "Resources> JDBC> JDBC Resources" and create the jdbc resource associated with the "DocDokuPool", enter "jdbc/docdokuPU" as the JNDI name. 
+    port = 8889
+
+Finally, save and check your configuration by clicking on "Ping". 
+
+Go under "**Resources> JDBC> JDBC Resources**" and create the jdbc resource associated with the "DocDokuPool", enter "**jdbc/docdokuPU**" as the JNDI name. 
 
 ###Mail
 
-On "Resources> JavaMail Sessions", add a mail session with "mail/docdokuSMTP" for the JNDI name, and puts "serveur" in défault server, and noreplay in "Sender address by default". Save your configuration by clicking on "Validate".
+On "Resources> JavaMail Sessions", add a mail session with "mail/docdokuSMTP" for the JNDI name, and put your mail configuration. Save your configuration by clicking on "Validate".
+This is not mandatory for start working with Docdoku.
  
 ###Security
 
