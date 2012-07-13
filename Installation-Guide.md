@@ -58,7 +58,7 @@ Then start the glassfish server and log into the admin console (**http://localho
 
 Configure the jdbc connection pool. Go under "**Resources> JDBC> Connection Pools**" and click on "**New**". Create your connection pool, you can name it "DocDokuPool", for the resource type select "**javax.sql.ConnectionPoolDataSource**", for the Driver Provider Database select "**MySQL**", then click "Next".
 
-On the next screen, check the "Connection Validation" and "Allow Non Component Callers" options. For the "Transaction Isolation" choose "repeatable-read". Fill now the parameters like that:
+Fill now the parameters like that:
 
     databaseName = docdoku
     serverName = localhost
@@ -71,9 +71,9 @@ Note also that default MySQL port is 3306, but you may have another configuratio
 
     port = 8889
 
-Finally, save and check your configuration by clicking on "Ping". 
+Finally, save and check your configuration by clicking on "**Ping**". 
 
-Go under "**Resources> JDBC> JDBC Resources**" and create the jdbc resource associated with the "DocDokuPool", enter "**jdbc/docdokuPU**" as the JNDI name. 
+Go under "**Resources> JDBC> JDBC Resources**" and create the jdbc resource associated with the "**DocDokuPool**", enter "**jdbc/docdokuPU**" as the JNDI name. 
 
 ###Mail
 
@@ -82,7 +82,7 @@ This is not mandatory for start working with Docdoku.
  
 ###Security
 
-Now, we need to create a security realm in "**Configuration> server-config >Security > Realms**". We name it "docdokuRealm", its type should be "com.sun.enterprise.security.auth.realm.jdbc.JDBCRealm" with the following name/value parameters:
+Now, we need to create a security realm in "**Configuration> server-config >Security > Realms**". We name it "docdokuRealm", its type should be "**com.sun.enterprise.security.auth.realm.jdbc.JDBCRealm**" with the following name/value parameters:
 
 
     jaas-context docdokuRealm
