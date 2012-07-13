@@ -10,8 +10,8 @@ To run **DocDoku**, you need a **JEE 6 Application Server** and a database syste
 
 ### Glassfish
 
-Because DocDoku DMS need a Java EE 6 server you should download Glassfish version 3.1 at least.
-[http://glassfish.java.net/public/downloadsindex.html]
+Because DocDoku DMS need a Java EE 6 server you should download [Glassfish](http://glassfish.java.net/public/downloadsindex.html) version 3.1 at least.
+
 
 ### MySQL
 
@@ -19,9 +19,7 @@ To download MySQL version 5 just follow this [http://dev.mysql.com/downloads/mys
 
 ### OpenOffice
 
-To be able to generate PDF files, we need to install OpenOffice version 3. To download this software, we go [http://www.openoffice.org there].
-On Linux system, OpenOffice is provided as a regular package, for example on debian based distrib you can just enter:
-_sudo apt-get install openoffice.org_
+To be able to generate PDF files, we need to [download](http://www.openoffice.org) and install OpenOffice version 3. On Linux system, OpenOffice is provided as a regular package, for example on debian based distrib you can just enter : `sudo apt-get install openoffice.org`
 
 However, check carefully that it's version 3 that can be found on the repository.
 
@@ -30,7 +28,7 @@ However, check carefully that it's version 3 that can be found on the repository
 SWFTools is also needed (to generate the document flash viewer). A Windows and Linux version are downloadable at [http://www.swftools.org/ address].
 On Linux, this piece of software can be simply installed with sudo apt-get install SWFTools.
 Be aware that the swftools package may have moved to the partner repository.
-Thus, we should add this line "deb http://archive.canonical.com/ubuntu lucid partner " to the /etc/apt/sources.list file.
+Thus, we should add this line `deb http://archive.canonical.com/ubuntu lucid partner` to the **/etc/apt/sources.list** file.
 
 
 ## MySQL Configuration
@@ -40,24 +38,21 @@ Edit your mysql configuration file (my.cnf) and check that you have:
 default-storage-engine=INNODB#skip-networking must be commented. 
 
 Log into MySQL to create the docdoku database with the following command:
-
-_CREATE DATABASE docdoku;_ 
+`CREATE DATABASE docdoku;`
 
 Then create the MySQL user for the DocDoku application: 
+`GRANT ALL PRIVILEGES ON docdoku.`*` TO 'docdoku_dbuser'@'localhost' IDENTIFIED BY 'password';`
 
-_GRANT ALL PRIVILEGES ON docdoku.`*` TO 'docdoku_dbuser'@'localhost' IDENTIFIED BY 'password';_
-
-Of course, you may specify a better password or change 'localhost' to the hostname of the glassfish server if it's not installed on the same machine than MySQL.
+Of course, you may specify a better password or change `localhost` to the hostname of the glassfish server if it's not installed on the same machine than MySQL.
 
 ----
 
 ## Glassfish Configuration
 
-Edit the "{glassfish install dir}/domains/domain1/config/login.conf" file and add the line below at the end :
+Edit the **{glassfish install dir}/domains/domain1/config/login.conf** file and add the line below at the end :
+` docdokuRealm {         com.sun.enterprise.security.auth.login.JDBCLoginModule required;   }; `
 
- docdokuRealm {         com.sun.enterprise.security.auth.login.JDBCLoginModule required;   }; 
-
-Then start the glassfish server and log into the admin console (http://localhost:4848/).
+Then start the glassfish server and log into the admin console (**http://localhost:4848**/).
 
  
 ## JDBC
@@ -76,47 +71,46 @@ Save and check your configuration by clicking on "Ping".
 
 Go under "Resources> JDBC> JDBC Resources" and create the jdbc resource associated with the "DocDokuPool", enter "jdbc/docdokuPU" as the JNDI name. 
 
-===Mail===
+###Mail
 
 On "Resources> JavaMail Sessions", add a mail session with "mail/docdokuSMTP" for the JNDI name, and puts "serveur" in défault server, and noreplay in "Sender address by default". Save your configuration by clicking on "Validate".
  
-===Security===
+###Security
 
 Now, we need to create a security realm in "Configuration> Server configuration>domaines". We name it "docdokuRealm", its type should be "com.sun.enterprise.security.auth.realm.jdbc.JDBCRealm" with the following name/value parameters:
 
-{{{
-jaas-context docdokuRealm
-digest-algorithm MD5
-group-name-column GROUPNAME
-group-table USERGROUPMAPPING
-user-table CREDENTIAL
-user-name-column LOGIN
-datasource-jndi jdbc/docdokuPU
-password-column PASSWORD
-}}}
+
+    jaas-context docdokuRealm
+    digest-algorithm MD5
+    group-name-column GROUPNAME
+    group-table USERGROUPMAPPING
+    user-table CREDENTIAL
+    user-name-column LOGIN
+    datasource-jndi jdbc/docdokuPU
+    password-column PASSWORD
+
 
 Depending on the glassfish distribution you're using, the parameters may appear as follow:
 
-{{{
-JAAS context = docdokuRealm
-JNDI = jdbc/docdokuPU
-User Table = CREDENTIAL
-User Name Column = LOGIN 
-Password Column = PASSWORD
-Group Table = USERGROUPMAPPING 
-Group Name Column = GROUPNAME 
-Digest Algorithm = md5
-}}}
 
-Caution: Sometimes, there's a bug that prevents glassfish to keep those settings. In this case, edit the xml file located in {{{glassfish_home/domains/domains1/domain.xml}}} and then in section {{{<auth-realm classname="com.sun.enterprise.security.auth.realm.jdbc.JDBCRealm" name="docdokuRealm">}}}, add:
+    JAAS context = docdokuRealm
+    JNDI = jdbc/docdokuPU
+    User Table = CREDENTIAL
+    User Name Column = LOGIN 
+    Password Column = PASSWORD
+    Group Table = USERGROUPMAPPING 
+    Group Name Column = GROUPNAME 
+    Digest Algorithm = md5
 
-{{{
-<property name="user-name-column" value="LOGIN"/>
-<property name="digest-algorithm" value="MD5"/>
-<property name="password-column" value="PASSWORD"/>
-<property name="group-name-column" value="GROUPNAME"/>
-<property name="datasource-jndi" value="jdbc/docdokuPU"/>
-<property name="user-table" value="CREDENTIAL"/>
-<property name="group-table" value="USERGROUPMAPPING"/>
-<property name="jaas-context" value="jdbcRealm"/> 
-}}}
+
+Caution: Sometimes, there's a bug that prevents glassfish to keep those settings. In this case, edit the xml file located in **glassfish_home/domains/domains1/domain.xml** and then in section `<auth-realm classname="com.sun.enterprise.security.auth.realm.jdbc.JDBCRealm" name="docdokuRealm">`, add:
+
+
+    <property name="user-name-column" value="LOGIN"/>
+    <property name="digest-algorithm" value="MD5"/>
+    <property name="password-column" value="PASSWORD"/>
+    <property name="group-name-column" value="GROUPNAME"/>
+    <property name="datasource-jndi" value="jdbc/docdokuPU"/>
+    <property name="user-table" value="CREDENTIAL"/>
+    <property name="group-table" value="USERGROUPMAPPING"/>
+    <property name="jaas-context" value="jdbcRealm"/> 
