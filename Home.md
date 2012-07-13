@@ -2,7 +2,7 @@
 
 ## What is Docdoku PLM ?
 
-Docdoku PLM is an high end Open Source PLM solution.
+Docdoku PLM is a high end Open Source PLM solution.
 
 ## What does DocDoku PLM offers ?
 
