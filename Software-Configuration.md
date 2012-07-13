@@ -66,8 +66,7 @@ the parameters to set are:
 
 Here below an extract of the web.xml:
 
-{{{
-...
+    ...
     <servlet>
         <servlet-name>UploadDownloadServlet</servlet-name>
         <servlet-class>com.docdoku.server.http.UploadDownloadServlet</servlet-class>
@@ -84,8 +83,7 @@ Here below an extract of the web.xml:
             <param-value>8100</param-value>
         </init-param>
     </servlet>
-...
-}}}
+    ...
 
 the parameters to set are:
 
@@ -95,7 +93,7 @@ the parameters to set are:
 
 *OO_PORT*: the port on which OpenOffice will accept requests. "8100", the default port, should be fine.
 ----
-==Deployment==
+##Deployment
 
 To deploy the modified DocDoku.ear, we have to start the glassfish server and log into the admin console (http://localhost:4848/).
 Then click on "Applications> Enterprise Applications> Deploy", browse your local drive to select the "DocDoku.ear" file and upload it to the server.
