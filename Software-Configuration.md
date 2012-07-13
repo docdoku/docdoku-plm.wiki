@@ -1,8 +1,6 @@
-#summary DocDoku Software installation and configuration (after the environment has been setup).
+# Introduction #
 
-=Introduction=
-
-Once the prerequisite softwares have been installed, it's time to deploy this application itself. This part is explained in this page.
+Once the prerequisite software have been [installed](https://github.com/docdoku/docdoku-plm/wiki/Installation-Guide), it's time to deploy this application itself. This part is explained in this page.
 
 The configuration of the application is made by editing two files *ejb-jar.xml* and *web.xml*. Theses files are located inside the DocDoku.ear under the path "DocDoku-ejb.jar/META-INF/ejb-jar.xml" and "DocDoku-war.war/WEB-INF/web.xml".
 
