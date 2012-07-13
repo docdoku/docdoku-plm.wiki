@@ -1,5 +1,5 @@
-![Docdoku PLM](http://plm.docdoku.com/wp-content/themes/docdokuplm/images/logo-DocDokuPLM.png)
-# Welcome to the Docdoku PLM project.
+<h1><img src = "http://plm.docdoku.com/wp-content/themes/docdokuplm/images/logo-DocDokuPLM.png" />
+ Welcome to the Docdoku PLM project</h1>
 
 ## What is Docdoku PLM ?
 
