@@ -57,7 +57,7 @@ Then start the glassfish server and log into the admin console (**http://localho
  
 ## JDBC
 
-Configure the jdbc connection pool. Go under "Resources> JDBC> Connection Pools" and click on "New". Create your connection pool, you can name it "DocDokuPool", for the resource type select "javax.sql.ConnectionPoolDataSource", for the Driver Provider Database select "Mysql", then click "Next".
+Configure the jdbc connection pool. Go under "**Resources> JDBC> Connection Pools**" and click on "**New**". Create your connection pool, you can name it "DocDokuPool", for the resource type select "**javax.sql.ConnectionPoolDataSource**", for the Driver Provider Database select "**MySQL**", then click "Next".
 
 On the next screen, check the "Connection Validation" and "Allow Non Component Callers" options. For the "Transaction Isolation" choose "repeatable-read". Fill now the parameters like that:
 
