@@ -6,12 +6,13 @@ Once the prerequisite software have been [installed](https://github.com/docdoku/
 To build the project you need Maven:
 
     mvn install 
----
+
+##Configuration
 The configuration of the application is made by editing two files *ejb-jar.xml* and *web.xml*. Theses files are located inside the docdoku-server-ear.ear under the path "docdoku-server-ejb.jar/META-INF/ejb-jar.xml" and "docdoku-server-web.war/WEB-INF/web.xml".
 
 To modify theses two files, you can either extract the docdoku-server-ear.ear file (with the jar command), make the modifications and then recreate the archive file or perform the modifications directly inside the ear file. A tool like [http://www.7-zip.org 7-zip] on Windows is able to do that.
  
-##ejb-jar.xml
+###ejb-jar.xml
 
 Here below an extract of the ejb-jar.xml:
 
@@ -67,7 +68,7 @@ the parameters to set are:
 
 *codebase*: this is the url on which the application is accessible.
 ----
-##web.xml
+###web.xml
 
 Here below an extract of the web.xml:
 
