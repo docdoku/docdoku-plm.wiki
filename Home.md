@@ -1,4 +1,5 @@
-# ![Docdoku PLM](http://plm.docdoku.com/wp-content/themes/docdokuplm/images/logo-DocDokuPLM.png) Welcome to the Docdoku PLM project.
+![Docdoku PLM](http://plm.docdoku.com/wp-content/themes/docdokuplm/images/logo-DocDokuPLM.png)
+# Welcome to the Docdoku PLM project.
 
 ## What is Docdoku PLM ?
 
