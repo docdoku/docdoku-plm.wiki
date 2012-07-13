@@ -20,7 +20,7 @@ The Project is lead by the DocDoku team and is part of the [OW2 Consortium](http
 
 ## Setting Up
 
-You have a full description of the [Installation Guide](https://github.com/docdoku/docdoku-plm/wiki)
+You have a full description of the [Installation Guide](https://github.com/docdoku/docdoku-plm/wiki/Installation-Guide)
 
 ## Coding 
 
