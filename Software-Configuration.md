@@ -10,7 +10,7 @@ To modify theses two files, you can either extract the docdoku-server-ear.ear fi
 
 Here below an extract of the ejb-jar.xml:
 
-...
+    ...
     <session>
         <ejb-name>CommandBean</ejb-name>
         <env-entry>
@@ -52,7 +52,7 @@ Here below an extract of the ejb-jar.xml:
             <env-entry-value>/var/lib/docdoku/index</env-entry-value>
         </env-entry>
     </message-driven>
-...
+    ...
 
 the parameters to set are:
 
