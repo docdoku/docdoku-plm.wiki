@@ -4,18 +4,18 @@ This page covers the installation and configuration of the softwares required to
 
 ## Prerequisite Softwares
 
-To run DocDoku, you need a JEE 1.6 application server and a database system.
+To run **DocDoku**, you need a **JEE 6 Application Server** and a database system.
 
-Glassfish and mysql are our preferable choices but any 1.6 JEE compliant server works as well as SQLServer or Oracle for the RDMS part.
+**Glassfish 3.1 ** and **MySQL 5.5 ** are our preferable choices but any JEE 6 compliant server works as well as SQLServer or Oracle for the RDMS part.
 
 ### Glassfish
 
-Because DocDoku DMS need a Java EE 6 server you should download Glassfish version 3 at least.
+Because DocDoku DMS need a Java EE 6 server you should download Glassfish version 3.1 at least.
 [http://glassfish.java.net/public/downloadsindex.html]
 
 ### MySQL
 
-To download MySQL version 5 just follow this [http://dev.mysql.com/downloads/mysql/ link]. Don't forget to copy a version of the jdbc driver into "{glassfish install dir}/lib" folder.
+To download MySQL version 5 just follow this [http://dev.mysql.com/downloads/mysql/ link]. Don't forget to copy a version of the [JDBC driver](http://www.mysql.fr/downloads/connector/j/) into "{glassfish install dir}/domains/domain1/lib" folder.
 
 ### OpenOffice
 
@@ -32,7 +32,6 @@ On Linux, this piece of software can be simply installed with sudo apt-get insta
 Be aware that the swftools package may have moved to the partner repository.
 Thus, we should add this line "deb http://archive.canonical.com/ubuntu lucid partner " to the /etc/apt/sources.list file.
 
-----
 
 ## MySQL Configuration
 
