@@ -82,7 +82,7 @@ This is not mandatory for start working with Docdoku.
  
 ###Security
 
-Now, we need to create a security realm in "Configuration> Server configuration>domaines". We name it "docdokuRealm", its type should be "com.sun.enterprise.security.auth.realm.jdbc.JDBCRealm" with the following name/value parameters:
+Now, we need to create a security realm in "**Configuration> server-config >Security > Realms**". We name it "docdokuRealm", its type should be "com.sun.enterprise.security.auth.realm.jdbc.JDBCRealm" with the following name/value parameters:
 
 
     jaas-context docdokuRealm
