@@ -73,22 +73,22 @@ the parameters to set are:
 Here below an extract of the web.xml:
 
     ...
-    <servlet>
-        <servlet-name>UploadDownloadServlet</servlet-name>
-        <servlet-class>com.docdoku.server.http.UploadDownloadServlet</servlet-class>
-        <init-param>
-            <param-name>PDF2SWF_HOME</param-name>
-            <param-value>/usr/bin</param-value>
-        </init-param>
-        <init-param>
-            <param-name>OO_HOME</param-name>
-            <param-value>/usr/lib/openoffice</param-value>
-        </init-param>
-        <init-param>
-            <param-name>OO_PORT</param-name>
-            <param-value>8100</param-value>
-        </init-param>
-    </servlet>
+    <context-param>
+        <param-name>PDF2SWF_HOME</param-name>
+        <!--<param-value>/usr/local/bin</param-value>-->
+        <!--<param-value>C:\tools\SWFTools</param-value>-->
+        <param-value>/usr/bin</param-value>
+    <context-param>
+    <context-param>
+        <param-name>OO_HOME</param-name>
+        <!--<param-value>C:\Program Files\OpenOffice.org 3</param-value>-->
+        <param-value>/usr/lib/openoffice</param-value>
+        <!--<param-value>/opt/openoffice.org3</param-value>-->
+    <context-param>
+    <context-param>
+        <param-name>OO_PORT</param-name>
+        <param-value>8100</param-value>
+    <context-param>  
     ...
 
 the parameters to set are:
