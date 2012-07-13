@@ -6,17 +6,17 @@ Docdoku PLM is a high end Open Source PLM solution.
 
 ## What does DocDoku PLM offers ?
 
-* Document Management : Version control, workflows, templates, links
-* Product Structure : search and filters inside the structure
-* Product Configuration : effectivities, alternatives and substitute management
-* Bill of Materials : list all materials in your product
-* Process Management : define workflows and manage tasks
-* Change Management : Track modifications
-* Data Visualization : Use you browser (WebGL, WebRTC) or viewers (Word, PDF, CAD ...)
+* Document Management: Version control, workflows, templates, links
+* Product Structure: Search and filters the product structure
+* Product Configuration: Manage effectivities, alternatives and substitutes
+* Bill of Materials: List all raw materials of your product
+* Process Management: Define workflows and manage tasks
+* Change Management: Track modifications
+* Data Visualization: Use you browser to explore your structures (WebGL), exchange with your colleagues or display your documents (Word, PDF, CAD ...)
 
 ## Project support
 
-The Project is lead by the DocDoku team (6 committers) and is part of the [OW2 Consortium](http://ow2.org/)
+The Project is lead by the DocDoku team and is part of the [OW2 Consortium](http://ow2.org/)
 
 ## Setting Up
 
