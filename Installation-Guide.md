@@ -35,7 +35,8 @@ Thus, we should add this line `deb http://archive.canonical.com/ubuntu lucid par
 
 Edit your mysql configuration file (my.cnf) and check that you have:
 
-default-storage-engine=INNODB#skip-networking must be commented. 
+default-storage-engine=INNODB
+#skip-networking must be commented. 
 
 Log into MySQL to create the docdoku database with the following command:
 `CREATE DATABASE docdoku;`
