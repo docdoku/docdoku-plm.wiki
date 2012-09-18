@@ -10,15 +10,19 @@ Among them, we guarantee DocDokuPLM can run optimally on the following operating
 * Debian (from version 6)
 * Red Hat Enterprise Linux (version 6 and superior)
 * CentOS  (version 6 and superior)
-* Windows (from Server 2003)
+* Microsoft Windows (from Server 2003)
 * Solaris (from version 10)
 * Mac OS (from version 10.6)
 
 ## Database
 
-As an enterprise application, our software requires a RDMS (Relational Database Management System) system. As we access and store data through an ORM (Object-Relational Mapping) framework - actually a JPA (Java Persistence Api) 2.0 engine - we're quite flexible on the choice of the database server.
+As an enterprise application, our software requires a RDMS (Relational Database Management System) system. As we access and store data through an ORM (Object-Relational Mapping) framework - actually a JPA (Java Persistence Api) 2.0 engine - we're quite flexible on the choice of the database server. We support the software listed below:
+
+* PostgreSQL (starting at version 8.3)
+* MySQL (5.1 and above)
+* Oracle Database (9i and superior)
+* Microsoft SQL Server (from version 2000)
 
 # Client Side Technologies
-
 
 
