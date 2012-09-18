@@ -34,10 +34,11 @@ As an enterprise application, our software requires a RDMS (Relational Database 
 
 # Client Side Technologies
 
-The client front-end relies on standard web technologies, so only a internet browser is needed to use DocDokuPLM. However because we make an intensive use of HTML5 features a modern browser is required, like these:
+The client front-end relies on standard web technologies, so only a internet browser is needed to use DocDokuPLM. Because we make an intensive use of HTML5 features a modern browser is required, like these ones:
 
-* Google Chrome
-* Mozilla Firefox
-* Apple Safari
-* Opera
+* **Google Chrome** (starting at version 21)
+* Mozilla Firefox (from version 15)
+* Apple Safari (from version 6)
+* Opera browser (version 12 and superior)
 
+However, because some APIs we used are under draft specification, we can only insure the application behaves as expected on Google Chrome. In the near futur, we hope we could recommend Microsoft Internet 10 which is still under development. 
