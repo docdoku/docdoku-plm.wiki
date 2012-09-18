@@ -1,6 +1,6 @@
 # Introduction #
 
-Once the prerequisite software have been [installed](https://github.com/docdoku/docdoku-plm/wiki/Installation-Guide), it's time to deploy this application itself. This part is explained in this page.
+Once the prerequisite software have been [installed](Installation-Guide), it's time to deploy this application itself. This part is explained in this page.
 
 ##Build
 To build the project you need Maven:
