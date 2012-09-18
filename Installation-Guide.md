@@ -1,6 +1,6 @@
 # Introduction #
 
-This page covers the installation and configuration of the software required to run the DocDoku application. After that, you could jump to the [configuration page](wiki/Software-Configuration).
+This page covers the installation and configuration of the software required to run the DocDoku application. After that, you could jump to the [configuration page](Software-Configuration).
 
 ## Prerequisite Softwares
 
