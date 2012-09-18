@@ -34,4 +34,10 @@ As an enterprise application, our software requires a RDMS (Relational Database 
 
 # Client Side Technologies
 
-The client front-end rely only on standard web technologies, so only a web browser is needed to use DocDokuPLM. However because we make an intensive use of HTML5 features. As a consequence, 
+The client front-end relies on standard web technologies, so only a internet browser is needed to use DocDokuPLM. However because we make an intensive use of HTML5 features a modern browser is required, like these:
+
+* Google Chrome
+* Mozilla Firefox
+* Apple Safari
+* Opera
+
