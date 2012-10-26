@@ -12,6 +12,8 @@ The configuration of the application is made by editing two files *ejb-jar.xml* 
 
 To modify theses two files, you can either extract the docdoku-server-ear.ear file (with the jar command), make the modifications and then recreate the archive file or perform the modifications directly inside the ear file. A tool like [http://www.7-zip.org 7-zip] on Windows is able to do that.
  
+----
+
 ###ejb-jar.xml
 
 Here below an extract of the ejb-jar.xml:
@@ -74,7 +76,9 @@ the parameters to set are:
 *indexPath*: the path of the index files, used by the full text engine. "/var/lib/docdoku/index" on the example, could be "C:\docdoku\index" on Windows.
 
 *codebase*: this is the url on which the application is accessible.
+
 ----
+
 ###web.xml
 
 Here below an extract of the web.xml:
@@ -105,7 +109,7 @@ the parameters to set are:
 *OO_HOME*: the path to the OpenOffice installation. "/usr/lib/openoffice" on the example, could be "C:\Program Files\OpenOffice.org 3" on Windows.
 
 *OO_PORT*: the port on which OpenOffice will accept requests. "8100", the default port, should be fine.
-----
+
 ##Deployment
 
 To deploy the modified docdoku-server-ear.ear, we have to start the glassfish server and log into the admin console (http://localhost:4848/).
