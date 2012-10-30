@@ -12,4 +12,6 @@ Edit the file docdoku-client/src/test/resources/com/docdoku/loaders/config.prope
 
 You must already have a valid user and the workspace into which the model will be imported must also already exist.
 
-mvn test
+Then just enter the following command (you have to be in the docdoku-client folder):
+
+    mvn test
