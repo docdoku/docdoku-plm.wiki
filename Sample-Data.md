@@ -3,7 +3,7 @@
 Once installed, your system may look quite empty. If you can easily add artifacts to the Document Management module, you wish to import some models to the Product Structure management tool.
 
 So, we create 
-Edit the file docdoku-client/src/test/resources/com/docdoku/loaders/config.properties
+Edit the file docdoku-client/src/test/resources/com/docdoku/loaders/config.properties:
     login = florent
     password = password
     workspace = demo
