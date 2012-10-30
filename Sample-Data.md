@@ -4,6 +4,7 @@ Once installed, your system may look quite empty. If you can easily add artifact
 
 So, we create 
 Edit the file docdoku-client/src/test/resources/com/docdoku/loaders/config.properties:
+
     login = florent
     password = password
     workspace = demo
