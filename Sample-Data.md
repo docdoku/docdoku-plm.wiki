@@ -1,6 +1,6 @@
 # Loaders #
 
-Once installed, your system may look quite empty. If you can easily add artifacts to the Document Management module, you wish to import some models to the Product Structure management tool.
+Once installed, your system may look quite empty. If you can easily add artifacts to the Document Management module, you probably wish to import some models to the Product Structure management tool.
 
 So, we created loader that injects sample data to your freshly installed system.
 
@@ -16,3 +16,5 @@ You must already have a valid user and the workspace into which the model will b
 Then just enter the following command (you have to be in the docdoku-client folder):
 
     mvn test
+
+That's it!
