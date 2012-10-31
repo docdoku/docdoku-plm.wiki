@@ -13,7 +13,7 @@ Firstly, you need to configure it. To do so, edit the file docdoku-client/src/te
 
 You must already have a valid user and the workspace into which the model will be imported must also already exist.
 
-Then just enter the following command (you have to be in the docdoku-client folder):
+Then just enter the following command (you have to be in the docdoku-client folder and maven should have been installed before):
 
     mvn test
 
