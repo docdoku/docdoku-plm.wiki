@@ -17,4 +17,4 @@ Then just enter the following command (you have to be in the docdoku-client fold
 
     mvn test
 
-That's it! (Don't forget to check the parts on the left side to display the model)
+That's it, don't forget to check the parts on the left side to display the model!
