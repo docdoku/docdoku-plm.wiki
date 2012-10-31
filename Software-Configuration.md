@@ -3,7 +3,7 @@
 Once the prerequisite software have been [installed](Installation-Guide), it's time to deploy this application itself. This part is explained in this page.
 
 ##Build
-To build the project you need Maven:
+To build the project you need [maven](http://maven.apache.org/):
 
     mvn install 
 
