@@ -4,17 +4,10 @@ Once installed, your system may look quite empty. If you can easily add artifact
 
 So, we created loader that injects sample data to your freshly installed system.
 
-Firstly, you need to configure it. To do so, edit the file docdoku-client/src/test/resources/com/docdoku/loaders/config.properties:
+To use it you have to compiled the application using [maven](http://maven.apache.org/). For that you need the source code, you may download it as a zip file or of course using git command. Then in the root folder just enter:
 
-    login = florent
-    password = password
-    workspace = demo
-    serverURL = http://localhost:8080
+    mvn install
 
-You must already have a valid user and the workspace into which the model will be imported must also already exist.
+After that, go into the "docdoku-client" folder and launch either "loadSample.sh" or "loadSample.bat" depending on your OS and answer the questions.
 
-Then just enter the following command (you have to be in the docdoku-client folder and [maven](http://maven.apache.org/) should have been installed before):
-
-    mvn test
-
-That's it, don't forget to check the parts on the left side to display the model!
+That's it, don't forget to check the checkboxes in front of the parts on the left side to display the model!
