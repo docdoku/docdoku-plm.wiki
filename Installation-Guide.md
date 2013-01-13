@@ -33,27 +33,20 @@ Thus, we should add this line `deb http://archive.canonical.com/ubuntu lucid par
 
 ## MySQL Configuration
 
-Edit your mysql configuration file (my.cnf) and check that you have:
-
-default-storage-engine=INNODB
-
-\#skip-networking must be commented. 
+Edit your mysql configuration file (my.cnf) and check that you have enabled INNODB as the default engine, this is the case since version 5.5.
 
 Log into MySQL to create the docdoku database with the following command:
-`CREATE DATABASE docdoku;`
+`CREATE DATABASE docdokuplm;`
 
 Then create the MySQL user for the DocDoku application: 
-`GRANT ALL PRIVILEGES ON docdoku.`*` TO 'docdoku_dbuser'@'localhost' IDENTIFIED BY 'password';`
+`GRANT ALL PRIVILEGES ON docdokuplm.`*` TO 'docdokuplm_user'@'localhost' IDENTIFIED BY 'password';`
 
 Of course, you may specify a better password or change `localhost` to the hostname of the glassfish server if it's not installed on the same machine than MySQL.
 
 
 ## Glassfish Configuration
 
-Edit the **{glassfish install dir}/domains/domain1/config/login.conf** file and add the line below at the end :
-` docdokuRealm {         com.sun.enterprise.security.auth.login.JDBCLoginModule required;   }; `
-
-Then start the glassfish server and log into the admin console (**http://localhost:4848**/).
+Start the glassfish server and log into the admin console (**http://localhost:4848**/).
 
  
 ## JDBC
@@ -62,9 +55,9 @@ Configure the jdbc connection pool. Go under "**Resources> JDBC> Connection Pool
 
 Fill now the parameters like that:
 
-    databaseName = docdoku
+    databaseName = docdokuplm
     serverName = localhost
-    user = docdoku_dbuser
+    user = docdokuplm_user
     password = {db password}
 
 Note that, depending on the MySQL Driver version, you may have a long list of parameters. Delete them all, and type only the four ones above. If, for some reasons, you prefer to keep all these parameters, check that the url parameter is valid for JEE conventions.
@@ -87,7 +80,7 @@ This is not mandatory for start working with Docdoku.
 Now, we need to create a security realm in "**Configuration> server-config >Security > Realms**". We name it "docdokuRealm", its type should be "**com.sun.enterprise.security.auth.realm.jdbc.JDBCRealm**" with the following name/value parameters:
 
 
-    jaas-context docdokuRealm
+    jaas-context jdbcRealm
     digest-algorithm MD5
     group-name-column GROUPNAME
     group-table USERGROUPMAPPING
@@ -100,7 +93,7 @@ Now, we need to create a security realm in "**Configuration> server-config >Secu
 Depending on the glassfish distribution you're using, the parameters may appear as follow:
 
 
-    JAAS context = docdokuRealm
+    JAAS context = jdbcRealm
     JNDI = jdbc/docdokuPU
     User Table = CREDENTIAL
     User Name Column = LOGIN 
