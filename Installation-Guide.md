@@ -62,13 +62,13 @@ Fill now the parameters like that:
 
 Note that, depending on the MySQL Driver version, you may have a long list of parameters. Delete them all, and type only the four ones above. If, for some reasons, you prefer to keep all these parameters, check that the url parameter is valid for JEE conventions.
 
-Note also that default MySQL port is 3306, but you may have another configuration (typically 8889 with MAMP in macOS). You may so need to add the port configuration : 
+Note also that default MySQL port is 3306, but you may have another configuration (typically 8889 with MAMP on Mac OS). You may so need to add the port configuration: 
 
     port = 8889
 
 Finally, save and check your configuration by clicking on "**Ping**". 
 
-Go under "**Resources> JDBC> JDBC Resources**" and create the jdbc resource associated with the "**DocDokuPool**", enter "**jdbc/docdokuPU**" as the JNDI name. 
+Go under "**Resources> JDBC> JDBC Resources**" and create the jdbc resource associated with the "**DocDokuPLMPool**", enter "**jdbc/docdokuPU**" as the JNDI name. 
 
 ###Mail
 
