@@ -72,35 +72,20 @@ Go under "**Resources> JDBC> JDBC Resources**" and create the jdbc resource asso
 
 ###Mail
 
-On "Resources> JavaMail Sessions", add a mail session with "mail/docdokuSMTP" for the JNDI name, and put your mail configuration. Save your configuration by clicking on "Validate".
-This is not mandatory for start working with Docdoku.
+On "Resources> JavaMail Sessions", add a mail session with "mail/docdokuSMTP" for the JNDI name, and fill your mail configuration.
  
 ###Security
 
 Now, we need to create a security realm in "**Configuration> server-config >Security > Realms**". We name it "docdokuRealm", its type should be "**com.sun.enterprise.security.auth.realm.jdbc.JDBCRealm**" with the following name/value parameters:
 
-
-    jaas-context jdbcRealm
-    digest-algorithm MD5
-    group-name-column GROUPNAME
-    group-table USERGROUPMAPPING
-    user-table CREDENTIAL
-    user-name-column LOGIN
-    datasource-jndi jdbc/docdokuPU
-    password-column PASSWORD
-
-
-Depending on the glassfish distribution you're using, the parameters may appear as follow:
-
-
-    JAAS context = jdbcRealm
+    JAAS Context = jdbcRealm
     JNDI = jdbc/docdokuPU
     User Table = CREDENTIAL
     User Name Column = LOGIN 
     Password Column = PASSWORD
     Group Table = USERGROUPMAPPING 
     Group Name Column = GROUPNAME 
-    Digest Algorithm = md5
+    Digest Algorithm = MD5
 
 
 Caution: Sometimes, there's a bug that prevents glassfish to keep those settings. In this case, edit the xml file located in **glassfish_home/domains/domains1/domain.xml** and then in section `<auth-realm classname="com.sun.enterprise.security.auth.realm.jdbc.JDBCRealm" name="docdokuRealm">`, add:
