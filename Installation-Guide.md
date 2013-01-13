@@ -15,7 +15,7 @@ Because DocDoku DMS need a Java EE 6 server you should download [Glassfish](http
 
 ### MySQL
 
-To download MySQL version 5 just follow this [http://dev.mysql.com/downloads/mysql/ link]. Don't forget to copy a version of the [JDBC driver](http://www.mysql.fr/downloads/connector/j/) into `{glassfish install dir}/domains/domain1/lib` folder.
+To download MySQL version 5 just follow this [http://dev.mysql.com/downloads/mysql/ link]. Don't forget to copy a version of the [JDBC driver](http://www.mysql.fr/downloads/connector/j/) into `{glassfish install dir}/domains/domain1/lib` folder. By entering `apt-get install libmysql-java` the jdbc jar file will be copied into /usr/share/java folder.
 
 ### LibreOffice
 
