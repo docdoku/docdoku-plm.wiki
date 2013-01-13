@@ -51,7 +51,7 @@ Start the glassfish server and log into the admin console (**http://localhost:48
  
 ## JDBC
 
-Configure the jdbc connection pool. Go under "**Resources> JDBC> Connection Pools**" and click on "**New**". Create your connection pool, you can name it "DocDokuPool", for the resource type select "**javax.sql.ConnectionPoolDataSource**", for the Driver Provider Database select "**MySQL**". Allow introspection, then click "Next".
+Configure the jdbc connection pool. Go under "**Resources> JDBC> Connection Pools**" and click on "**New**". Create your connection pool, you can name it "DocDokuPLMPool", for the resource type select "**javax.sql.ConnectionPoolDataSource**", for the Driver Provider Database select "**MySQL**". Then click "Next".
 
 Fill now the parameters like that:
 
