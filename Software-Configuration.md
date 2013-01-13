@@ -92,9 +92,8 @@ Here below an extract of the web.xml:
     <context-param>
     <context-param>
         <param-name>OO_HOME</param-name>
-        <!--<param-value>C:\Program Files\OpenOffice.org 3</param-value>-->
-        <param-value>/usr/lib/openoffice</param-value>
-        <!--<param-value>/opt/openoffice.org3</param-value>-->
+        <!--<param-value>C:\Program Files\LibreOffice 3.6</param-value>-->
+        <param-value>/usr/lib/libreoffice</param-value>
     <context-param>
     <context-param>
         <param-name>OO_PORT</param-name>
@@ -106,9 +105,9 @@ the parameters to set are:
 
 *PDF2SWF_HOME*: this is the path to the pdf2swf command. Probably "/usr/bin" on linux system or "C:\tools\SWFTools" on Windows.
 
-*OO_HOME*: the path to the OpenOffice installation. "/usr/lib/openoffice" on the example, could be "C:\Program Files\OpenOffice.org 3" on Windows.
+*OO_HOME*: the path to the LibreOffice installation. "/usr/lib/libreoffice" on the example, could be "C:\Program Files\LibreOffice 3.6" on Windows.
 
-*OO_PORT*: the port on which OpenOffice will accept requests. "8100", the default port, should be fine.
+*OO_PORT*: the port on which LibreOffice will accept requests. "8100", the default port, should be fine.
 
 ##Deployment
 
