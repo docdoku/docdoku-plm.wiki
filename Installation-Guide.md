@@ -26,7 +26,7 @@ However, check carefully that it's version 3 that can be found on the repository
 ### SWFTools
 
 SWFTools is also needed (to generate the document flash viewer). A Windows and Linux version are downloadable at [http://www.swftools.org/ address].
-On Linux, this piece of software can be simply installed with sudo apt-get install SWFTools.
+On Linux, this piece of software can be simply installed with `sudo apt-get install swftools`.
 Be aware that the swftools package may have moved to the partner repository.
 Thus, we should add this line `deb http://archive.canonical.com/ubuntu lucid partner` to the **/etc/apt/sources.list** file.
 
