@@ -49,7 +49,12 @@ Of course, you may specify a better password or change `localhost` to the hostna
 Start the glassfish server and log into the admin console (**http://localhost:4848**/).
 
  
-## JDBC
+### WebSockets
+
+We should go under "**Configuration> server-config> Network Config> Protocols> http-listener-1**" and activate WebSockets Support (at the bottom of the page).
+
+ 
+### JDBC
 
 Configure the jdbc connection pool. Go under "**Resources> JDBC> Connection Pools**" and click on "**New**". Create your connection pool, you can name it "DocDokuPLMPool", for the resource type select "**javax.sql.ConnectionPoolDataSource**", for the Driver Provider Database select "**MySQL**". Then click "Next".
 
@@ -76,7 +81,7 @@ On "Resources> JavaMail Sessions", add a mail session with "mail/docdokuSMTP" fo
  
 ###Security
 
-Now, we need to create a security realm in "**Configuration> server-config >Security > Realms**". We name it "docdokuRealm", its type should be "**com.sun.enterprise.security.auth.realm.jdbc.JDBCRealm**" with the following name/value parameters:
+Now, we need to create a security realm in "**Configuration> server-config> Security> Realms**". We name it "docdokuRealm", its type should be "**com.sun.enterprise.security.auth.realm.jdbc.JDBCRealm**" with the following name/value parameters:
 
     JAAS Context = jdbcRealm
     JNDI = jdbc/docdokuPU
