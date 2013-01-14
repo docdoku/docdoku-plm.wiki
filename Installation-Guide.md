@@ -39,7 +39,7 @@ Log into MySQL to create the docdoku database with the following command:
 `CREATE DATABASE docdokuplm;`
 
 Then create the MySQL user for the DocDoku application: 
-`GRANT ALL PRIVILEGES ON docdokuplm.`*` TO 'docdokuplm_user'@'localhost' IDENTIFIED BY 'password';`
+`GRANT ALL PRIVILEGES ON docdokuplm.* TO 'docdokuplm_user'@'localhost' IDENTIFIED BY 'password';`
 
 Of course, you may specify a better password or change `localhost` to the hostname of the glassfish server if it's not installed on the same machine than MySQL.
 
@@ -60,7 +60,7 @@ Fill now the parameters like that:
     user = docdokuplm_user
     password = {db password}
 
-Note that, depending on the MySQL Driver version, you may have a long list of parameters. Delete them all, and type only the four ones above. If, for some reasons, you prefer to keep all these parameters, check that the url parameter is valid for JEE conventions.
+Note that, depending on the MySQL Driver version, you may have a long list of parameters. Delete them all, and type only the four ones above. If, for some reasons, you prefer to keep all these parameters, check that the url parameter is valid for JEE conventions and includes the database name at its end. Be careful the url parameter may appear twice (as url and URL).
 
 Note also that default MySQL port is 3306, but you may have another configuration (typically 8889 with MAMP on Mac OS). You may so need to add the port configuration: 
 
