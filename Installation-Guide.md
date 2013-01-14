@@ -51,7 +51,7 @@ Start the glassfish server and log into the admin console (**http://localhost:48
  
 ### WebSockets
 
-We should go under "**Configuration> server-config> Network Config> Protocols> http-listener-1**" and activate WebSockets Support (at the bottom of the page).
+We should go under "**Configuration> server-config> Network Config> Protocols> http-listener-1**" and activate WebSockets Support at the bottom of the page in the HTTP tab.
 
  
 ### JDBC
