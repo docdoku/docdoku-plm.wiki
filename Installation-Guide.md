@@ -17,11 +17,11 @@ Because DocDoku DMS need a Java EE 6 server you should download [Glassfish](http
 
 To download MySQL version 5 just follow this [http://dev.mysql.com/downloads/mysql/ link]. Don't forget to copy a version of the [JDBC driver](http://www.mysql.fr/downloads/connector/j/) into `{glassfish install dir}/domains/domain1/lib` folder. By entering `apt-get install libmysql-java` the jdbc jar file will be copied into /usr/share/java folder.
 
-### LibreOffice
+### LibreOffice or OpenOffice
 
 To be able to generate PDF files, we need to [download](http://http://www.libreoffice.org/) and install LibreOffice version 3. On Linux system, LibreOffice is provided as a regular package, for example on debian based distrib you can just enter : `sudo apt-get install libreoffice-common`
 
-However, check carefully that it's version 3 that can be found on the repository.
+However, some version of LibreOffice seems to generate issue, in this case it's preferable to install [OpenOffice](http://www.openoffice.org/) instead.
 
 ### SWFTools
 
