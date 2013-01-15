@@ -21,7 +21,7 @@ To download MySQL version 5 just follow this [http://dev.mysql.com/downloads/mys
 
 To be able to generate PDF files, we need to [download](http://http://www.libreoffice.org/) and install LibreOffice version 3. On Linux system, LibreOffice is provided as a regular package, for example on debian based distrib you can just enter : `sudo apt-get install libreoffice-common`
 
-However, some version of LibreOffice seems to generate issue, in this case it's preferable to install [OpenOffice](http://www.openoffice.org/) instead.
+However, some versions of LibreOffice seem to generate issues, in this case it's preferable to install [OpenOffice](http://www.openoffice.org/) instead.
 
 ### SWFTools
 
