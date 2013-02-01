@@ -45,17 +45,19 @@ Of course, you may specify a better password or change `localhost` to the hostna
 
 ## Glassfish Configuration
 
-Start the glassfish server and log into the admin console (**http://localhost:4848**/).
+Start the glassfish server and log into the admin console `http://localhost:4848`.
 
  
 ### WebSockets
 
-We should go under "**Configuration> server-config> Network Config> Protocols> http-listener-1**" and activate WebSockets Support at the bottom of the page in the HTTP tab.
+We should go under `Configuration > server-config > Network Config > Protocols > http-listener-1` and activate WebSockets Support at the bottom of the page in the HTTP tab.
 
  
 ### JDBC
 
-Configure the jdbc connection pool. Go under "**Resources> JDBC> Connection Pools**" and click on "**New**". Create your connection pool, you can name it "DocDokuPLMPool", for the resource type select "**javax.sql.ConnectionPoolDataSource**", for the Driver Provider Database select "**MySQL**". Then click "Next".
+##### JDBC Connection Pools
+
+Configure the jdbc connection pool. Go under `Resources > JDBC > Connection Pools` and click on `New`. Create your connection pool, you can name it `DocDokuPLMPool`, for the resource type select `javax.sql.ConnectionPoolDataSource`, for the Driver Provider Database select `MySQL`. Then click `Next`.
 
 Fill now the parameters like that:
 
@@ -66,21 +68,23 @@ Fill now the parameters like that:
 
 Note that, depending on the MySQL Driver version, you may have a long list of parameters. Delete them all, and type only the four ones above. If, for some reasons, you prefer to keep all these parameters, check that the url parameter is valid for JEE conventions and includes the database name at its end. Be careful the url parameter may appear twice (as url and URL).
 
-Note also that default MySQL port is 3306, but you may have another configuration (typically 8889 with MAMP on Mac OS). You may so need to add the port configuration: 
+Note also that default MySQL port is `3306`, but you may have another configuration (typically `8889` with MAMP on Mac OS). You may so need to add the port configuration: 
 
     port = 8889
 
-Finally, save and check your configuration by clicking on "**Ping**". 
+Finally, save and check your configuration by clicking on `Ping`. 
 
-Go under "**Resources> JDBC> JDBC Resources**" and create the jdbc resource associated with the "**DocDokuPLMPool**", enter "**jdbc/docdokuPU**" as the JNDI name. 
+##### JDBC Resources
 
-###Mail
+Go under `Resources > JDBC > JDBC Resources` and create the jdbc resource associated with the `DocDokuPLMPool`, enter `jdbc/docdokuPU` as the JNDI name. 
 
-On "Resources> JavaMail Sessions", add a mail session with "mail/docdokuSMTP" for the JNDI name, and fill your mail configuration.
+### Mail
+
+On `Resources > JavaMail Sessions`, add a mail session with `mail/docdokuSMTP` for the JNDI name, and fill your mail configuration.
  
 ###Security
 
-Now, we need to create a security realm in "**Configuration> server-config> Security> Realms**". We name it "docdokuRealm", its type should be "**com.sun.enterprise.security.auth.realm.jdbc.JDBCRealm**" with the following name/value parameters:
+Now, we need to create a security realm in `Configuration > server-config > Security > Realms`. We name it `docdokuRealm`, its type should be `com.sun.enterprise.security.auth.realm.jdbc.JDBCRealm` with the following name/value parameters:
 
     JAAS Context = jdbcRealm
     JNDI = jdbc/docdokuPU
@@ -92,7 +96,7 @@ Now, we need to create a security realm in "**Configuration> server-config> Secu
     Digest Algorithm = MD5
 
 
-Caution: Sometimes, there's a bug that prevents glassfish to keep those settings. In this case, edit the xml file located in **glassfish_home/domains/domains1/domain.xml** and then in section `<auth-realm classname="com.sun.enterprise.security.auth.realm.jdbc.JDBCRealm" name="docdokuRealm">`, add:
+Caution: Sometimes, there's a bug that prevents glassfish to keep those settings. In this case, edit the xml file located in `glassfish_home/domains/domains1/domain.xml` and then in section `<auth-realm classname="com.sun.enterprise.security.auth.realm.jdbc.JDBCRealm" name="docdokuRealm">`, add:
 
 
     <property name="user-name-column" value="LOGIN"/>
