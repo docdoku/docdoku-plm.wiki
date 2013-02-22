@@ -107,3 +107,7 @@ Caution: Sometimes, there's a bug that prevents glassfish to keep those settings
     <property name="user-table" value="CREDENTIAL"/>
     <property name="group-table" value="USERGROUPMAPPING"/>
     <property name="jaas-context" value="jdbcRealm"/> 
+
+## Configuration
+
+Once you're done with the installation, jump to the [configuration page](Software-Configuration).
