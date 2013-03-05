@@ -113,7 +113,7 @@ the parameters to set are:
 
 ###Converters
 
-If you want to setup CAD files converters just follow these [instruction] (Convert-Plugins).
+If you want to setup CAD files converters just follow these [instructions] (Convert-Plugins).
 
 ##Deployment
 
