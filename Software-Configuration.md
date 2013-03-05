@@ -109,6 +109,10 @@ the parameters to set are:
 
 *OO_PORT*: the port on which LibreOffice will accept requests. "8100", the default port, should be fine.
 
+###Converters
+
+If you want to setup CAD files converters just follow these [instruction] (Convert-Plugins).
+
 ##Deployment
 
 To deploy the modified docdoku-server-ear.ear, we have to start the glassfish server and log into the admin console (http://localhost:4848/).
