@@ -1,11 +1,12 @@
 ## File Organisation
 
-the files for the project are put inside the folder src/main
-* the class java are put inside the folder src/main/java
-* the javascript files and html pages are put inside src/main/webapp
-* the properties files and other resources usefull for the project are put inside src/main/resources
+All DocDokuPLM modules respect maven file structure:
 
-the files to test the project are put inside the folder src/test
+* Java source classes are located inside src/main/java folder
+* JavaScript, CSS, HTML files under src/main/webapp
+* Properties and other resource files useful for the project are found under src/main/resources
+
+Test artifacts reside under folder src/test.
 
 ## Indentation
 
