@@ -23,12 +23,6 @@ To be able to generate PDF files, we need to [download](http://http://www.libreo
 
 However, some versions of LibreOffice seem to generate issues, in this case it's preferable to install [OpenOffice](http://www.openoffice.org/) instead.
 
-### SWFTools
-
-SWFTools is also needed (to generate the document flash viewer). A Windows and Linux version are downloadable at [http://www.swftools.org/ address].
-On Linux, this piece of software can be simply installed with `sudo apt-get install swftools`.
-Be aware that on some distros like Ubuntu version 12.10 the swftools package is not complete (pdf2swf is missing). In this case you will need to compile and install it from the source code.
-
 
 ## MySQL Configuration
 
