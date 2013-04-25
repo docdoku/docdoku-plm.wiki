@@ -63,35 +63,18 @@ the parameters to set are:
 
 ----
 
-###web.xml
+###pdf conversion
 
-Here below an extract of the web.xml:
+The configuration for the pdf converter is located in the property file /com/docdoku/server/viewers/conf.properties :
 
-    ...
-    <context-param>
-        <param-name>PDF2SWF_HOME</param-name>
-        <!--<param-value>/usr/local/bin</param-value>-->
-        <!--<param-value>C:\tools\SWFTools</param-value>-->
-        <param-value>/usr/bin</param-value>
-    <context-param>
-    <context-param>
-        <param-name>OO_HOME</param-name>
-        <!--<param-value>C:\Program Files\LibreOffice 3.6</param-value>-->
-        <param-value>/usr/lib/libreoffice</param-value>
-    <context-param>
-    <context-param>
-        <param-name>OO_PORT</param-name>
-        <param-value>8100</param-value>
-    <context-param>  
-    ...
+    com.docdoku.server.viewers.ooHome=/opt/openoffice.org3
+    com.docdoku.server.viewers.ooPort=8100
 
 the parameters to set are:
 
-*PDF2SWF_HOME*: this is the path to the pdf2swf command. Probably "/usr/bin" on linux system or "C:\tools\SWFTools" on Windows.
+*com.docdoku.server.viewers.ooHome*: the path to the OpenOffice or LibreOffice installation. "/opt/openoffice.org3" on the example, could be "C:\Program Files\OpenOffice.org 3" on Windows.
 
-*OO_HOME*: the path to the LibreOffice installation. "/usr/lib/libreoffice" on the example, could be "C:\Program Files\LibreOffice 3.6" on Windows.
-
-*OO_PORT*: the port on which LibreOffice will accept requests. "8100", the default port, should be fine.
+*com.docdoku.server.viewers.ooPort*: the port on which OpenOffice/LibreOffice will accept requests. "8100", the default port, should be fine.
 
 ----
 
