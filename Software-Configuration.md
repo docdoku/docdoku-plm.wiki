@@ -20,27 +20,11 @@ Here below an extract of the ejb-jar.xml:
 
     ...
         <session>
-            <ejb-name>DocumentManagerBean</ejb-name>
+            <ejb-name>DataManagerBean</ejb-name>
             <env-entry>
                 <env-entry-name>vaultPath</env-entry-name>
                 <env-entry-type>java.lang.String</env-entry-type>
-                <env-entry-value>/Users/flo/Library/DocDoku/vault</env-entry-value>
-            </env-entry>
-        </session>
-        <session>
-            <ejb-name>UserManagerBean</ejb-name>
-            <env-entry>
-                <env-entry-name>vaultPath</env-entry-name>
-                <env-entry-type>java.lang.String</env-entry-type>
-                <env-entry-value>/Users/flo/Library/DocDoku/vault</env-entry-value>
-            </env-entry>
-        </session>
-        <session>
-            <ejb-name>ProductManagerBean</ejb-name>
-            <env-entry>
-                <env-entry-name>vaultPath</env-entry-name>
-                <env-entry-type>java.lang.String</env-entry-type>
-                <env-entry-value>/Users/flo/Library/DocDoku/vault</env-entry-value>
+		<env-entry-value>/var/lib/docdoku/vault</env-entry-value>
             </env-entry>
         </session>
         <session>
@@ -48,7 +32,7 @@ Here below an extract of the ejb-jar.xml:
             <env-entry>
                 <env-entry-name>indexPath</env-entry-name>
                 <env-entry-type>java.lang.String</env-entry-type>
-                <env-entry-value>/Users/flo/Library/DocDoku/index</env-entry-value>
+                <env-entry-value>/var/lib/docdoku/index</env-entry-value>
             </env-entry>
         </session>
         <session>
@@ -56,7 +40,7 @@ Here below an extract of the ejb-jar.xml:
             <env-entry>
                 <env-entry-name>codebase</env-entry-name>
                 <env-entry-type>java.lang.String</env-entry-type>
-                <env-entry-value>http://localhost:8080</env-entry-value>
+                <env-entry-value>http://docdokuplm.net</env-entry-value>
             </env-entry>
         </session>
         <session>
@@ -64,7 +48,7 @@ Here below an extract of the ejb-jar.xml:
             <env-entry>
                 <env-entry-name>indexPath</env-entry-name>
                 <env-entry-type>java.lang.String</env-entry-type>
-                <env-entry-value>/Users/flo/Library/DocDoku/index</env-entry-value>
+		<env-entry-value>/var/lib/docdoku/index</env-entry-value>
             </env-entry>
         </session>
     ...
