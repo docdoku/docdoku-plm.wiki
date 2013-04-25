@@ -8,9 +8,9 @@ To build the project you need [maven](http://maven.apache.org/):
     mvn install 
 
 ##Configuration
-The configuration of the application is made by editing two files *ejb-jar.xml* and *web.xml*. Theses files are located inside the docdoku-server-ear.ear under the path "docdoku-server-ejb.jar/META-INF/ejb-jar.xml" and "docdoku-server-web.war/WEB-INF/web.xml".
+The configuration of the application is made by editing the file *ejb-jar.xml*. This file is located inside the docdoku-server-ear.ear under the path "docdoku-server-ejb.jar/META-INF/ejb-jar.xml".
 
-To modify theses two files, you can either extract the docdoku-server-ear.ear file (with the jar command), make the modifications and then recreate the archive file or perform the modifications directly inside the ear file. A tool like [http://www.7-zip.org 7-zip] on Windows is able to do that.
+To modify this file, you can either extract the docdoku-server-ear.ear file (with the jar command), make the modifications and then recreate the archive file or perform the modifications directly inside the ear file. A tool like [http://www.7-zip.org 7-zip] on Windows is able to do that.
  
 ----
 
