@@ -63,7 +63,7 @@ the parameters to set are:
 
 ----
 
-###pdf conversion
+###pdf converter
 
 The configuration for the pdf converter is located in the property file /com/docdoku/server/viewers/conf.properties :
 
@@ -78,7 +78,7 @@ the parameters to set are:
 
 ----
 
-###Converters
+###CAD converter
 
 If you want to setup CAD files converters just follow these [instructions] (Convert-Plugins).
 
