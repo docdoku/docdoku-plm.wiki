@@ -24,7 +24,7 @@ Here below an extract of the ejb-jar.xml:
             <env-entry>
                 <env-entry-name>vaultPath</env-entry-name>
                 <env-entry-type>java.lang.String</env-entry-type>
-		<env-entry-value>/var/lib/docdoku/vault</env-entry-value>
+                <env-entry-value>/var/lib/docdoku/vault</env-entry-value>
             </env-entry>
         </session>
         <session>
@@ -48,7 +48,7 @@ Here below an extract of the ejb-jar.xml:
             <env-entry>
                 <env-entry-name>indexPath</env-entry-name>
                 <env-entry-type>java.lang.String</env-entry-type>
-		<env-entry-value>/var/lib/docdoku/index</env-entry-value>
+                <env-entry-value>/var/lib/docdoku/index</env-entry-value>
             </env-entry>
         </session>
     ...
