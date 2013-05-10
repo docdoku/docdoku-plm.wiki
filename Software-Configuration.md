@@ -3,7 +3,9 @@
 Once the prerequisite software have been [installed](Installation-Guide), it's time to deploy this application itself. This part is explained in this page.
 
 ##Build
-To build the project you need [maven](http://maven.apache.org/):
+To build the project you need [maven](http://maven.apache.org/).
+
+After installation set the MAVEN_HOME environment variable and then from the docdokuplm root directory:
 
     mvn install 
 
