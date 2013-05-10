@@ -15,7 +15,10 @@ Because DocDoku DMS need a Java EE 6 server you should download [Glassfish](http
 
 ### MySQL
 
-To download MySQL version 5 just follow this [http://dev.mysql.com/downloads/mysql/ link]. Don't forget to copy a version of the [JDBC driver](http://www.mysql.fr/downloads/connector/j/) into `{glassfish install dir}/domains/domain1/lib` folder. By entering `apt-get install libmysql-java` the jdbc jar file will be copied into /usr/share/java folder.
+To download MySQL version 5 just follow this [http://dev.mysql.com/downloads/mysql/ link].
+ 
+Don't forget to copy a version of the [JDBC driver](http://www.mysql.fr/downloads/connector/j/), unzip the file and copy the *.jar file (i.e. mysql-connector-java-5.1.25-bin.jar) into `{glassfish install dir}/domains/domain1/lib` folder. 
+By entering `apt-get install libmysql-java` the jdbc jar file will be copied into /usr/share/java folder.
 
 ### LibreOffice or OpenOffice
 
@@ -51,14 +54,14 @@ We should go under `Configuration > server-config > Network Config > Protocols >
 
 ##### JDBC Connection Pools
 
-Configure the jdbc connection pool. Go under `Resources > JDBC > Connection Pools` and click on `New`. Create your connection pool, you can name it `DocDokuPLMPool`, for the resource type select `javax.sql.ConnectionPoolDataSource`, for the Driver Provider Database select `MySQL`. Then click `Next`.
+Configure the jdbc connection pool. Go under `Resources > JDBC > Connection Pools` and click on `New`. Create your connection pool, you can name it `DocDokuPLMPool`, for the resource type you have to select `javax.sql.ConnectionPoolDataSource` and for the Driver Provider Database select `MySQL`. Then click `Next`.
 
 Fill now the parameters like that:
 
     databaseName = docdokuplm
     serverName = localhost
     user = docdokuplm_user
-    password = {db password}
+    password = {db password}  //The password you enter during the mysql server configuration 
 
 Note that, depending on the MySQL Driver version, you may have a long list of parameters. Delete them all, and type only the four ones above. If, for some reasons, you prefer to keep all these parameters, check that the url parameter is valid for JEE conventions and includes the database name at its end. Be careful the url parameter may appear twice (as url and URL).
 
