@@ -1,6 +1,6 @@
 ####  1 - Register
 
-Firt of all, you have to sign up:
+First of all, you have to sign up:
 
 ![](images/register.png)
 
