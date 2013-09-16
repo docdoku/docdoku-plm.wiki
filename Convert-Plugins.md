@@ -18,3 +18,9 @@ You may also need to edit the file depending on the location of FreeCad API :
 com/docdoku/server/converters/obj/conf.properties:
 
     freeCadLibPath=/usr/lib/freecad/lib
+
+### CATPart converter, CATProduct parser
+These plugins can convert catia geometry files to DAE, and assembly files to xml. They both need a licence key, please contact us to get a licence.
+
+### Radius calculator
+The radius calculator relies on nodejs. To install nodejs on your system, refer to this [page](http://nodejs.org/). The plugin is written in javascript, and uses the same version of THREE.js in the client application.
