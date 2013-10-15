@@ -23,4 +23,5 @@ com/docdoku/server/converters/obj/conf.properties:
 These plugins can convert catia geometry files to DAE, and assembly files to xml. They both need a licence key, please contact us to get a licence.
 
 ### Radius calculator
-The radius calculator relies on nodejs. To install nodejs on your system, refer to this [page](http://nodejs.org/). The plugin is written in javascript, and uses the same version of THREE.js in the client application.
+The radius calculator relies on nodejs. To install nodejs on your system, refer to this [page](http://nodejs.org/). The plugin is written in javascript, and uses the same version of THREE.js in the client application. It runs as a server, listening on port 8888, and must be available at runtime, if not the radius of the uploaded geometry won't be computed.
+
