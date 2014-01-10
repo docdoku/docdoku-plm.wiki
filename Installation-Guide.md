@@ -4,13 +4,13 @@ This page covers the installation and configuration of the software required to 
 
 ## Prerequisite Softwares
 
-To run **DocDoku**, you need a **JEE 6 Application Server** and a database system.
+To run **DocDoku**, you need a **JEE 7 Application Server** and a database system.
 
-**Glassfish 3.1** and **MySQL 5.5** are our preferable choices but any JEE 6 compliant server works as well as SQLServer or Oracle for the RDMS part.
+**Glassfish 4** and **MySQL 5.5** are our preferable choices but any JEE 7 compliant server works as well as SQLServer or Oracle for the RDMS part.
 
 ### Glassfish
 
-Because DocDoku DMS need a Java EE 6 server you should download [Glassfish](http://glassfish.java.net/public/downloadsindex.html) version 3.1 at least.
+Because DocDoku DMS need a Java EE 7 server you should download [Glassfish](https://glassfish.java.net/download.html) version 4 at least.
 
 
 ### MySQL
@@ -22,7 +22,7 @@ By entering `apt-get install libmysql-java` the jdbc jar file will be copied int
 
 ### LibreOffice or OpenOffice
 
-To be able to generate PDF files, we need to [download](http://http://www.libreoffice.org/) and install LibreOffice version 3. On Linux system, LibreOffice is provided as a regular package, for example on debian based distrib you can just enter : `sudo apt-get install libreoffice-common`
+To be able to generate PDF files, we need to [download](http://www.libreoffice.org/) and install LibreOffice version 3. On Linux system, LibreOffice is provided as a regular package, for example on debian based distrib you can just enter : `sudo apt-get install libreoffice-common`
 
 However, some versions of LibreOffice seem to generate issues, in this case it's preferable to install [OpenOffice](http://www.openoffice.org/) instead.
 
@@ -43,11 +43,6 @@ Of course, you may specify a better password or change `localhost` to the hostna
 ## Glassfish Configuration
 
 Start the glassfish server and log into the admin console `http://localhost:4848`.
-
- 
-### WebSockets
-
-We should go under `Configuration > server-config > Network Config > Protocols > http-listener-1` and activate WebSockets Support at the bottom of the page in the HTTP tab.
 
  
 ### JDBC
@@ -89,7 +84,8 @@ Now, we need to create a security realm in `Configuration > server-config > Secu
     User Name Column = LOGIN 
     Password Column = PASSWORD
     Group Table = USERGROUPMAPPING 
-    Group Name Column = GROUPNAME 
+    Group Name Column = GROUPNAME
+    Password Encryption Algorithm = MD5
     Digest Algorithm = MD5
 
 
@@ -97,12 +93,13 @@ Caution: Sometimes, there's a bug that prevents glassfish to keep those settings
 
 
     <property name="user-name-column" value="LOGIN"/>
-    <property name="digest-algorithm" value="MD5"/>
     <property name="password-column" value="PASSWORD"/>
     <property name="group-name-column" value="GROUPNAME"/>
     <property name="datasource-jndi" value="jdbc/docdokuPU"/>
     <property name="user-table" value="CREDENTIAL"/>
     <property name="group-table" value="USERGROUPMAPPING"/>
+    <property name="digestrealm-password-enc-algorithm" value="MD5"></property>
+    <property name="digest-algorithm" value="MD5"/>
     <property name="jaas-context" value="jdbcRealm"/> 
 
 ## Configuration
