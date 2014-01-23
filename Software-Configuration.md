@@ -84,6 +84,12 @@ the parameters to set are:
 
 If you want to setup CAD files converters just follow these [instructions] (Convert-Plugins).
 
+----
+
+###Elastic Search Indexer
+
+If you want to allow document search or product part search you will have to install Elastic Search. Follow these [instructions] (Indexage-Plugins).
+
 ##Deployment
 
 To deploy the modified docdoku-server-ear.ear, we have to start the glassfish server and log into the admin console (http://localhost:4848/).
