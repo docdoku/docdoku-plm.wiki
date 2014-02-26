@@ -30,14 +30,6 @@ Here below an extract of the ejb-jar.xml:
             </env-entry>
         </session>
         <session>
-            <ejb-name>IndexSearcherBean</ejb-name>
-            <env-entry>
-                <env-entry-name>indexPath</env-entry-name>
-                <env-entry-type>java.lang.String</env-entry-type>
-                <env-entry-value>/var/lib/docdoku/index</env-entry-value>
-            </env-entry>
-        </session>
-        <session>
             <ejb-name>MailerBean</ejb-name>
             <env-entry>
                 <env-entry-name>codebase</env-entry-name>
@@ -45,21 +37,11 @@ Here below an extract of the ejb-jar.xml:
                 <env-entry-value>http://docdokuplm.net</env-entry-value>
             </env-entry>
         </session>
-        <session>
-            <ejb-name>IndexerBean</ejb-name>
-            <env-entry>
-                <env-entry-name>indexPath</env-entry-name>
-                <env-entry-type>java.lang.String</env-entry-type>
-                <env-entry-value>/var/lib/docdoku/index</env-entry-value>
-            </env-entry>
-        </session>
     ...
 
 the parameters to set are:
 
 *vaultPath*: the path where the files will be stored. "/var/lib/docdoku/vault" on the example, could be "C:\docdoku\vault" on Windows.
-
-*indexPath*: the path of the index files, used by the full text engine. "/var/lib/docdoku/index" on the example, could be "C:\docdoku\index" on Windows.
 
 *codebase*: this is the url on which the application is accessible.
 
