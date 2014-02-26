@@ -85,7 +85,7 @@ Now, we need to create a security realm in `Configuration > server-config > Secu
     Password Column = PASSWORD
     Group Table = USERGROUPMAPPING 
     Group Name Column = GROUPNAME
-    Password Encryption Algorithm = MD5
+    Password Encryption Algorithm = NONE
     Digest Algorithm = MD5
 
 
