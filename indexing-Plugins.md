@@ -8,7 +8,7 @@ For linux plateform, prefer DEB packages or RPM packages. This includes installi
 
 ## Launch
 
-If you install ElasticSearch with DEB or RPM use $`sudo service elasticsearch start` and $`sudo service elasticsearch stop` to launch and stop elasticsearch.
+If you install ElasticSearch with DEB or RPM use $`sudo service elasticsearch start` and $`sudo service elasticsearch stop` to launch and stop elasticsearch. ( You can automate the elasticsearch launch on debian OS with $`sudo update-rc.d elasticsearch defaults`. )
 
 Else you can run $`ELASTICSEARCH_HOME/bin/elasticsearch`.
 
