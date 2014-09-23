@@ -88,6 +88,7 @@ Now, we need to create a security realm in `Configuration > server-config > Secu
     Password Encryption Algorithm = NONE
     Digest Algorithm = MD5
 
+Make sure the Digest Algorithm is also in MD5.
 
 Caution: Sometimes, there's a bug that prevents glassfish to keep those settings. In this case, edit the xml file located in `glassfish_home/domains/domains1/domain.xml` and then in section `<auth-realm classname="com.sun.enterprise.security.auth.realm.jdbc.JDBCRealm" name="docdokuRealm">`, add:
 
