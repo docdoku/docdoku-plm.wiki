@@ -26,6 +26,11 @@ To be able to generate PDF files, we need to [download](http://www.libreoffice.o
 
 However, some versions of LibreOffice seem to generate issues, in this case it's preferable to install [OpenOffice](http://www.openoffice.org/) instead.
 
+### Bower, Grunt-cli & Coffee-script
+
+To deploy the web-client you will need this tools to build your configuration.
+You can install them with : `npm install -g bower grunt-cli coffee-script`.
+
 
 ## MySQL Configuration
 
