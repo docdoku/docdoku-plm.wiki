@@ -9,6 +9,12 @@ After installation set the MAVEN_HOME environment variable and then from the doc
 
     mvn install 
 
+### Bower, Grunt-cli & Coffee-script
+
+To deploy the web-client you will need this tools to build your configuration.
+You can install them with : `npm install -g bower grunt-cli coffee-script`.
+
+
 ##Configuration
 The configuration of the application is made by editing the file *ejb-jar.xml*. This file is located inside the docdoku-server-ear.ear under the path "docdoku-server-ejb.jar/META-INF/ejb-jar.xml".
 
