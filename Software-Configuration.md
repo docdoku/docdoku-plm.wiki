@@ -11,8 +11,7 @@ After installation set the MAVEN_HOME environment variable and then from the doc
 
 ### Bower, Grunt-cli & Coffee-script
 
-To deploy the web-client you will need this tools to build your configuration.
-You can install them with : `npm install -g bower grunt-cli coffee-script`.
+To build the web client you will need this tools. You can install them with : `npm install -g bower grunt-cli coffee-script`.
 
 
 ##Configuration
