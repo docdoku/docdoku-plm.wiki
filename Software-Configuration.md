@@ -71,6 +71,7 @@ the parameters to set are:
 
 If you want to setup CAD files converters just follow these [instructions] (Convert-Plugins).
 
+To get some information about geometries, you'll need to start a node.js server. You can do it with `node {DOCDOKUPLM_HOME}/docdoku-radius-calculator/server.js`
 ----
 
 ###Elastic Search Indexer
