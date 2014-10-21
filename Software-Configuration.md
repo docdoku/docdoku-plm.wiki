@@ -13,7 +13,7 @@ After installation set the MAVEN_HOME environment variable and then from the doc
 
 To build the web client you will need this tools. You can install them with : `npm install -g bower grunt-cli coffee-script`.
 
-In env-dev maven profile, you will need a proxy capable software and you will have to start the client yourself : `grunt serve`. Reed docdoku-plm/docdoku-server/docdoku-server-web/yo/README.md for more details.
+_In env-dev maven profile, you will have to start the client yourself. Reed_ "docdoku-server/docdoku-server-web/yo/README.md" _for more details._
 
 
 ##Configuration
