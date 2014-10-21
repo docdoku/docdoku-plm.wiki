@@ -13,6 +13,8 @@ After installation set the MAVEN_HOME environment variable and then from the doc
 
 To build the web client you will need this tools. You can install them with : `npm install -g bower grunt-cli coffee-script`.
 
+In env-dev maven profile, you will need a proxy capable software and you will have to start the client yourself : `grunt serve`. Reed docdoku-plm/docdoku-server/docdoku-server-web/yo/README.md for more details.
+
 
 ##Configuration
 The configuration of the application is made by editing the file *ejb-jar.xml*. This file is located inside the docdoku-server-ear.ear under the path "docdoku-server-ejb.jar/META-INF/ejb-jar.xml".
