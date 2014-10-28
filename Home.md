@@ -26,6 +26,8 @@ You have a full description of the [Installation Guide](https://github.com/docdo
 
 You may fork or just clone the code on [GitHub](https://github.com/docdoku/docdoku-plm) and then compile and package it with Maven.
 
+You have more information in the [Development Guide](https://github.com/docdoku/docdoku-plm/wiki/Development-Guide).
+
 ## License
 
 AGPL version 3
