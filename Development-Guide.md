@@ -2,6 +2,10 @@
 
 This page describes the intricacies of DocdokuPLM development.
 
+## Code Convention
+
+To know Docdoku coding convention look at [Code Convention](Code Convention).
+
 ## DocdokuPLM web client
 
 ### Prerequisites
