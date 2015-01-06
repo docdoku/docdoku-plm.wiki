@@ -3,25 +3,60 @@ For instance, the CAD files converters are provided as plugins.
 
 ## Available converters
 
-### The OBJ File converter
-The converter relies on a python interpreter. If your server is running on Linux or Mac OS, no need to worry you already have one installed on your system. For Windows just go [there] (http://www.python.org/download/).
+### Meshconv
 
-Then, you have to indicate the path to the python command. For that, inside the docdoku-server-ejb.jar which is itself inside the docdoku-server-ear.ear file, edit the file com/docdoku/server/converters/obj/conf.properties:
+To convert most of the 3D formats, we use meshconv. Please refer to this [page](http://www.cs.princeton.edu/~min/meshconv/) to install it on your server.
 
-    pythonInterpreter=/usr/bin/python
+By default DocdokuPLM will try to use
 
-For Linux and Mac, the value should be correct, for Windows you have to specify yours.
+	/opt/meshconv/meshconv
 
-### The STEP / IGES File converter
+To override this path, you need to modify the following properties file :
+
+	com/docdoku/server/converters/all/conf.properties
+
+Supported formats are dxf,obj,off,ply,stl,3ds,wrl
+
+
+### Freecad
+
+To convert Step and Iges files, we use Freecad.
+
 The converter relies on a python interpreter and the Freecad API. To install Freecad API on your system, refer to this [page](http://sourceforge.net/apps/mediawiki/free-cad/index.php?title=Main_Page)
 You may also need to edit the file depending on the location of FreeCad API : 
 com/docdoku/server/converters/obj/conf.properties:
 
     freeCadLibPath=/usr/lib/freecad/lib
 
+Supported formats are stp,step,igs,iges
+
+### Assimp
+
+To convert other 3D formats, we use assimp. It works with most of collada files, but may fail with other formats.
+
+To install assimp on your system, please refer to this [page](http://assimp.sourceforge.net/main_downloads.html)
+
+By default DocdokuPLM will try to use
+
+	assimp
+
+To override this path, you need to modify the following properties file :
+
+	com/docdoku/server/converters/dae/conf.properties
+
+
+Supported formats are dae,ifc,lwo,x,ac,cob,scn,ms3d
+
+
 ### CATPart converter, CATProduct parser
 These plugins can convert catia geometry files to DAE, and assembly files to xml. They both need a licence key, please contact us to get a licence.
 
-### Radius calculator
-The radius calculator relies on nodejs. To install nodejs on your system, refer to this [page](http://nodejs.org/). The plugin is written in javascript, and uses the same version of THREE.js in the client application. It runs as a server, listening on port 8888, and must be available at runtime, if not the radius of the uploaded geometry won't be computed.
+### Box calculator
+The box calculator relies on nodejs. To install nodejs on your system, refer to this [page](http://nodejs.org/). The plugin is written in javascript, and uses the same version of THREE.js in the client application. It runs as a server, listening on port 8888, and must be available at runtime, if not the box of the uploaded geometry won't be computed.
+
+To run the server, open a terminal and run the following commands :
+
+	cd docdoku-node-server
+	npm install 
+	node server.js
 
