@@ -88,4 +88,7 @@ To run the server, open a terminal and run the following commands :
 	cd docdoku-node-server
 	npm install 
 	node server.js
+	mv lod.o /opt/decimater/lod.o
+	mv main.o /opt/decimater/main.o
+	mv OpenMeshDecimater /opt/decimater/OpenMeshDecimater
 
