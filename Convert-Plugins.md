@@ -72,7 +72,7 @@ To override this path, you need to modify the following properties file :
 
 	com/docdoku/server/converters/utils/conf.properties
 
-If you plan to build the sources yourself, you will need to install [Qt](http://www.qt.io/download/). On ubuntu systems, please refer to this [page](http://doc.ubuntu-fr.org/qt)
+If you plan to build the sources yourself, you will need to install [Qt](http://www.qt.io/download/) and [gcc](https://gcc.gnu.org/). On ubuntu systems, please refer to this [page](http://doc.ubuntu-fr.org/qt)
 
 Open a terminal and enter the following commands
 
