@@ -51,6 +51,23 @@ Supported formats are dae,ifc,lwo,x,ac,cob,scn,ms3d
 ### CATPart converter, CATProduct parser
 These plugins can convert catia geometry files to DAE, and assembly files to xml. They both need a licence key, please contact us to get a licence.
 
+
+### OpenMeshDecimater
+
+To generate 3 LODS, we use a program based on OpenMesh.
+
+To install OpenMesh on your system, please refer to this [page](http://www.openmesh.org/documentation/)
+
+Then you need to copy the decimater binaries or to build it yourself. Please refer to this [page](https://bitbucket.org/caro3801/docdoku) if you want to build the sources
+
+Place the binary in
+
+	/opt/decimater/
+
+To override this path, you need to modify the following properties file :
+
+	com/docdoku/server/converters/utils/conf.properties
+
 ### Box calculator
 The box calculator relies on nodejs. To install nodejs on your system, refer to this [page](http://nodejs.org/). The plugin is written in javascript, and uses the same version of THREE.js in the client application. It runs as a server, listening on port 8888, and must be available at runtime, if not the box of the uploaded geometry won't be computed.
 
