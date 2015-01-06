@@ -34,7 +34,12 @@ Supported formats are stp,step,igs,iges
 
 To convert other 3D formats, we use assimp. It works with most of collada files, but may fail with other formats.
 
-To install assimp on your system, please refer to this [page](http://assimp.sourceforge.net/main_downloads.html)
+To install assimp on your system, please refer to this [page](http://assimp.sourceforge.net/main_downloads.html). 
+
+On ubuntu simply run 
+
+    sudo apt-get intall assimp
+
 
 By default DocdokuPLM will try to use
 
