@@ -61,10 +61,9 @@ These plugins can convert catia geometry files to DAE, and assembly files to xml
 
 To generate 3 LODS, we use a program based on OpenMesh.
 
-To install OpenMesh on your system, please refer to this [page](http://www.openmesh.org/documentation/)
+To install OpenMesh on your system, please refer to this [page](http://www.openmesh.org/documentation/). Make sure ton install OpenMesh in release mode
 
-Then you need to copy the decimater binaries or to build it yourself. Please refer to this [page](https://bitbucket.org/caro3801/docdoku) if you want to build the sources
-
+Then you need to copy the decimater binaries from docdoku-openmesh-decimater folder or to build it yourself. 
 Place the binary in
 
 	/opt/decimater/
@@ -73,8 +72,11 @@ To override this path, you need to modify the following properties file :
 
 	com/docdoku/server/converters/utils/conf.properties
 
+If you plan to build the sources yourself, you will need to install [Qt](http://www.qt.io/download/). On ubuntu systems, please refer to this [page](http://doc.ubuntu-fr.org/qt)
+
+
 ### Box calculator
-The box calculator relies on nodejs. To install nodejs on your system, refer to this [page](http://nodejs.org/). The plugin is written in javascript, and uses the same version of THREE.js in the client application. It runs as a server, listening on port 8888, and must be available at runtime, if not the box of the uploaded geometry won't be computed.
+The box calculator relies on NodeJs. To install NodeJs on your system, refer to this [page](http://nodejs.org/). The plugin is written in javascript, and uses the same version of THREE.js in the client application. It runs as a server, listening on port 8888, and must be available at runtime, if not the box of the uploaded geometry won't be computed.
 
 To run the server, open a terminal and run the following commands :
 
