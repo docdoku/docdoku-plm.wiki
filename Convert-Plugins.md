@@ -38,7 +38,7 @@ To install assimp on your system, please refer to this [page](http://assimp.sour
 
 On ubuntu simply run 
 
-    sudo apt-get intall assimp
+    sudo apt-get intall assimp-utils
 
 
 By default DocdokuPLM will try to use
