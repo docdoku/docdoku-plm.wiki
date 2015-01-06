@@ -61,7 +61,7 @@ These plugins can convert catia geometry files to DAE, and assembly files to xml
 
 To generate 3 LODS, we use a program based on OpenMesh.
 
-To install OpenMesh on your system, please refer to this [page](http://www.openmesh.org/documentation/). Make sure ton install OpenMesh in release mode
+To install OpenMesh on your system, please refer to this [page](http://www.openmesh.org/documentation/). Make sure ton install OpenMesh in release mode (Requirements : Qt 5.3.0, gcc 4.9.1)
 
 Then you need to copy the decimater binaries from docdoku-openmesh-decimater folder or to build it yourself. 
 Place the binary in
