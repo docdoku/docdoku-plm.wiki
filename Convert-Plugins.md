@@ -74,6 +74,11 @@ To override this path, you need to modify the following properties file :
 
 If you plan to build the sources yourself, you will need to install [Qt](http://www.qt.io/download/). On ubuntu systems, please refer to this [page](http://doc.ubuntu-fr.org/qt)
 
+Open a terminal and enter the following commands
+
+    cd docdoku-openmesh-decimater/src
+    qmake OpenMeshDecimater.pro
+    make
 
 ### Box calculator
 The box calculator relies on NodeJs. To install NodeJs on your system, refer to this [page](http://nodejs.org/). The plugin is written in javascript, and uses the same version of THREE.js in the client application. It runs as a server, listening on port 8888, and must be available at runtime, if not the box of the uploaded geometry won't be computed.
