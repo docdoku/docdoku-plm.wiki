@@ -10,7 +10,7 @@ To run **DocDoku**, you need a **JEE 7 Application Server** and a database syste
 
 ### Glassfish
 
-Because DocDoku DMS need a Java EE 7 server you should download [Glassfish](https://glassfish.java.net/download.html) version 4 at least.
+Because DocDoku DMS need a Java EE 7 server you should download [Glassfish](https://glassfish.java.net/download-archive.html) version 4 at least.
 
 
 ### MySQL
