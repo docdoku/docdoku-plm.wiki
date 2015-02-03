@@ -103,6 +103,13 @@ Caution: Sometimes, there's a bug that prevents glassfish to keep those settings
     <property name="digest-algorithm" value="MD5"/>
     <property name="jaas-context" value="jdbcRealm"/> 
 
+
+Then, add to `glassfish_home/domains/domains1/config/login.conf`
+
+    docdokuRealm {
+    	com.sun.enterprise.security.ee.auth.login.JDBCLoginModule required; 
+    };
+
 ## Configuration
 
 Once you're done with the installation, jump to the [configuration page](Software-Configuration).
