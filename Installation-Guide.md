@@ -51,14 +51,14 @@ Start the glassfish server and log into the admin console `http://localhost:4848
 
 Configure the jdbc connection pool. Go under `Resources > JDBC > Connection Pools` and click on `New`. Create your connection pool, you can name it `DocDokuPLMPool`, for the resource type you have to select `javax.sql.ConnectionPoolDataSource` and for the Driver Provider Database select `MySQL`. Then click `Next`.
 
+Note that, depending on the MySQL Driver version, you may have a long list of parameters. Delete them all, and type only the four ones above. If, for some reasons, you prefer to keep all these parameters, check that the url parameter is valid for JEE conventions and includes the database name at its end. Be careful the url parameter may appear twice (as url and URL).
+
 Fill now the parameters like that:
 
     databaseName = docdokuplm
     serverName = localhost
     user = docdokuplm_user
     password = {db password}  //The password you enter during the mysql server configuration 
-
-Note that, depending on the MySQL Driver version, you may have a long list of parameters. Delete them all, and type only the four ones above. If, for some reasons, you prefer to keep all these parameters, check that the url parameter is valid for JEE conventions and includes the database name at its end. Be careful the url parameter may appear twice (as url and URL).
 
 Note also that default MySQL port is `3306`, but you may have another configuration (typically `8889` with MAMP on Mac OS). You may so need to add the port configuration: 
 
