@@ -1,5 +1,3 @@
-# Development Guide #
-
 This page describes the intricacies of DocdokuPLM development.
 
 ## Code Convention
