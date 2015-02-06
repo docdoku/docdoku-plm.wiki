@@ -43,8 +43,7 @@ We commonly use nginx for the project, here is the configuration
         }
     }
 
-
-## HTTPS Proxy example configuration
+    # ssl configuration (requires a certificate)
 
     server {
         listen 8787;
