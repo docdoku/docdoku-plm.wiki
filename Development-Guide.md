@@ -14,7 +14,13 @@ To know Docdoku coding convention look at [Code Convention](Code Convention).
 * git 
 * nginx (or other proxy capable software)
 
+Node modules required as global : grunt-cli bower. To install them run (may requires sudo on linux)
+
+    npm install -g grunt-cli bower
+
 ### Proxy example configuration
+
+We commonly use nginx for the project, here is the configuration
 
     server {
         listen 8989;
@@ -36,6 +42,38 @@ To know Docdoku coding convention look at [Code Convention](Code Convention).
             proxy_pass  http://localhost:9001;
         }
     }
+
+
+## HTTPS Proxy example configuration
+
+server {
+	listen 8787;
+	server_name localhost;
+	ssl on;
+	ssl_certificate     /path/to/local.crt;
+    ssl_certificate_key    /path/to/local.key;
+	
+
+	# DocDoku PLM Server
+	location / {
+		proxy_pass  https://localhost:8181;
+	}    
+	# Websocket application
+		location /mainChannelSocket {
+		proxy_pass https://localhost:8181/mainChannelSocket;
+		proxy_http_version 1.1;
+		proxy_set_header Upgrade $http_upgrade;
+		proxy_set_header Connection "upgrade";	
+		proxy_read_timeout 7200s;
+	}
+	# Grunt server
+		location ~ ^/(bower_components|fonts|sounds|change-management|images|product-management|visualization|css|img|product-structure|document-management|js|server.properties.json) {
+		proxy_pass  http://localhost:9001;
+	}
+}
+
+
+
 
 ### Grunt commands
 
