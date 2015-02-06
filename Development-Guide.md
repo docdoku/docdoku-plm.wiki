@@ -47,10 +47,10 @@ We commonly use nginx for the project, here is the configuration
 ## HTTPS Proxy example configuration
 
     server {
-	listen 8787;
-	server_name localhost;
-	ssl on;
-	ssl_certificate     /path/to/local.crt;
+        listen 8787;
+        server_name localhost;
+        ssl on;
+        ssl_certificate     /path/to/local.crt;
         ssl_certificate_key    /path/to/local.key;
 	
 
