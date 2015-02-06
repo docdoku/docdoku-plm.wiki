@@ -70,12 +70,11 @@ We commonly use nginx for the project, here is the configuration
 		location ~ ^/(bower_components|fonts|sounds|change-management|images|product-management|visualization|css|img|product-structure|document-management|js|server.properties.json) {
 		proxy_pass  http://localhost:9001;
 	}
-}
-
-
-
+    }
 
 ### Grunt commands
+
+Once all is ready you can run the following commands :
 
 * **npm start** : alias for 'npm install && bower install && grunt deploy'
 * **grunt deploy** : build and deploy the entire webapp on a running docdokuplm server
