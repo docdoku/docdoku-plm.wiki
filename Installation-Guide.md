@@ -110,6 +110,8 @@ Then, add to `glassfish_home/domains/domains1/config/login.conf`
     	com.sun.enterprise.security.ee.auth.login.JDBCLoginModule required; 
     };
 
+In `Configuration > server-config > JVM Settings`, in the tab `JVM Option`, you need to add the option `-Dfile.encoding=UTF-8`
+
 ## Configuration
 
 Once you're done with the installation, jump to the [configuration page](Software-Configuration).
