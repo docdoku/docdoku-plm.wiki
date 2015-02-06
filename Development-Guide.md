@@ -54,15 +54,15 @@ We commonly use nginx for the project, here is the configuration
 
         # DocDoku PLM Server
         location / {
-                proxy_pass  https://localhost:8181;
+            proxy_pass  https://localhost:8181;
         }    
         # Websocket application
         location /mainChannelSocket {
-                proxy_pass https://localhost:8181/mainChannelSocket;
-                proxy_http_version 1.1;
-                proxy_set_header Upgrade $http_upgrade;
-                proxy_set_header Connection "upgrade";	
-                proxy_read_timeout 7200s;
+            proxy_pass https://localhost:8181/mainChannelSocket;
+            proxy_http_version 1.1;
+            proxy_set_header Upgrade $http_upgrade;
+            proxy_set_header Connection "upgrade";	
+            proxy_read_timeout 7200s;
         }
         # Grunt server
             location ~ ^/(bower_components|fonts|sounds|change-management|images|product-management|visualization|css|img|product-structure|document-management|js|server.properties.json) {
