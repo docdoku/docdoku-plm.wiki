@@ -57,7 +57,7 @@ We commonly use nginx for the project, here is the configuration
                 proxy_pass  https://localhost:8181;
         }    
         # Websocket application
-                location /mainChannelSocket {
+        location /mainChannelSocket {
                 proxy_pass https://localhost:8181/mainChannelSocket;
                 proxy_http_version 1.1;
                 proxy_set_header Upgrade $http_upgrade;
