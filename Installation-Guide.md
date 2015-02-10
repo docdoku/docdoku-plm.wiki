@@ -4,7 +4,7 @@ This page covers the installation and configuration of the software required to 
 
 ## Prerequisite Softwares
 
-DocDokuPLM is a Java application, thus you have to install Java JDK version 8.
+DocDokuPLM is a Java application, thus you have to install Java JDK version 8 first.
 To run **DocDokuPLM**, you also need a **JEE 7 Application Server** and a database system.
 
 **Glassfish 4** and **MySQL 5.5** (or MariaDB) are our preferable choices but any JEE 7 compliant server works as well as SQLServer or Oracle for the RDMS part.
