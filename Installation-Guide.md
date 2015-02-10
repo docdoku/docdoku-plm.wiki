@@ -1,16 +1,17 @@
 # Introduction #
 
-This page covers the installation and configuration of the software required to run the DocDoku application. After that, you could jump to the [configuration page](Software-Configuration).
+This page covers the installation and configuration of the software required to run the DocDokuPLM application. After that, you could jump to the [configuration page](Software-Configuration).
 
 ## Prerequisite Softwares
 
-To run **DocDoku**, you need a **JEE 7 Application Server** and a database system.
+DocDokuPLM is a Java application, thus you have to install Java JDK version 8.
+To run **DocDokuPLM**, you also need a **JEE 7 Application Server** and a database system.
 
 **Glassfish 4** and **MySQL 5.5** (or MariaDB) are our preferable choices but any JEE 7 compliant server works as well as SQLServer or Oracle for the RDMS part.
 
 ### Glassfish
 
-Because DocDoku DMS need a Java EE 7 server you should download [Glassfish](https://glassfish.java.net/download-archive.html) version 4 at least. Some issues have been reported on Glassfish 4.1 so it is preferable to stick on version 4.0.
+Because DocDokuPLM DMS need a Java EE 7 server you should download [Glassfish](https://glassfish.java.net/download-archive.html) version 4 at least. Some issues have been reported on Glassfish 4.1 so it is preferable to stick on version 4.0.
 
 
 ### MySQL
@@ -31,10 +32,10 @@ However, some versions of LibreOffice seem to generate issues, in this case it's
 
 Edit your mysql configuration file (my.cnf) and check that you have enabled INNODB as the default engine, this is the case since version 5.5.
 
-Log into MySQL to create the docdoku database with the following command:
+Log into MySQL to create the DocDokuPLM database with the following command:
 `CREATE DATABASE docdokuplm;`
 
-Then create the MySQL user for the DocDoku application: 
+Then create the MySQL user for the DocDokuPLM application: 
 `GRANT ALL PRIVILEGES ON docdokuplm.* TO 'docdokuplm_user'@'localhost' IDENTIFIED BY 'password';`
 
 Of course, you may specify a better password or change `localhost` to the hostname of the glassfish server if it's not installed on the same machine than MySQL.
@@ -114,4 +115,4 @@ In `Configuration > server-config > JVM Settings`, in the tab `JVM Option`, you 
 
 ## Configuration
 
-Once you're done with the installation, jump to the [configuration page](Software-Configuration).
+Once you are done with the installation, jump to the [configuration page](Software-Configuration).
