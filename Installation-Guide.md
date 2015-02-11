@@ -7,7 +7,7 @@ This page covers the installation and configuration of the software required to 
 DocDokuPLM is a Java application, thus you have to install Java JDK version 8 first.
 To run **DocDokuPLM**, you also need a **JEE 7 Application Server** and a database system.
 
-**Glassfish 4** and **MySQL 5.5** (or MariaDB) are our preferable choices but any JEE 7 compliant server works as well as SQLServer or Oracle for the RDMS part.
+**Glassfish 4** and **MySQL 5.5** are our preferable choices but any JEE 7 compliant server works as well as SQLServer or Oracle for the RDMS part.
 
 ### Glassfish
 
@@ -114,13 +114,6 @@ Caution: Sometimes, there's a bug that prevents glassfish to keep those settings
     <property name="encoding" value="Hex"/>
     <property name="charset" value="UTF-8"/>
     <property name="jaas-context" value="jdbcRealm"/> 
-
-
-Then, add to `glassfish_home/domains/domains1/config/login.conf`
-
-    docdokuRealm {
-    	com.sun.enterprise.security.ee.auth.login.JDBCLoginModule required; 
-    };
 
 In `Configuration > server-config > JVM Settings`, in the tab `JVM Option`, you need to add the option `-Dfile.encoding=UTF-8`
 
