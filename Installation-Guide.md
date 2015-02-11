@@ -96,8 +96,9 @@ Now, we need to create a security realm in `Configuration > server-config > Secu
     Group Name Column = GROUPNAME
     Password Encryption Algorithm = NONE
     Digest Algorithm = MD5
+    Encoding = Hex
+    Charset = UTF-8
 
-Make sure the Digest Algorithm is also in MD5.
 
 Caution: Sometimes, there's a bug that prevents glassfish to keep those settings. In this case, edit the xml file located in `glassfish_home/domains/domains1/domain.xml` and then in section `<auth-realm classname="com.sun.enterprise.security.auth.realm.jdbc.JDBCRealm" name="docdokuRealm">`, add:
 
@@ -110,6 +111,8 @@ Caution: Sometimes, there's a bug that prevents glassfish to keep those settings
     <property name="group-table" value="USERGROUPMAPPING"/>
     <property name="digestrealm-password-enc-algorithm" value="MD5"></property>
     <property name="digest-algorithm" value="MD5"/>
+    <property name="encoding" value="Hex"/>
+    <property name="charset" value="UTF-8"/>
     <property name="jaas-context" value="jdbcRealm"/> 
 
 
