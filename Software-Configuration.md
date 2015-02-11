@@ -23,7 +23,7 @@ _In env-dev maven profile, you will have to start the client yourself. Read [Doc
 
 The configuration of the application is made by editing the file *ejb-jar.xml*. This file is located inside the docdoku-server-ear.ear under the path "docdoku-server-ejb.jar/META-INF/ejb-jar.xml".
 
-To modify this file, you can either extract the docdoku-server-ear.ear file (with the jar command), make the modifications and then recreate the archive file or perform the modifications directly inside the ear file. A tool like [http://www.7-zip.org 7-zip] on Windows is able to do that.
+To modify this file, you can either extract the docdoku-server-ear.ear file (with the jar command), make the modifications and then recreate the archive file or perform the modifications directly inside the ear file. A tool like [7-zip](http://www.7-zip.org) on Windows is able to do that.
  
 ----
 
