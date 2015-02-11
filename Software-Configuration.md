@@ -1,11 +1,14 @@
 # Introduction #
 
-Once the prerequisite software have been [installed](Installation-Guide), it's time to deploy this application itself. This part is explained in this page.
+Once the prerequisite software have been [installed](Installation-Guide), it's time to deploy this application itself. This part is explained in this page. You can either build the EAR from source or you can download it from [Docdoku PLM website](http://www.docdokuplm.com/download/) and jump to the configuration part.
 
 ##Build
-To build the project you need [maven](http://maven.apache.org/).
 
-After installation set the MAVEN_HOME environment variable and then from the docdokuplm root directory:
+To build the software you will need few more software.
+* [Maven](http://maven.apache.org/) : Don't forget to set the MAVEN_HOME environment variable.
+* [NodeJS](http://nodejs.org/download/)
+
+From the docdokuplm root directory:
 
     mvn install 
 
@@ -17,6 +20,7 @@ _In env-dev maven profile, you will have to start the client yourself. Read [Doc
 
 
 ##Configuration
+
 The configuration of the application is made by editing the file *ejb-jar.xml*. This file is located inside the docdoku-server-ear.ear under the path "docdoku-server-ejb.jar/META-INF/ejb-jar.xml".
 
 To modify this file, you can either extract the docdoku-server-ear.ear file (with the jar command), make the modifications and then recreate the archive file or perform the modifications directly inside the ear file. A tool like [http://www.7-zip.org 7-zip] on Windows is able to do that.
@@ -66,18 +70,6 @@ the parameters to set are:
 *com.docdoku.server.viewers.ooHome*: the path to the OpenOffice or LibreOffice installation. "/opt/openoffice.org3" on the example, could be "C:\Program Files\OpenOffice.org 3" on Windows.
 
 *com.docdoku.server.viewers.ooPort*: the port on which OpenOffice/LibreOffice will accept requests. "8100", the default port, should be fine.
-
-----
-
-###CAD converter
-
-If you want to setup CAD files converters just follow these [instructions] (Convert-Plugins).
-
-----
-
-###Elastic Search Indexer
-
-If you want to allow document search or product part search you will have to install Elastic Search. Follow these [instructions] (indexing-Plugins).
 
 ##Deployment
 
