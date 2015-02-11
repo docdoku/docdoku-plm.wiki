@@ -20,6 +20,6 @@ If you plan to use a different cluster, change the elasticsearch configuration f
   
     cluster.name: myclustername
 
-Then update the conf.proteries files and report the cluster name
+Then update the conf.properties files and report the cluster name
 
     cluster.name=myclustername
