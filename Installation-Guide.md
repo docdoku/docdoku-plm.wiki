@@ -13,10 +13,9 @@ To run **DocDokuPLM**, you also need a **JEE 7 Application Server** and a databa
 
 Because DocDokuPLM DMS need a Java EE 7 server you should download [Glassfish](https://glassfish.java.net/download-archive.html) version 4 at least. Some issues have been reported on Glassfish 4.1 so it is preferable to stick on version 4.0.
 
-
 ### MySQL
 
-To download MySQL version 5 just follow this [http://dev.mysql.com/downloads/mysql/ link].
+To download MySQL version 5 just follow this [link](http://dev.mysql.com/downloads/mysql/ link).
  
 Don't forget to copy a version of the [JDBC driver](http://www.mysql.fr/downloads/connector/j/), unzip the file and copy the *.jar file (i.e. mysql-connector-java-5.1.25-bin.jar) into `{glassfish install dir}/domains/domain1/lib` folder. 
 By entering `apt-get install libmysql-java` the jdbc jar file will be copied into /usr/share/java folder.
@@ -27,8 +26,17 @@ To be able to generate PDF files, we need to [download](http://www.libreoffice.o
 
 However, some versions of LibreOffice seem to generate issues, in this case it's preferable to install [OpenOffice](http://www.openoffice.org/) instead.
 
+### CAD converter
 
-## MySQL Configuration
+If you want to setup CAD files converters just follow these [instructions] (Convert-Plugins).
+
+### Elastic Search Indexer
+
+If you want to allow document search or product part search you will have to install Elastic Search. Follow these [instructions] (indexing-Plugins).
+
+## Prerequisite Softwares Configuration
+
+### MySQL Configuration
 
 Edit your mysql configuration file (my.cnf) and check that you have enabled INNODB as the default engine, this is the case since version 5.5.
 
@@ -41,14 +49,14 @@ Then create the MySQL user for the DocDokuPLM application:
 Of course, you may specify a better password or change `localhost` to the hostname of the glassfish server if it's not installed on the same machine than MySQL.
 
 
-## Glassfish Configuration
+### Glassfish Configuration
 
 Start the glassfish server and log into the admin console `http://localhost:4848`.
 
  
-### JDBC
+#### JDBC
 
-##### JDBC Connection Pools
+###### JDBC Connection Pools
 
 Configure the jdbc connection pool. Go under `Resources > JDBC > Connection Pools` and click on `New`. Create your connection pool, you can name it `DocDokuPLMPool`, for the resource type you have to select `javax.sql.ConnectionPoolDataSource` and for the Driver Provider Database select `MySQL`. Then click `Next`.
 
@@ -67,15 +75,15 @@ Note also that default MySQL port is `3306`, but you may have another configurat
 
 Finally, save and check your configuration by clicking on `Ping`. 
 
-##### JDBC Resources
+###### JDBC Resources
 
 Go under `Resources > JDBC > JDBC Resources` and create the jdbc resource associated with the `DocDokuPLMPool`, enter `jdbc/docdokuPU` as the JNDI name. 
 
-### Mail
+#### Mail
 
 On `Resources > JavaMail Sessions`, add a mail session with `mail/docdokuSMTP` for the JNDI name, and fill your mail configuration.
  
-###Security
+#### Security
 
 Now, we need to create a security realm in `Configuration > server-config > Security > Realms`. We name it `docdokuRealm`, its type should be `com.sun.enterprise.security.auth.realm.jdbc.JDBCRealm` with the following name/value parameters:
 
@@ -113,6 +121,6 @@ Then, add to `glassfish_home/domains/domains1/config/login.conf`
 
 In `Configuration > server-config > JVM Settings`, in the tab `JVM Option`, you need to add the option `-Dfile.encoding=UTF-8`
 
-## Configuration
+## PLM Configuration & Installation
 
-Once you are done with the installation, jump to the [configuration page](Software-Configuration).
+Once you are done with the installation of prerequisite software, jump to the [configuration page](Software-Configuration).
