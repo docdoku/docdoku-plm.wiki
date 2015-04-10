@@ -30,6 +30,17 @@ com/docdoku/server/converters/obj/conf.properties:
 
 Supported formats are stp,step,igs,iges
 
+### IfcOpenShell
+
+To convert IFC files to, we use IfcOpenShell.
+
+The converter relies on IfcOpenShell CLI. To install it on your system, refer to this [page](http://ifcopenshell.org/ifcconvert.html). You may also need to edit the file depending on the location of IfcOpenShell executable : 
+
+com/docdoku/server/converters/ifc/conf.properties:
+
+    ifc_convert_path=/opt/ifcconvert/IfcConvert
+
+
 ### Assimp
 
 To convert other 3D formats, we use assimp. It works with most of collada files, but may fail with other formats.
