@@ -38,7 +38,7 @@ We commonly use nginx for the project, here is the configuration
             proxy_read_timeout 7200s;
         }
         # Grunt server
-        location ~ ^/(bower_components|fonts|sounds|change-management|images|product-management|visualization|css|img|product-structure|document-management|js|server.properties.json) {
+        location ~ ^/(bower_components|fonts|sounds|change-management|images|product-management|visualization|css|img|product-structure|document-management|organization-management|js|server.properties.json) {
             proxy_pass  http://localhost:9001;
         }
     }
