@@ -23,3 +23,15 @@ If you plan to use a different cluster, change the elasticsearch configuration f
 Then update the conf.properties file and report the cluster name
 
     cluster.name=myclustername
+
+## Dynamic Scripting
+The indexing facility require the dynamic scripting enabled on elasticsearch.
+To enable this functionnality, in elasticsearch change the elasticsearch configuration file and add this line:
+
+     script.inline: on  //for elasticsearch 2.*
+
+or 
+
+     script.disable_dynamic: false  //for elasticsearch 1.4+
+
+
