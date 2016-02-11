@@ -15,7 +15,7 @@ DocDokuPLM need a Java EE 7 server. For DocDokuPLM version 2.0 (latest stable re
 
 ### MySQL
 
-To download MySQL version 5 just follow this [link](http://dev.mysql.com/downloads/mysql/ link).
+To download MySQL version 5 just follow this [link](http://dev.mysql.com/downloads/mysql/).
  
 Don't forget to copy a version of the [JDBC driver](http://www.mysql.fr/downloads/connector/j/), unzip the file and copy the *.jar file (i.e. mysql-connector-java-5.1.25-bin.jar) into `{glassfish install dir}/domains/domain1/lib` folder. 
 By entering `apt-get install libmysql-java` the jdbc jar file will be copied into /usr/share/java folder.
