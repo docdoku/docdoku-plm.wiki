@@ -122,6 +122,8 @@ Caution: Sometimes, there's a bug that prevents glassfish to keep those settings
     <property name="charset" value="UTF-8"/>
     <property name="jaas-context" value="jdbcRealm"/> 
 
+#### JVM
+
 In `Configurations > server-config > JVM Settings`, in the tab `JVM Option`, you need to add the option `-Dfile.encoding=UTF-8`
 
 ## PLM Configuration & Installation
