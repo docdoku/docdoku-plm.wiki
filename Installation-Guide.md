@@ -22,9 +22,7 @@ By entering `apt-get install libmysql-java` the jdbc jar file will be copied int
 
 ### LibreOffice or OpenOffice
 
-To be able to generate PDF files, we need to [download](http://www.libreoffice.org/) and install LibreOffice version 3. On Linux system, LibreOffice is provided as a regular package, for example on debian based distrib you can just enter : `sudo apt-get install libreoffice-common`
-
-However, some versions of LibreOffice seem to generate issues, in this case it's preferable to install [OpenOffice](http://www.openoffice.org/) instead.
+To be able to generate PDF files, we need to [download](http://www.libreoffice.org/) and install LibreOffice version 4. On Linux system, LibreOffice is provided as a regular package, for example on debian based distrib you can just enter : `sudo apt-get install libreoffice`
 
 ### CAD converter
 
