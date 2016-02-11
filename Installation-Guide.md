@@ -30,9 +30,9 @@ If you want to setup CAD files converters just follow these [instructions] (Conv
 
 ### Elastic Search Indexer
 
-If you want to allow document search or product part search you will have to install Elastic Search. Follow these [instructions] (indexing-Plugins).
+If you want to allow document search or product part search you will have to install Elastic Search. Follow these [instructions] (Search Engine).
 
-## Prerequisite Softwares Configuration
+## Prerequisite Software Configuration
 
 ### MySQL Configuration
 
