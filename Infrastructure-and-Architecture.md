@@ -2,7 +2,7 @@
 
 ## Operating System
 
-DocDokuPLM is a standard Java EE 1.6 application, hence developed in Java language using Java SE 1.6.
+DocDokuPLM is a standard Java EE 7 application, developed mostly in Java language using Java SE 8.
 Obviously rely also third-party libraries, we make our best to select open and portable software widely adopted. Thus DocDokuPLM has a big chance to run on your OS of choice.
 Among them, we guarantee DocDokuPLM can run optimally on the operating system below:
 
@@ -19,7 +19,7 @@ Among them, we guarantee DocDokuPLM can run optimally on the operating system be
 DocDokuPLM is built on the Java EE (Enterprise Edition) version 6 software stack. That means the application needs a certified Java EE 6 Full Profile to run properly. We support the following Java server:
 
 * JBoss (version 7.1  and above)
-* Glassfish (version 3.1 and above)
+* Glassfish (version 4 and above)
 * Oracle WebLogic Server (from version 12c)
 * IBM WebSphere Application Server (from version 8)
 
@@ -36,9 +36,8 @@ As an enterprise application, our software requires a RDMS (Relational Database 
 
 The client front-end relies on standard web technologies, so only a internet browser is needed to use DocDokuPLM. Because we make an intensive use of HTML5 features a modern browser is required, like these ones:
 
-* **Google Chrome** (starting at version 21)
-* Mozilla Firefox (from version 15)
-* Apple Safari (from version 6)
-* Opera browser (version 12 and superior)
+* **Google Chrome** (latest version)
+* Mozilla Firefox (latest version)
+* Apple Safari (latest version)
+* Microsoft Edge
 
-However, because some APIs we used are under draft specification, we can only insure the application behaves as expected on Google Chrome. In the near futur, we hope we could recommend Microsoft Internet 10 which is still under development. 
