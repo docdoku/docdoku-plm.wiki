@@ -20,7 +20,7 @@ To download MySQL version 5 just follow this [link](http://dev.mysql.com/downloa
 Don't forget to copy a version of the [JDBC driver](http://www.mysql.fr/downloads/connector/j/), unzip the file and copy the *.jar file (i.e. mysql-connector-java-5.1.25-bin.jar) into `{glassfish install dir}/domains/domain1/lib` folder. 
 By entering `apt-get install libmysql-java` the jdbc jar file will be copied into /usr/share/java folder.
 
-### LibreOffice or OpenOffice
+### LibreOffice
 
 To be able to generate PDF files, we need to [download](http://www.libreoffice.org/) and install LibreOffice version 4. On Linux system, LibreOffice is provided as a regular package, for example on debian based distrib you can just enter : `sudo apt-get install libreoffice`
 
@@ -58,8 +58,9 @@ Start the glassfish server and log into the admin console `http://localhost:4848
 
 Configure the jdbc connection pool. Go under `Resources > JDBC > Connection Pools` and click on `New`. Create your connection pool, you can name it `DocDokuPLMPool`, for the resource type you have to select `javax.sql.ConnectionPoolDataSource` and for the Driver Provider Database select `MySQL`. Then click `Next`.
 
-Note that, depending on the MySQL Driver version, you may have a long list of parameters. Delete them all, and type only the four ones above. If, for some reasons, you prefer to keep all these parameters, check that the url parameter is valid for JEE conventions and includes the database name at its end. Be careful the url parameter may appear twice (as url and URL).
+Note that, depending on the application server, you may have a long list of parameters. Delete them all, and type only the four ones above. If, for some reasons, you prefer to keep all these parameters, check that the url parameter is valid for JEE conventions and includes the database name at its end. Be careful the url parameter may appear twice (as url and URL).
 
+Select Transaction Isolation = read_uncommitted
 Fill now the parameters like that:
 
     databaseName = docdokuplm
