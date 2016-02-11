@@ -11,10 +11,6 @@ This is the main branch containing all the tested modifications and approved fea
 
 This branch is used for the development of the next release.
 
-## public-cloud
-
-This branch reflects the current state of the cloud platform docdokuplm.net.
-
 ## feature-
 
 Every feature is developed in its own branch prefixed by "feature-". When completed this branch will be merged into dev branch.
