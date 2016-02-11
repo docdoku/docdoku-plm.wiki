@@ -60,7 +60,7 @@ Configure the jdbc connection pool. Go under `Resources > JDBC > Connection Pool
 
 Note that, depending on the application server, you may have a long list of parameters. Delete them all, and type only the four ones above. If, for some reasons, you prefer to keep all these parameters, check that the url parameter is valid for JEE conventions and includes the database name at its end. Be careful the url parameter may appear twice (as url and URL).
 
-Select Transaction Isolation = read_uncommitted
+Select Transaction Isolation = read-committed
 
 Fill now the parameters like that:
 
