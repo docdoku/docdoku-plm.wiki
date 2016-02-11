@@ -83,9 +83,16 @@ Go under `Resources > JDBC > JDBC Resources` and create the jdbc resource associ
 
 On `Resources > JavaMail Sessions`, add a mail session with `mail/docdokuSMTP` for the JNDI name, and fill your mail configuration.
  
+#### Service HTTP
+
+Now, we need to fine-tune the HTTP service in `Configurations > server-config > Network Config > http-listener-1` with the following parameters:
+
+    Upload Timeout = disable
+    Request Timeout = -1
+
 #### Security
 
-Now, we need to create a security realm in `Configuration > server-config > Security > Realms`. We name it `docdokuRealm`, its type should be `com.sun.enterprise.security.auth.realm.jdbc.JDBCRealm` with the following name/value parameters:
+Now, we need to create a security realm in `Configurations > server-config > Security > Realms`. We name it `docdokuRealm`, its type should be `com.sun.enterprise.security.auth.realm.jdbc.JDBCRealm` with the following name/value parameters:
 
     JAAS Context = jdbcRealm
     JNDI = jdbc/docdokuPU
@@ -115,7 +122,7 @@ Caution: Sometimes, there's a bug that prevents glassfish to keep those settings
     <property name="charset" value="UTF-8"/>
     <property name="jaas-context" value="jdbcRealm"/> 
 
-In `Configuration > server-config > JVM Settings`, in the tab `JVM Option`, you need to add the option `-Dfile.encoding=UTF-8`
+In `Configurations > server-config > JVM Settings`, in the tab `JVM Option`, you need to add the option `-Dfile.encoding=UTF-8`
 
 ## PLM Configuration & Installation
 
