@@ -1,6 +1,6 @@
 ## Why a branching model?
 
-DocDokuPLM is an Open Source project. So everybody can create a branch and push modifications on this project. 
+DocDokuPLM is an Open Source project. So everybody can fork and then propose modifications through a pull request. 
 To be able to keep the repository clear and understandable to everyone, we introduce a convention for the branches.
 
 ## master
