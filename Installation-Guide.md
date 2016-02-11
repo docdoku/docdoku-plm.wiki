@@ -85,9 +85,9 @@ On `Resources > JavaMail Sessions`, add a mail session with `mail/docdokuSMTP` f
  
 #### Service HTTP
 
-Now, we need to fine-tune the HTTP service in `Configurations > server-config > Network Config > http-listener-1` with the following parameters:
+Now, we need to fine tune the HTTP service in `Configurations > server-config > Network Config > http-listener-1` with the following parameters:
 
-    Upload Timeout = disable
+    Upload Timeout = disabled
     Request Timeout = -1
 
 #### Security
