@@ -22,40 +22,54 @@ Node modules required as global : grunt-cli bower. To install them run (may requ
 
 We commonly use nginx for the project, here is the configuration
 
+
+#### HTTP
+
     server {
         listen 8989;
-        server_name localhost;
-        # DocDoku PLM Server
+        server_name localhost;	
+
+        # Static grunt server
         location / {
+            proxy_pass  http://localhost:9001;
+        }
+
+        # Webservices REST
+        location /api {
             proxy_pass  http://localhost:8080;
         }    
+
         # Websocket application
         location /mainChannelSocket {
             proxy_pass http://localhost:8080/mainChannelSocket;
             proxy_http_version 1.1;
             proxy_set_header Upgrade $http_upgrade;
-            proxy_set_header Connection "upgrade";		
+            proxy_set_header Connection "upgrade";	
             proxy_read_timeout 7200s;
-        }
-        # Grunt server
-        location ~ ^/(bower_components|fonts|sounds|change-management|images|product-management|visualization|css|img|product-structure|document-management|organization-management|js|server.properties.json) {
-            proxy_pass  http://localhost:9001;
         }
     }
 
-    # ssl configuration (requires a certificate)
+#### HTTPS
 
     server {
         listen 8787;
         server_name localhost;
+
+        # SSL Configuration
         ssl on;
         ssl_certificate     /path/to/local.crt;
         ssl_certificate_key    /path/to/local.key;
 
-        # DocDoku PLM Server
+        # Static grunt server
         location / {
-            proxy_pass  https://localhost:8181;
+            proxy_pass  http://localhost:9001;
+        }
+
+        # Webservices REST
+        location /api {
+	    proxy_pass  https://localhost:8181;
         }    
+
         # Websocket application
         location /mainChannelSocket {
             proxy_pass https://localhost:8181/mainChannelSocket;
@@ -64,11 +78,8 @@ We commonly use nginx for the project, here is the configuration
             proxy_set_header Connection "upgrade";	
             proxy_read_timeout 7200s;
         }
-        # Grunt server
-            location ~ ^/(bower_components|fonts|sounds|change-management|images|product-management|visualization|css|img|product-structure|document-management|js|server.properties.json) {
-            proxy_pass  http://localhost:9001;
-        }
     }
+
 
 ### Grunt commands
 
