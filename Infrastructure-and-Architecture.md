@@ -18,7 +18,8 @@ Among them, we guarantee DocDokuPLM can run optimally on the operating system be
 DocDokuPLM is built on the Java EE (Enterprise Edition) version 6 software stack. That means the application needs a certified Java EE 6 Full Profile to run properly. We support the following Java server:
 
 * JBoss EAP (version 7 and above)
-* Glassfish / Payara (from version 4.1)
+* Glassfish (version 4.0 for release 2.0 )
+* Payara (version 4.1 for next release 2.5 )
 * Oracle WebLogic Server (from version 12.1.3)
 * IBM WebSphere Liberty (from version 8)
 
