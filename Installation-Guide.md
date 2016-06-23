@@ -126,6 +126,6 @@ Caution: Sometimes, there's a bug that prevents glassfish to keep those settings
 
 In `Configurations > server-config > JVM Settings`, in the tab `JVM Option`, you need to add the option `-Dfile.encoding=UTF-8`
 
-## PLM Configuration & Installation
+## Software Configuration & Installation
 
 Once you are done with the installation of prerequisite software, jump to the [configuration page](Software-Configuration).
