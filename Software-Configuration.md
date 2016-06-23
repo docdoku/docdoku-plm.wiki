@@ -2,7 +2,7 @@
 
 Once the prerequisite software have been [installed](Installation-Guide), it's time to deploy this application itself. This part is explained in this page. 
 
-You can either build the EAR from source or you can download it from [Docdoku PLM website](http://www.docdokuplm.com/download/) and jump to the configuration part.
+You can either build the EAR from source or you can download it from [DocDokuPLM website](http://www.docdokuplm.com/download/) and jump to the configuration part.
 
 ##Build
 
