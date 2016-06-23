@@ -18,7 +18,7 @@ From the docdokuplm root directory:
 
 To build the web client you will need this tools. You can install them with : `npm install -g bower grunt-cli coffee-script`.
 
-_In env-dev maven profile, you will have to start the client yourself. Read [DocdokuPLM web client](Development-Guide#docdokuplm-web-client) for more details._
+_In env-dev maven profile, you will have to start the client yourself. Read [DocDokuPLM web client](Development-Guide#docdokuplm-web-client) for more details._
 
 
 ##Configuration
