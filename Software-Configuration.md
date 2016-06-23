@@ -16,9 +16,9 @@ From the docdokuplm root directory:
 
 ### Bower, Grunt-cli & Coffee-script
 
-To build the web client you will need this tools. You can install them with : `npm install -g bower grunt-cli coffee-script`.
+To build the web client you will need this tools. You can install them with: `npm install -g bower grunt-cli coffee-script`.
 
-_In env-dev maven profile, you will have to start the client yourself. Read [DocDokuPLM web client](Development-Guide#docdokuplm-web-client) for more details._
+_With env-dev maven profile, you will have to start the client yourself. Read [DocDokuPLM web client](Development-Guide#docdokuplm-web-client) for more details._
 
 
 ##Configuration
@@ -62,7 +62,7 @@ the parameters to set are:
 
 ###pdf converter
 
-The configuration for the pdf converter is located in the property file /com/docdoku/server/viewers/conf.properties :
+The configuration for the pdf converter is located in the property file /com/docdoku/server/viewers/conf.properties:
 
     com.docdoku.server.viewers.ooHome=/opt/openoffice.org3
     com.docdoku.server.viewers.ooPort=8100
