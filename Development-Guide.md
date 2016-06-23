@@ -1,20 +1,21 @@
-This page describes the intricacies of DocdokuPLM development.
+This page describes the intricacies of DocDokuPLM development.
 
 ## Code Convention
 
-To know Docdoku coding convention look at [Code Convention](Code Convention).
+To know DocDoku coding convention look at [Code Convention](Code Convention).
 
-## DocdokuPLM web client
+## DocDokuPLM web client
 
+By "DocDokuPLM web client" we mean the web based (HTML UI) front-end. Since DocDokuPLM is a modular platform, the software core engine and the web UI are two distinct components.
 ### Prerequisites
 
-* DocdokuPLM server
+* DocDokuPLM server (core engine)
 * node >= 10.0
 * npm 
 * git 
 * nginx (or other proxy capable software)
 
-Node modules required as global : grunt-cli bower. To install them run (may requires sudo on linux)
+Node modules required as global: grunt-cli bower. To install them run (may requires sudo on linux)
 
     npm install -g grunt-cli bower
 
