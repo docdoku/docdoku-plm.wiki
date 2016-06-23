@@ -84,11 +84,11 @@ We commonly use nginx for the project, here is the configuration
 
 ### Grunt commands
 
-Once all is ready you can run the following commands :
+Once all is ready you can run the following commands:
 
-* **npm start** : alias for 'npm install && bower install && grunt deploy'
-* **grunt deploy** : build and deploy the entire webapp on a running docdokuplm server
-* **grunt build** : build all modules
-* **grunt serve** : serve the application files on port 9001
-* **grunt copy:webapp** : copy all built files to the server
-* **grunt clean:webapp** : remove all deployed files
+* **npm start**: alias for 'npm install && bower install && grunt deploy'
+* **grunt deploy**: build and deploy the entire webapp on a running docdokuplm server
+* **grunt build**: build all modules
+* **grunt serve**: serve the application files on port 9001
+* **grunt copy:webapp**: copy all built files to the server
+* **grunt clean:webapp**: remove all deployed files
