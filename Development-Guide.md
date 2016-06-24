@@ -10,7 +10,7 @@ By "DocDokuPLM web client" we mean the web based (HTML UI) front-end. Since DocD
 ### Prerequisites
 
 * DocDokuPLM server (core engine)
-* node >= 10.0
+* node >= 4.2.6
 * npm 
 * git 
 * nginx (or other proxy capable software)
