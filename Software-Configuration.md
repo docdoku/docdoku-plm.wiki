@@ -14,9 +14,9 @@ From the docdokuplm root directory:
 
     mvn install 
 
-### Bower, Grunt-cli & Coffee-script
+### Bower, Grunt-cli
 
-To build the web client you will need this tools. You can install them with: `npm install -g bower grunt-cli coffee-script`.
+To build the web client you will need this tools. You can install them with: `npm install -g bower grunt-cli`.
 
 _With env-dev maven profile, you will have to start the client yourself. Read [DocDokuPLM web client](Development-Guide#docdokuplm-web-client) for more details._
 
