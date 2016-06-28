@@ -33,6 +33,11 @@ We commonly use nginx for the project, here is the configuration
         # Static grunt server
         location / {
             proxy_pass  http://localhost:9001;
+
+            # OR If you want to serve static files directly :
+            # root /path/to/docdoku-web-front/dist;
+            # expires 30d;
+            # access_log off;
         }
 
         # Webservices REST
@@ -80,6 +85,42 @@ We commonly use nginx for the project, here is the configuration
             proxy_read_timeout 7200s;
         }
     }
+
+### Apache2 virtualhost configuration
+
+    <VirtualHost *:8889>
+
+        ServerName localhost
+        DocumentRoot /path/to/docdoku-web-front/dist
+
+        ProxyPreserveHost On
+        ProxyRequests On
+        RewriteEngine On
+
+        RewriteCond %{REQUEST_URI}  ^/mainChannelSocket    [NC]
+        RewriteCond %{QUERY_STRING} transport=websocket    [NC]
+        RewriteRule /(.*)           ws://localhost:8080/mainChannelSocket/$1 [P,L]
+
+        ProxyPass /mainChannelSocket ws://localhost:8080/mainChannelSocket
+        ProxyPassReverse /mainChannelSocket ws://localhost:8080/mainChannelSocket
+
+        ProxyPass /api http://localhost:8080/api
+        ProxyPassReverse /api http://localhost:8080/api
+
+
+        <Directory />
+                Options FollowSymLinks
+                AllowOverride None
+        </Directory>
+
+        <Directory /path/to/docdoku-web-front/dist>
+                Order allow,deny
+                Allow from all
+                Require all granted
+        </Directory>
+
+    </VirtualHost>
+
 
 
 ### Grunt commands
