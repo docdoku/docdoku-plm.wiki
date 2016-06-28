@@ -121,6 +121,9 @@ We commonly use nginx and/or apache2 for the project, here is the configuration
 
     </VirtualHost>
 
+You may need to add to /etc/apache2/ports.conf
+
+    Listen 8889
 
 
 ### Grunt commands
