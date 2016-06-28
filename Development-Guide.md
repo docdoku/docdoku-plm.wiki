@@ -21,7 +21,7 @@ Node modules required as global: grunt-cli bower. To install them run (may requi
 
 ### Proxy example configuration
 
-We commonly use nginx for the project, here is the configuration
+We commonly use nginx and/or apache2 for the project, here is the configuration
 
 
 #### HTTP
