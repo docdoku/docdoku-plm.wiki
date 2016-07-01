@@ -46,8 +46,8 @@ We commonly use nginx and/or apache2 for the project, here is the configuration
         }    
 
         # Websocket application
-        location /mainChannelSocket {
-            proxy_pass http://localhost:8080/mainChannelSocket;
+        location /ws {
+            proxy_pass http://localhost:8080/ws;
             proxy_http_version 1.1;
             proxy_set_header Upgrade $http_upgrade;
             proxy_set_header Connection "upgrade";	
@@ -77,8 +77,8 @@ We commonly use nginx and/or apache2 for the project, here is the configuration
         }    
 
         # Websocket application
-        location /mainChannelSocket {
-            proxy_pass https://localhost:8181/mainChannelSocket;
+        location /ws {
+            proxy_pass https://localhost:8181/ws;
             proxy_http_version 1.1;
             proxy_set_header Upgrade $http_upgrade;
             proxy_set_header Connection "upgrade";	
@@ -97,12 +97,12 @@ We commonly use nginx and/or apache2 for the project, here is the configuration
         ProxyRequests On
         RewriteEngine On
 
-        RewriteCond %{REQUEST_URI}  ^/mainChannelSocket    [NC]
+        RewriteCond %{REQUEST_URI}  ^/ws    [NC]
         RewriteCond %{QUERY_STRING} transport=websocket    [NC]
-        RewriteRule /(.*)           ws://localhost:8080/mainChannelSocket/$1 [P,L]
+        RewriteRule /(.*)           ws://localhost:8080/ws/$1 [P,L]
 
-        ProxyPass /mainChannelSocket ws://localhost:8080/mainChannelSocket
-        ProxyPassReverse /mainChannelSocket ws://localhost:8080/mainChannelSocket
+        ProxyPass /ws ws://localhost:8080/ws
+        ProxyPassReverse /ws ws://localhost:8080/ws
 
         ProxyPass /api http://localhost:8080/api
         ProxyPassReverse /api http://localhost:8080/api
