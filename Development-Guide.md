@@ -125,6 +125,10 @@ You may need to add to /etc/apache2/ports.conf
 
     Listen 8889
 
+Apache required modules :
+
+    $ a2enmod proxy proxy_http proxy_wstunnel rewrite
+
 
 ### Grunt commands
 
