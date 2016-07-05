@@ -134,9 +134,7 @@ Apache required modules :
 
 Once all is ready you can run the following commands:
 
-* **npm start**: alias for 'npm install && bower install && grunt deploy'
-* **grunt deploy**: build and deploy the entire webapp on a running docdokuplm server
-* **grunt build**: build all modules
+* **grunt** ou **grunt build**: build all modules
 * **grunt serve**: serve the application files on port 9001
-* **grunt copy:webapp**: copy all built files to the server
-* **grunt clean:webapp**: remove all deployed files
+* **grunt serve:dist**: build the application and serve the dist folder on port 9001
+* **grunt clean**: clean dist folder
