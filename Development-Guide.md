@@ -131,17 +131,18 @@ Apache required modules :
 
 ### Npm scripts
 
-* `npm run clean` : cleans `dist` folder
-* `npm run build` : builds the app to `dist` folder
-* `npm run dev` : launch the grunt server
+Once all is ready you can run the following npm commands :
 
-### Grunt commands
+* `npm run dev` to launch the grunt server
+* `npm run clean` to clean `dist` folder
+* `npm run build` to build the app to `dist` folder
 
-Once all is ready you can run the following commands:
+### Direct grunt commands
 
 Run `npm install && bower install` before using grunt
 
 * **grunt** ou **grunt build**: build all modules
-* **grunt serve**: serve the application files on port 9001
+* **grunt build-module:<ModuleName>**: build a specific module
+* **grunt serve**: serve the application files on port 9001 with livereload
 * **grunt serve:dist**: build the application and serve the dist folder on port 9001
 * **grunt clean**: clean dist folder
