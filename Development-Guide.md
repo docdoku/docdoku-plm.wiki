@@ -129,10 +129,17 @@ Apache required modules :
 
     $ a2enmod proxy proxy_http proxy_wstunnel rewrite
 
+### Npm scripts
+
+* `npm run clean` : cleans `dist` folder
+* `npm run build` : builds the app to `dist` folder
+* `npm run dev` : launch the grunt server
 
 ### Grunt commands
 
 Once all is ready you can run the following commands:
+
+Run `npm install && bower install` before using grunt
 
 * **grunt** ou **grunt build**: build all modules
 * **grunt serve**: serve the application files on port 9001
