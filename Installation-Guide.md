@@ -107,7 +107,7 @@ Now, we need to create a security realm in `Configurations > server-config > Sec
     Charset = UTF-8
 
 
-Caution: Sometimes, there's a bug that prevents glassfish to keep those settings. In this case, edit the xml file located in `glassfish_home/domains/domains1/domain.xml` and then in section `<auth-realm classname="com.sun.enterprise.security.auth.realm.jdbc.JDBCRealm" name="docdokuRealm">`, add:
+Caution: Sometimes, there's a bug that prevents glassfish to keep those settings. In this case, edit the xml file located in `glassfish_home/domains/domain1/domain.xml` and then in section `<auth-realm classname="com.sun.enterprise.security.auth.realm.jdbc.JDBCRealm" name="docdokuRealm">`, add:
 
 
     <property name="user-name-column" value="LOGIN"/>
