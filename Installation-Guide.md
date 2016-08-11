@@ -1,4 +1,4 @@
-# Introduction #
+## Introduction
 
 This page covers the installation and configuration of the software required to run the DocDokuPLM application. After that, you could jump to the [configuration page](Software-Configuration).
 
@@ -17,7 +17,7 @@ DocDokuPLM need a Java EE 7 server. For DocDokuPLM version 2.0 (latest stable re
 
 To download MySQL version 5 just follow this [link](http://dev.mysql.com/downloads/mysql/).
  
-Don't forget to copy a version of the [JDBC driver](http://www.mysql.fr/downloads/connector/j/), unzip the file and copy the *.jar file (i.e. mysql-connector-java-5.1.25-bin.jar) into `{glassfish install dir}/domains/domain1/lib` folder. 
+Don't forget to copy a version of the [JDBC driver](http://www.mysql.fr/downloads/connector/j/), unzip the file and copy the *.jar file (i.e. mysql-connector-java-5.1.25-bin.jar) into `{glassfish install dir}/domains/domain1OrYourDomainName/lib` folder. 
 By entering `apt-get install libmysql-java` the jdbc jar file will be copied into /usr/share/java folder.
 
 ### LibreOffice
@@ -49,7 +49,9 @@ Of course, you may specify a better password or change `localhost` to the hostna
 
 ### Glassfish Configuration
 
-Start the glassfish server and log into the admin console `http://localhost:4848`.
+You can either use the preconfigured domain1 domain or create your own domain with the following command line: `{glassfish install dir}/bin/asadmin create-domain yourDomainName;`
+
+Then start the glassfish server: `{glassfish install dir}/bin/asadmin start-domain domain1OrYourDomainName;` and log into the admin console `http://localhost:4848`.
 
  
 #### JDBC
@@ -107,7 +109,7 @@ Now, we need to create a security realm in `Configurations > server-config > Sec
     Charset = UTF-8
 
 
-Caution: Sometimes, there's a bug that prevents glassfish to keep those settings. In this case, edit the xml file located in `{glassfish install dir}/domains/domain1/domain.xml` and then in section `<auth-realm classname="com.sun.enterprise.security.auth.realm.jdbc.JDBCRealm" name="docdokuRealm">`, add:
+Caution: Sometimes, there's a bug that prevents glassfish to keep those settings. In this case, edit the xml file located in `{glassfish install dir}/domains/domain1OrYourDomainName/domain.xml` and then in section `<auth-realm classname="com.sun.enterprise.security.auth.realm.jdbc.JDBCRealm" name="docdokuRealm">`, add:
 
 
     <property name="user-name-column" value="LOGIN"/>
