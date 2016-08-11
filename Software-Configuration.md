@@ -1,4 +1,4 @@
-# Introduction #
+##Introduction
 
 Once the prerequisite software have been [installed](Installation-Guide), it's time to deploy this application itself. This part is explained in this page. 
 
@@ -75,7 +75,17 @@ the parameters to set are:
 
 ##Deployment
 
+###using the administrator console
+
 To deploy the modified docdoku-server-ear.ear, we have to start the glassfish server and log into the admin console (http://localhost:4848/).
 Then click on "Applications> Enterprise Applications> Deploy", browse your local drive to select the "docdoku-server-ear.ear" file and upload it to the server.
+By default, the port is 8080, but you can change it from there: Configurations > server-config > Network Config > Network Listeners > http-listener-1
 
-After that, the application is deployed and you can start using it at http://localhost:8080.
+###from the command line
+
+    {glassfish install dir}/bin/asadmin stop-domain {domainName};   // If not already stopped
+    cp {ear dir}/docdoku-server-ear.ear {glassfish install dir}/domains/{domainName}/autodeploy/;
+    {glassfish install dir}/bin/asadmin set server.http-service.http-listener.http-listener-1.port={port};
+    {glassfish install dir}/bin/asadmin start-domain {domainName};
+
+After that, the application is deployed and you can start using it at http://localhost:{port}.
