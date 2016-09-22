@@ -12,18 +12,6 @@ If you install ElasticSearch with DEB or RPM use $`sudo service elasticsearch st
 
 Else you can run $`ELASTICSEARCH_HOME/bin/elasticsearch`.
 
-## Configuration
-
-If you modify the host or the ports of elasticsearch change the config file in : DOCDOKUPLM_HOME/docdoku-server/docdoku-server-ejb/src/main/ressources/com/docdoku/server/esindexer/conf.properties.
-
-If you plan to use a different cluster, change the elasticsearch configuration file, and modify the cluster name :
-  
-    cluster.name: myclustername
-
-Then update the conf.properties file and report the cluster name
-
-    cluster.name=myclustername
-
 ## Dynamic Scripting
 The indexing facility require the dynamic scripting enabled on elasticsearch.
 To enable this functionnality, in elasticsearch change the elasticsearch configuration file and add this line:
