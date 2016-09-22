@@ -124,6 +124,70 @@ Caution: Sometimes, there's a bug that prevents glassfish to keep those settings
     <property name="charset" value="UTF-8"/>
     <property name="jaas-context" value="jdbcRealm"/> 
 
+#### DocdokuPLM properties
+
+One JNDI Custom Resource need to be created in `Resources / JNDI / Custom Resources` with **docdokuplm.config** as JNDI name and **java.util.Properties** as resource type
+
+IMPORTANT: This JNDI resource has to be defined for the application to start
+
+Then some properties needs be added as additional properties:
+
+* ``vaultPath`` : defines the path of uploaded files (`/var/lib/docdoku`)
+* ``codebase`` : defines the base url used in mails (http://localhost:8080)
+
+You can also directly edit the config/domain.xml file in your application domain folder
+
+    <resources>
+       ...
+         <custom-resource factory-class="org.glassfish.resources.custom.factory.PropertiesFactory" res-type="java.util.Properties" jndi-name="docdokuplm.config">
+          <property name="vaultPath" value="/var/lib/docdoku"></property>
+          <property name="codebase" value="http://localhost:8080"></property>
+        </custom-resource>
+      </resources>
+      <servers>
+        <server config-ref="server-config" name="server">
+          ...
+          <resource-ref ref="docdokuplm.config"></resource-ref>
+        </server>
+      </servers>
+
+
+#### Elastic search properties
+
+One JNDI Custom Resource need to be created in `Resources / JNDI / Custom Resources` with **elasticsearch.config** as JNDI name and **java.util.Properties** as resource type
+
+IMPORTANT: This JNDI resource has to be defined for the application to start
+
+Then some properties needs be added as additional properties:
+
+* ``host`` : defines the elastic search host (localhost)
+* ``port`` : defines the elastic search port (9300)
+* ``number_of_shards`` : defines the elastic search port (5)
+* ``auto_expand_replicas`` : defines the elastic search port (0)
+* ``auto_expand_replicas`` : defines the elastic search port (0-3)
+* ``cluster_name`` : defines the elastic search clustername (docdokuplm)
+
+You can also directly edit the config/domain.xml file in your application domain folder
+
+    <resources>
+       ...
+             <custom-resource factory-class="org.glassfish.resources.custom.factory.PropertiesFactory" res-type="java.util.Properties" jndi-name="elasticsearch.config">
+          <property name="host" value="localhost"></property>
+          <property name="port" value="9300"></property>
+          <property name="number_of_replicas" value="0"></property>
+          <property name="number_of_shards" value="5"></property>
+          <property name="auto_expand_replicas" value="0-3"></property>
+          <property name="cluster_name" value="demodocdokuplm"></property>
+        </custom-resource>
+      </resources>
+      <servers>
+        <server config-ref="server-config" name="server">
+          ...
+          <resource-ref ref="elasticsearch.config"></resource-ref>
+        </server>
+      </servers>
+
+
 #### JVM
 
 In `Configurations > server-config > JVM Settings`, in the tab `JVM Option`, you need to add the option `-Dfile.encoding=UTF-8`
