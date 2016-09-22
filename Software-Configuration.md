@@ -20,46 +20,6 @@ To build the web client you will need this tools. You can install them with: `np
 
 _With env-dev maven profile, you will have to start the client yourself. Read [DocDokuPLM web client](Development-Guide#docdokuplm-web-client) for more details._
 
-
-##Configuration
-
-The configuration of the application is made by editing the file *ejb-jar.xml*. This file is located inside the docdoku-server-ear.ear under the path "docdoku-server-ejb.jar/META-INF/ejb-jar.xml".
-
-To modify this file, you can either extract the docdoku-server-ear.ear file (with the jar command), make the modifications and then recreate the archive file or perform the modifications directly inside the ear file. A tool like [7-zip](http://www.7-zip.org) on Windows is able to do that.
- 
-----
-
-###ejb-jar.xml
-
-Here below an extract of the ejb-jar.xml:
-
-    ...
-        <session>
-            <ejb-name>DataManagerBean</ejb-name>
-            <env-entry>
-                <env-entry-name>vaultPath</env-entry-name>
-                <env-entry-type>java.lang.String</env-entry-type>
-                <env-entry-value>/var/lib/docdoku/vault</env-entry-value>
-            </env-entry>
-        </session>
-        <session>
-            <ejb-name>MailerBean</ejb-name>
-            <env-entry>
-                <env-entry-name>codebase</env-entry-name>
-                <env-entry-type>java.lang.String</env-entry-type>
-                <env-entry-value>http://docdokuplm.net</env-entry-value>
-            </env-entry>
-        </session>
-    ...
-
-the parameters to set are:
-
-*vaultPath*: the path where the files will be stored. "/var/lib/docdoku/vault" on the example, could be "C:\docdoku\vault" on Windows.
-
-*codebase*: this is the url on which the application is accessible.
-
-----
-
 ###pdf converter
 
 The configuration for the pdf converter is located in the property file /com/docdoku/server/viewers/conf.properties:
