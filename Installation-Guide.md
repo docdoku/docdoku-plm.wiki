@@ -162,9 +162,9 @@ Then some properties needs be added as additional properties:
 
 * ``host`` : defines the elastic search host (localhost)
 * ``port`` : defines the elastic search port (9300)
-* ``number_of_shards`` : defines the elastic search port (5)
-* ``auto_expand_replicas`` : defines the elastic search port (0)
-* ``auto_expand_replicas`` : defines the elastic search port (0-3)
+* ``number_of_shards`` : defines the elastic search number of shards (5)
+* ``auto_expand_replicas`` : defines the elastic search auto expand replicas (0-3)
+* ``number_of_replicas`` : defines the elastic search number of replicas (0)
 * ``cluster_name`` : defines the elastic search clustername (docdokuplm)
 
 You can also directly edit the config/domain.xml file in your application domain folder
