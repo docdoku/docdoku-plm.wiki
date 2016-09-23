@@ -124,7 +124,7 @@ Caution: Sometimes, there's a bug that prevents glassfish to keep those settings
     <property name="charset" value="UTF-8"/>
     <property name="jaas-context" value="jdbcRealm"/> 
 
-#### DocdokuPLM properties
+#### DocDokuPLM properties
 
 One JNDI Custom Resource need to be created in `Resources / JNDI / Custom Resources` with **docdokuplm.config** as JNDI name and **java.util.Properties** as resource type
 
