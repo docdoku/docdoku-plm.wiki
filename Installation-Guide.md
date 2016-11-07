@@ -92,38 +92,6 @@ Now, we need to fine tune the HTTP service in `Configurations > server-config > 
     Upload Timeout = disabled
     Request Timeout = -1
 
-#### Security
-
-Now, we need to create a security realm in `Configurations > server-config > Security > Realms`. We name it `docdokuRealm`, its type should be `com.sun.enterprise.security.auth.realm.jdbc.JDBCRealm` with the following name/value parameters:
-
-    JAAS Context = jdbcRealm
-    JNDI = jdbc/docdokuPU
-    User Table = CREDENTIAL
-    User Name Column = LOGIN 
-    Password Column = PASSWORD
-    Group Table = USERGROUPMAPPING 
-    Group Name Column = GROUPNAME
-    Password Encryption Algorithm = NONE
-    Digest Algorithm = MD5
-    Encoding = Hex
-    Charset = UTF-8
-
-
-Caution: Sometimes, there's a bug that prevents glassfish to keep those settings. In this case, edit the xml file located in `{glassfish install dir}/domains/{domainName}/domain.xml` and then in section `<auth-realm classname="com.sun.enterprise.security.auth.realm.jdbc.JDBCRealm" name="docdokuRealm">`, add:
-
-
-    <property name="user-name-column" value="LOGIN"/>
-    <property name="password-column" value="PASSWORD"/>
-    <property name="group-name-column" value="GROUPNAME"/>
-    <property name="datasource-jndi" value="jdbc/docdokuPU"/>
-    <property name="user-table" value="CREDENTIAL"/>
-    <property name="group-table" value="USERGROUPMAPPING"/>
-    <property name="digestrealm-password-enc-algorithm" value="MD5"></property>
-    <property name="digest-algorithm" value="MD5"/>
-    <property name="encoding" value="Hex"/>
-    <property name="charset" value="UTF-8"/>
-    <property name="jaas-context" value="jdbcRealm"/> 
-
 #### DocDokuPLM properties
 
 One JNDI Custom Resource need to be created in `Resources / JNDI / Custom Resources` with **docdokuplm.config** as JNDI name and **java.util.Properties** as resource type
