@@ -3,7 +3,6 @@
 All DocDokuPLM modules respect maven file structure:
 
 * Java source classes are located inside src/main/java folder
-* JavaScript, CSS, HTML files under src/main/webapp
 * Properties and other resource files useful for the project are found under src/main/resources
 
 Test artifacts reside under folder src/test.
@@ -209,20 +208,26 @@ the try-catch statement should have the following format :
 
 ## Naming convention
 
-###Package
+### Package
+
 The prefix of a unique package name is always written in all-lowercase ASCII letters and should be one of the top-level domain names, currently com, edu, gov, mil, net, org, or one of the English two-letter codes identifying countries as specified in ISO Standard 3166, 1981.
 
-###Class
+### Class
+
 Class names should be nouns, in mixed case with the first letter of each internal word capitalized. Try to keep your class names simple and descriptive. Use whole words-avoid acronyms and abbreviations (unless the abbreviation is much more widely used than the long form, such as URL or HTML).
 
-###Interface
+### Interface
+
 Interface names should be capitalized like class names.
 
-###Method
+### Method
+
 Methods should be verbs, in mixed case with the first letter lowercase, with the first letter of each internal word capitalized
 
-###Variable
+### Variable
+
 Variables are in mixed case with a lowercase first letter. Variable names should be short yet meaningful. The choice of a variable name should be mnemonic- that is, designed to indicate to the casual observer the intent of its use. One-character variable names should be avoided except for temporary "throwaway" variables. Common names for temporary variables are i, j, k, m, and n for integers; c, d, and e for characters.
 
-###Constant
+### Constant
+
 The names of variables declared class constants and of ANSI constants should be all uppercase with words separated by underscores ("_")
