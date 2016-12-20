@@ -15,9 +15,9 @@ By "DocDokuPLM web client" we mean the web based (HTML UI) front-end. Since DocD
 * git 
 * nginx (or other proxy capable software)
 
-Node modules required as global: grunt-cli bower. To install them run (may requires sudo on linux)
+Node module required as global: grunt-cli. To install it run (may requires sudo on linux)
 
-    npm install -g grunt-cli bower
+    npm install -g grunt-cli
 
 ### Proxy example configuration
 
