@@ -145,7 +145,7 @@ You can also directly edit the config/domain.xml file in your application domain
           <property name="number_of_replicas" value="0"></property>
           <property name="number_of_shards" value="5"></property>
           <property name="auto_expand_replicas" value="0-3"></property>
-          <property name="cluster_name" value="demodocdokuplm"></property>
+          <property name="cluster_name" value="docdokuplm"></property>
         </custom-resource>
       </resources>
       <servers>
