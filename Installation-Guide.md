@@ -101,7 +101,7 @@ IMPORTANT: This JNDI resource has to be defined for the application to start
 Then some properties needs be added as additional properties:
 
 * ``vaultPath`` : defines the path of uploaded files (`/var/lib/docdoku`)
-* ``codebase`` : defines the base url used in mails (http://localhost:8080)
+* ``codebase`` : defines the base URL used in mails, refers to webapp adress (use `http://localhost:9001` in default development configuration)
 
 You can also directly edit the config/domain.xml file in your application domain folder
 
