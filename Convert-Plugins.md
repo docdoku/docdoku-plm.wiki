@@ -94,12 +94,3 @@ Open a terminal and enter the following commands
     mv main.o /opt/decimater/main.o
     mv OpenMeshDecimater /opt/decimater/OpenMeshDecimater
 
-### Box calculator
-The box calculator relies on NodeJs. To install NodeJs on your system, refer to this [page](http://nodejs.org/). The plugin is written in javascript, and uses the same version of THREE.js in the client application. It runs as a server, listening on port 8888, and must be available at runtime, if not the box of the uploaded geometry won't be computed.
-
-To run the server, open a terminal and run the following commands :
-
-	cd docdoku-node-server
-	npm install 
-	node server.js
-
