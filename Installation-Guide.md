@@ -91,7 +91,6 @@ Now, we need to fine tune the HTTP service in `Configurations > server-config > 
 
     Upload Timeout = disabled
     Request Timeout = -1
-
 ####Security
 
 Now, we need to create a security realm in Configurations > server-config > Security > Realms. We name it docdokuRealm, its type should be com.sun.enterprise.security.auth.realm.jdbc.JDBCRealm with the following name/value parameters:
@@ -120,7 +119,6 @@ Caution: Sometimes, there's a bug that prevents glassfish to keep those settings
 <property name="encoding" value="Hex"/>
 <property name="charset" value="UTF-8"/>
 <property name="jaas-context" value="jdbcRealm"/> 
-
 #### DocDokuPLM properties
 
 One JNDI Custom Resource need to be created in `Resources / JNDI / Custom Resources` with **docdokuplm.config** as JNDI name and **java.util.Properties** as resource type
