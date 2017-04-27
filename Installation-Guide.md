@@ -11,7 +11,15 @@ To run **DocDokuPLM**, you also need a **JEE 7 Application Server** and a databa
 
 ### Glassfish and Payara
 
-DocDokuPLM need a Java EE 7 server. For DocDokuPLM version 2.0 (latest stable release available on branch master) you should download [Glassfish](https://glassfish.java.net/download-archive.html) version 4.0. For the next release (2.5) currently under development on branch dev, you should download [Payara](http://www.payara.fish/downloads).
+DocDokuPLM need a Java EE 7 server.
+
+**DocdokuPLM 2.0**
+
+This version must be deployed on a Glassfish 4.0 application server. Download Glassfish from [official website](https://glassfish.java.net/download-archive.html)
+
+**DocdokuPLM 2.5**
+
+This version must be deployed on Payara 4.1. You can download it from [Payara website](http://www.payara.fish/downloads).
 
 ### MySQL
 
