@@ -34,11 +34,11 @@ To be able to generate PDF files, we need to [download](http://www.libreoffice.o
 
 ### CAD converter
 
-If you want to setup CAD files converters just follow these [instructions] (Convert-Plugins).
+If you want to setup CAD files converters just follow these [instructions](Convert-Plugins).
 
 ### Elastic Search Indexer
 
-If you want to allow document search or product part search you will have to install Elastic Search. Follow these [instructions] (Search Engine).
+If you want to allow document search or product part search you will have to install Elastic Search. Follow these [instructions](Search Engine).
 
 ## Prerequisite Software Configuration
 
