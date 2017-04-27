@@ -13,6 +13,9 @@ If you install ElasticSearch with DEB or RPM use $`sudo service elasticsearch st
 Else you can run $`ELASTICSEARCH_HOME/bin/elasticsearch`.
 
 ## Dynamic Scripting
+
+**Only for DocdokuPLM version 2.0**
+
 The indexing facility require the dynamic scripting enabled on elasticsearch.
 To enable this functionnality, in elasticsearch change the elasticsearch configuration file and add this line:
 
