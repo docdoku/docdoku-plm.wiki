@@ -142,6 +142,7 @@ Then some properties needs be added as additional properties:
 * ``auto_expand_replicas`` : defines the elastic search auto expand replicas (0-3)
 * ``number_of_replicas`` : defines the elastic search number of replicas (0)
 * ``cluster_name`` : defines the elastic search clustername (docdokuplm)
+* ``xpack_security_user`` : defines the elastic search user and password if you are using the xpack plugin. (elastic:changeme)
 
 You can also directly edit the config/domain.xml file in your application domain folder
 
@@ -154,6 +155,7 @@ You can also directly edit the config/domain.xml file in your application domain
           <property name="number_of_shards" value="5"></property>
           <property name="auto_expand_replicas" value="0-3"></property>
           <property name="cluster_name" value="docdokuplm"></property>
+          <property name="xpack_security_user" value="elastic:changeme"></property>
         </custom-resource>
       </resources>
       <servers>
