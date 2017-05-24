@@ -32,6 +32,32 @@ By entering `apt-get install libmysql-java` the jdbc jar file will be copied int
 
 To be able to generate PDF files, we need to [download](http://www.libreoffice.org/) and install LibreOffice version 4. On Linux system, LibreOffice is provided as a regular package, for example on debian based distrib you can just enter : `sudo apt-get install libreoffice`
 
+One JNDI Custom Resource need to be created in `Resources / JNDI / Custom Resources` with **office.config** as JNDI name and **java.util.Properties** as resource type
+
+IMPORTANT: This JNDI resource has to be defined for the application to start
+
+Then some properties needs be added as additional properties:
+
+* ``office_home`` : defines the path of LibreOffice home directory  (`/usr/lib/libreoffice `)
+* ``office_port`` : defines the port used by LibreOffice (8100)
+
+You can also directly edit the config/domain.xml file in your application domain folder
+
+    <resources>
+       ...
+         <custom-resource factory-class="org.glassfish.resources.custom.factory.PropertiesFactory" res-type="java.util.Properties" jndi-name="office.config">
+          <property name="office_home" value="/usr/lib/libreoffice"></property>
+          <property name="office_port" value="8100"></property>
+        </custom-resource>
+      </resources>
+      <servers>
+        <server config-ref="server-config" name="server">
+          ...
+          <resource-ref ref="office.config"></resource-ref>
+        </server>
+      </servers>
+
+
 ### CAD converter
 
 If you want to setup CAD files converters just follow these [instructions](Convert-Plugins).
