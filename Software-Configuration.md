@@ -20,19 +20,6 @@ To build the web client you will need this tools. You can install them with: `np
 
 _With env-dev maven profile, you will have to start the client yourself. Read [DocDokuPLM web client](Development-Guide#docdokuplm-web-client) for more details._
 
-### pdf converter
-
-The configuration for the pdf converter is located in the property file /com/docdoku/server/viewers/conf.properties:
-
-    com.docdoku.server.viewers.ooHome=/opt/openoffice.org3
-    com.docdoku.server.viewers.ooPort=8100
-
-the parameters to set are:
-
-*com.docdoku.server.viewers.ooHome*: the path to the OpenOffice or LibreOffice installation. "/opt/openoffice.org3" on the example, could be "C:\Program Files\OpenOffice.org 3" on Windows.
-
-*com.docdoku.server.viewers.ooPort*: the port on which OpenOffice/LibreOffice will accept requests. "8100", the default port, should be fine.
-
 ## Deployment
 
 ### using the administrator console
