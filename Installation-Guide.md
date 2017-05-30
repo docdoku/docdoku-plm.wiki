@@ -15,7 +15,7 @@ DocDokuPLM need a Java EE 7 server. The server version depends on the DocDokuPLM
 
 **DocDokuPLM 2.0**
 
-This version must be deployed on a Glassfish 4.0 application server. Download Glassfish from [official website](https://glassfish.java.net/download-archive.html)
+This version must be deployed on a Glassfish 4.0 application server. Download Glassfish from [official website](https://javaee.github.io/glassfish/).
 
 **DocDokuPLM 2.5**
 
@@ -30,33 +30,7 @@ By entering `apt-get install libmysql-java` the jdbc jar file will be copied int
 
 ### LibreOffice
 
-To be able to generate PDF files, we need to [download](http://www.libreoffice.org/) and install LibreOffice version 4 or 5. On Linux system, LibreOffice is provided as a regular package, for example on debian based distrib you can just enter : `sudo apt-get install libreoffice`
-
-One JNDI Custom Resource need to be created in `Resources / JNDI / Custom Resources` with **office.config** as JNDI name and **java.util.Properties** as resource type
-
-IMPORTANT: This JNDI resource has to be defined for the application to start
-
-Then some properties needs be added as additional properties:
-
-* ``office_home`` : defines the path of LibreOffice home directory  (`/usr/lib/libreoffice `)
-* ``office_port`` : defines the port used by LibreOffice (8100)
-
-You can also directly edit the config/domain.xml file in your application domain folder
-
-    <resources>
-       ...
-         <custom-resource factory-class="org.glassfish.resources.custom.factory.PropertiesFactory" res-type="java.util.Properties" jndi-name="office.config">
-          <property name="office_home" value="/usr/lib/libreoffice"></property>
-          <property name="office_port" value="8100"></property>
-        </custom-resource>
-      </resources>
-      <servers>
-        <server config-ref="server-config" name="server">
-          ...
-          <resource-ref ref="office.config"></resource-ref>
-        </server>
-      </servers>
-
+To be able to generate PDF files, we need to [download](http://www.libreoffice.org/) and install LibreOffice version 4 or 5. On Linux system, LibreOffice is provided as a regular package, for example on debian based distrib you can just enter : `sudo apt-get install libreoffice`.
 
 ### CAD converter
 
@@ -80,13 +54,11 @@ Then create the MySQL user for the DocDokuPLM application:
 
 Of course, you may specify a better password or change `localhost` to the hostname of the glassfish server if it's not installed on the same machine than MySQL.
 
-
 ### Glassfish Configuration
 
 You can either use the preconfigured domain1 domain or create your own domain with the following command line: `{glassfish install dir}/bin/asadmin create-domain {domainName};`
 
 Then start the glassfish server: `{glassfish install dir}/bin/asadmin start-domain {domainName};` and log into the admin console `http://localhost:4848`.
-
  
 #### JDBC
 
@@ -153,7 +125,6 @@ You can also directly edit the config/domain.xml file in your application domain
         </server>
       </servers>
 
-
 #### Elastic search properties
 
 One JNDI Custom Resource need to be created in `Resources / JNDI / Custom Resources` with **elasticsearch.config** as JNDI name and **java.util.Properties** as resource type
@@ -191,6 +162,32 @@ You can also directly edit the config/domain.xml file in your application domain
         </server>
       </servers>
 
+#### LibreOffice
+
+One JNDI Custom Resource need to be created in `Resources / JNDI / Custom Resources` with **office.config** as JNDI name and **java.util.Properties** as resource type
+
+IMPORTANT: This JNDI resource has to be defined for the application to start
+
+Then some properties needs be added as additional properties:
+
+* ``office_home`` : defines the path of LibreOffice home directory  (`/usr/lib/libreoffice `)
+* ``office_port`` : defines the port used by LibreOffice (8100)
+
+You can also directly edit the config/domain.xml file in your application domain folder
+
+    <resources>
+       ...
+         <custom-resource factory-class="org.glassfish.resources.custom.factory.PropertiesFactory" res-type="java.util.Properties" jndi-name="office.config">
+          <property name="office_home" value="/usr/lib/libreoffice"></property>
+          <property name="office_port" value="8100"></property>
+        </custom-resource>
+      </resources>
+      <servers>
+        <server config-ref="server-config" name="server">
+          ...
+          <resource-ref ref="office.config"></resource-ref>
+        </server>
+      </servers>
 
 #### JVM
 
