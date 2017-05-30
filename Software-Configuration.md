@@ -30,7 +30,7 @@ By default, the port is 8080, but you can change it from there: Configurations >
 
 ### from the command line
 
-    {glassfish install dir}/bin/asadmin stop-domain {domainName};   // If not already stopped
+    {glassfish install dir}/bin/asadmin stop-domain {domainName};// If not already stopped
     cp {ear dir}/docdoku-server-ear.ear {glassfish install dir}/domains/{domainName}/autodeploy/;
     {glassfish install dir}/bin/asadmin set server.http-service.http-listener.http-listener-1.port={port};
     {glassfish install dir}/bin/asadmin start-domain {domainName};
