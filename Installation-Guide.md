@@ -30,7 +30,7 @@ By entering `apt-get install libmysql-java` the jdbc jar file will be copied int
 
 ### LibreOffice
 
-To be able to generate PDF files, we need to [download](http://www.libreoffice.org/) and install LibreOffice version 4. On Linux system, LibreOffice is provided as a regular package, for example on debian based distrib you can just enter : `sudo apt-get install libreoffice`
+To be able to generate PDF files, we need to [download](http://www.libreoffice.org/) and install LibreOffice version 4 or 5. On Linux system, LibreOffice is provided as a regular package, for example on debian based distrib you can just enter : `sudo apt-get install libreoffice`
 
 One JNDI Custom Resource need to be created in `Resources / JNDI / Custom Resources` with **office.config** as JNDI name and **java.util.Properties** as resource type
 
