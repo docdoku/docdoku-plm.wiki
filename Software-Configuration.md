@@ -20,7 +20,7 @@ To build the web client you will need this tools. You can install them with: `np
 
 _With env-dev maven profile, you will have to start the client yourself. Read [DocDokuPLM web client](Development-Guide#docdokuplm-web-client) for more details._
 
-###pdf converter
+### pdf converter
 
 The configuration for the pdf converter is located in the property file /com/docdoku/server/viewers/conf.properties:
 
