@@ -7,17 +7,17 @@ This page covers the installation and configuration of the software required to 
 DocDokuPLM is a Java application, thus you have to install Java JDK version 8 first.
 To run **DocDokuPLM**, you also need a **JEE 7 Application Server** and a database system.
 
-**Glassfish 4** and **MySQL 5.6** are our preferable choices but any JEE 7 compliant server works as well as SQLServer or Oracle for the RDMS part.
-
+**Payara** and **MySQL 5.7** are good choices but any JEE 7 compliant server works as well as SQLServer, PostGreSQL or Oracle for the RDMS part.
+ 
 ### Glassfish and Payara
 
-DocDokuPLM need a Java EE 7 server. The server version depends on the DocdokuPLM version you plan to use.
+DocDokuPLM need a Java EE 7 server. The server version depends on the DocDokuPLM version you plan to use.
 
-**DocdokuPLM 2.0**
+**DocDokuPLM 2.0**
 
 This version must be deployed on a Glassfish 4.0 application server. Download Glassfish from [official website](https://glassfish.java.net/download-archive.html)
 
-**DocdokuPLM 2.5**
+**DocDokuPLM 2.5**
 
 This version must be deployed on Payara 4.1. You can download it from [Payara website](http://www.payara.fish/downloads).
 
