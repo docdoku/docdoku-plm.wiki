@@ -65,7 +65,7 @@ Supported formats are dae,ifc,lwo,x,ac,cob,scn,ms3d
 
 
 ### SolidWorks, CATIA
-These plugins can convert SolidWorks and CATIA geometry and assembly files. They both need a licence key, please contact us to get a licence.
+These plugins can convert SolidWorks and CATIA geometry and assembly files. They both need a licence key, please [contact us](https://en.docdoku.com/identity/contact/) to get a licence.
 
 
 ### OpenMeshDecimater
