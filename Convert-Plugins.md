@@ -64,8 +64,8 @@ To override this path, you need to modify the following properties file :
 Supported formats are dae,ifc,lwo,x,ac,cob,scn,ms3d
 
 
-### CATPart converter, CATProduct parser
-These plugins can convert catia geometry files to DAE, and assembly files to xml. They both need a licence key, please contact us to get a licence.
+### SolidWorks, CATIA
+These plugins can convert SolidWorks and CATIA geometry and assembly files. They both need a licence key, please contact us to get a licence.
 
 
 ### OpenMeshDecimater
