@@ -125,6 +125,36 @@ You can also directly edit the config/domain.xml file in your application domain
         </server>
       </servers>
 
+#### Security properties
+
+One JNDI Custom Resource need to be created in `Resources / JNDI / Custom Resources` with **auth.config** as JNDI name and **java.util.Properties** as resource type
+
+IMPORTANT: This JNDI resource has to be defined for the application to start
+
+Then some properties needs be added as additional properties:
+
+* ``jwt.enabled`` : enable/disable JWT SAM
+* ``session.enabled`` : enable/disable Cookie Session SAM
+* ``basic.header.enabled`` : enable/disable Basic Header SAM
+
+You can also directly edit the config/domain.xml file in your application domain folder
+
+    <resources>
+       ...
+         <custom-resource factory-class="org.glassfish.resources.custom.factory.PropertiesFactory" res-type="java.util.Properties" jndi-name="auth.config">
+         <property name="jwt.enabled" value="true"></property>
+         <property name="basic.header.enabled" value="false"></property>
+         <property name="session.enabled" value="true"></property>
+        </custom-resource>
+      </resources>
+      <servers>
+        <server config-ref="server-config" name="server">
+          ...
+          <resource-ref ref="auth.config"></resource-ref>
+        </server>
+      </servers>
+
+
 #### Elastic search properties
 
 One JNDI Custom Resource need to be created in `Resources / JNDI / Custom Resources` with **elasticsearch.config** as JNDI name and **java.util.Properties** as resource type
