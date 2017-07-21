@@ -36,9 +36,9 @@ To be able to generate PDF files, we need to [download](http://www.libreoffice.o
 
 If you want to setup CAD files converters just follow these [instructions](Convert-Plugins).
 
-### Elastic Search Indexer
+### Elasticsearch Indexer
 
-To allow document search or product part search you will have to install Elastic Search. Follow these [instructions](Search-Engine).
+To allow document search or product part search you will have to install Elasticsearch. Follow these [instructions](Search-Engine).
 
 ## Prerequisite Software Configuration
 
@@ -155,7 +155,7 @@ You can also directly edit the config/domain.xml file in your application domain
       </servers>
 
 
-#### Elastic search properties
+#### Elasticsearch properties
 
 One JNDI Custom Resource need to be created in `Resources / JNDI / Custom Resources` with **elasticsearch.config** as JNDI name and **java.util.Properties** as resource type
 
@@ -163,13 +163,12 @@ IMPORTANT: This JNDI resource has to be defined for the application to start
 
 Then some properties needs be added as additional properties:
 
-* ``host`` : defines the elastic search host (localhost)
-* ``port`` : defines the elastic search port (9300)
-* ``number_of_shards`` : defines the elastic search number of shards (5)
-* ``auto_expand_replicas`` : defines the elastic search auto expand replicas (0-3)
-* ``number_of_replicas`` : defines the elastic search number of replicas (0)
-* ``cluster_name`` : defines the elastic search clustername (docdokuplm)
-* ``xpack_security_user`` : defines the elastic search user and password if you are using the xpack plugin. (elastic:changeme)
+* ``serverUri`` : defines the Elasticsearch server uri, i.e. the HTTP REST endpoint (http://localhost:9200)
+* ``number_of_shards`` : defines the Elasticsearch number of shards (5)
+* ``auto_expand_replicas`` : defines the Elasticsearch auto expand replicas (0-3)
+* ``number_of_replicas`` : defines the Elasticsearch number of replicas (0)
+* ``username`` : optional, defines the username to use to authenticate the HTTP requests (xpack default is elastic). 
+* ``password`` : optional, defines the password to use to authenticate the HTTP requests (xpack default is changeme).
 
 You can also directly edit the config/domain.xml file in your application domain folder
 
