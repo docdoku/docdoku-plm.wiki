@@ -113,7 +113,7 @@ You can also directly edit the config/domain.xml file in your application domain
 
     <resources>
        ...
-         <custom-resource factory-class="org.glassfish.resources.custom.factory.PropertiesFactory" res-type="java.util.Properties" jndi-name="docdokuplm.config">
+          <custom-resource factory-class="org.glassfish.resources.custom.factory.PropertiesFactory" res-type="java.util.Properties" jndi-name="docdokuplm.config">
           <property name="vaultPath" value="/var/lib/docdoku"></property>
           <property name="codebase" value="http://localhost:8080"></property>
         </custom-resource>
@@ -174,7 +174,7 @@ You can also directly edit the config/domain.xml file in your application domain
 
     <resources>
        ...
-             <custom-resource factory-class="org.glassfish.resources.custom.factory.PropertiesFactory" res-type="java.util.Properties" jndi-name="elasticsearch.config">
+          <custom-resource factory-class="org.glassfish.resources.custom.factory.PropertiesFactory" res-type="java.util.Properties" jndi-name="elasticsearch.config">
           <property name="serverUri" value="http://localhost:9200"></property>
           <property name="number_of_replicas" value="0"></property>
           <property name="number_of_shards" value="5"></property>
@@ -205,7 +205,7 @@ You can also directly edit the config/domain.xml file in your application domain
 
     <resources>
        ...
-         <custom-resource factory-class="org.glassfish.resources.custom.factory.PropertiesFactory" res-type="java.util.Properties" jndi-name="office.config">
+          <custom-resource factory-class="org.glassfish.resources.custom.factory.PropertiesFactory" res-type="java.util.Properties" jndi-name="office.config">
           <property name="office_home" value="/usr/lib/libreoffice"></property>
           <property name="office_port" value="8100"></property>
         </custom-resource>
