@@ -104,7 +104,7 @@ One JNDI Custom Resource need to be created in `Resources / JNDI / Custom Resour
 
 IMPORTANT: This JNDI resource has to be defined for the application to start
 
-Then some properties needs be added as additional properties:
+Then some entries need to be added as additional properties:
 
 * ``vaultPath`` : defines the path of uploaded files (`/var/lib/docdoku`)
 * ``codebase`` : defines the base URL used in mails, refers to webapp address (use `http://localhost:9001` in default development configuration)
@@ -131,7 +131,7 @@ One JNDI Custom Resource need to be created in `Resources / JNDI / Custom Resour
 
 IMPORTANT: This JNDI resource has to be defined for the application to start
 
-Then some properties needs be added as additional properties:
+Then some entries need to be added as additional properties:
 
 * ``jwt.enabled`` : enable/disable JWT SAM
 * ``session.enabled`` : enable/disable Cookie Session SAM
@@ -161,7 +161,7 @@ One JNDI Custom Resource need to be created in `Resources / JNDI / Custom Resour
 
 IMPORTANT: This JNDI resource has to be defined for the application to start
 
-Then some properties needs be added as additional properties:
+Then some entries need to be added as additional properties:
 
 * ``serverUri`` : defines the Elasticsearch server uri, i.e. the HTTP REST endpoint (http://localhost:9200)
 * ``number_of_shards`` : defines the Elasticsearch number of shards (5)
@@ -175,13 +175,12 @@ You can also directly edit the config/domain.xml file in your application domain
     <resources>
        ...
              <custom-resource factory-class="org.glassfish.resources.custom.factory.PropertiesFactory" res-type="java.util.Properties" jndi-name="elasticsearch.config">
-          <property name="host" value="localhost"></property>
-          <property name="port" value="9300"></property>
+          <property name="serverUri" value="http://localhost:9200"></property>
           <property name="number_of_replicas" value="0"></property>
           <property name="number_of_shards" value="5"></property>
           <property name="auto_expand_replicas" value="0-3"></property>
-          <property name="cluster_name" value="docdokuplm"></property>
-          <property name="xpack_security_user" value="elastic:changeme"></property>
+          <property name="username" value="elastic"></property>
+          <property name="password" value="changeme"></property>
         </custom-resource>
       </resources>
       <servers>
@@ -197,7 +196,7 @@ One JNDI Custom Resource need to be created in `Resources / JNDI / Custom Resour
 
 IMPORTANT: This JNDI resource has to be defined for the application to start
 
-Then some properties needs be added as additional properties:
+Then some entries need to be added as additional properties:
 
 * ``office_home`` : defines the path of LibreOffice home directory  (`/usr/lib/libreoffice `)
 * ``office_port`` : defines the port used by LibreOffice (8100)
