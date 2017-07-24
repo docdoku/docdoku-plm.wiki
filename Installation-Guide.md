@@ -170,6 +170,13 @@ Then some entries need to be added as additional properties:
 * ``username`` : optional, defines the username to use to authenticate the HTTP requests (xpack default is elastic). 
 * ``password`` : optional, defines the password to use to authenticate the HTTP requests (xpack default is changeme).
 
+If you use Amazon Elasticsearch Service, the following parameters must also be specified: 
+
+* ``awsService`` : defines the aws service parameter required for the signing process (es)
+* ``awsRegion`` : defines the aws region parameter required for the signing process (eu-west-1)
+* ``awsAccessKey`` : defines the AWS Access key to use to sign the requests
+* ``awsSecretKey`` : defines the AWS Secret key to use to sign the requests
+
 You can also directly edit the config/domain.xml file in your application domain folder
 
     <resources>
