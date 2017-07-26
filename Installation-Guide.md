@@ -144,7 +144,7 @@ You can also directly edit the config/domain.xml file in your application domain
        ...
          <custom-resource factory-class="org.glassfish.resources.custom.factory.PropertiesFactory" res-type="java.util.Properties" jndi-name="auth.config">
          <property name="jwt.enabled" value="true"></property>
-         <property name="jwt.enabled" value="my-secret-password-phrase"></property>
+         <property name="jwt.key" value="my-secret-password-phrase"></property>
          <property name="basic.header.enabled" value="false"></property>
          <property name="session.enabled" value="true"></property>
         </custom-resource>
