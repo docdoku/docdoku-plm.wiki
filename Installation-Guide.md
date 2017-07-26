@@ -134,6 +134,7 @@ IMPORTANT: This JNDI resource has to be defined for the application to start
 Then some entries need to be added as additional properties:
 
 * ``jwt.enabled`` : enable/disable JWT SAM
+* ``jwt.key`` : your secret password (must be set if jwt.enabled is set to true)
 * ``session.enabled`` : enable/disable Cookie Session SAM
 * ``basic.header.enabled`` : enable/disable Basic Header SAM
 
@@ -143,6 +144,7 @@ You can also directly edit the config/domain.xml file in your application domain
        ...
          <custom-resource factory-class="org.glassfish.resources.custom.factory.PropertiesFactory" res-type="java.util.Properties" jndi-name="auth.config">
          <property name="jwt.enabled" value="true"></property>
+         <property name="jwt.enabled" value="my-secret-password-phrase"></property>
          <property name="basic.header.enabled" value="false"></property>
          <property name="session.enabled" value="true"></property>
         </custom-resource>
