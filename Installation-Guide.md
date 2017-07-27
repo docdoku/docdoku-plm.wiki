@@ -291,7 +291,7 @@ All configurations can be done with the asadmin command
 	 --mailhost localhost \
 	 --mailuser myUser \
 	 --fromaddress myUser@localhost \
-	 mail/tata
+	 mail/docdokuSMTP
 	 
 	## Http Listener settings
 
