@@ -58,7 +58,7 @@ Of course, you may specify a better password or change `localhost` to the hostna
 
 You can either use the preconfigured domain1 domain or create your own domain with the following command line: `{glassfish install dir}/bin/asadmin create-domain {domainName};`
 
-Then start the glassfish server: `{glassfish install dir}/bin/asadmin start-domain {domainName};` and log into the admin console `http://localhost:4848`.
+Then start the glassfish server: `{glassfish install dir}/bin/asadmin start-domain {domainName};` and log into the admin console `http://localhost:4848` or [create domain settings from command line](#asadmin-command-lines).
  
 #### JDBC
 
@@ -229,6 +229,132 @@ You can also directly edit the config/domain.xml file in your application domain
 #### JVM
 
 In `Configurations > server-config > JVM Settings`, in the tab `JVM Option`, you need to add the option `-Dfile.encoding=UTF-8`
+
+
+## Asadmin command lines
+
+All configurations can be done with the asadmin command
+	
+	## Custom resources
+
+	./asadmin create-custom-resource \
+	 --restype java.util.Properties \
+	 --factoryclass org.glassfish.resources.custom.factory.PropertiesFactory \
+	 --property="" \
+	  docdokuplm.config
+
+	./asadmin create-custom-resource \
+	 --restype java.util.Properties \
+	 --factoryclass org.glassfish.resources.custom.factory.PropertiesFactory \
+	 --property="" \
+	 auth.config
+
+	## Elasticsearch config
+
+	./asadmin create-custom-resource \
+	 --restype java.util.Properties \
+	 --factoryclass org.glassfish.resources.custom.factory.PropertiesFactory \
+	 --property="" \
+	 elasticsearch.config
+
+	## Office config
+
+	./asadmin create-custom-resource \
+	 --restype java.util.Properties \
+	 --factoryclass org.glassfish.resources.custom.factory.PropertiesFactory \
+	 --property="" \
+	 office.config
+
+	## JDBC Connection pool
+
+	./asadmin create-jdbc-connection-pool \
+	 --restype javax.sql.ConnectionPoolDataSource \
+	 --datasourceclassname com.mysql.jdbc.jdbc2.optional.MysqlConnectionPoolDataSource \
+	 --property="" \
+	 DocDokuPLMPool
+
+	## JDBC PU
+
+	./asadmin create-jdbc-resource \
+	 --connectionpoolid DocDokuPLMPool jdbc/docdokuPU
+
+	## JVM options
+
+	./asadmin create-jvm-options \
+	 -Dfile.encoding=UTF-8
+
+	## JavaMail
+	# Create and configure the resource with your mail configuration.
+	# https://docs.oracle.com/cd/E19798-01/821-1758/create-javamail-resource-1/index.html
+
+	./asadmin create-javamail-resource \
+	 --mailhost localhost \
+	 --mailuser myUser \
+	 --fromaddress myUser@localhost \
+	 mail/tata
+	 
+	## Http Listener settings
+
+	./asadmin set server.network-config.protocols.protocol.http-listener-1.http.upload-timeout-enabled=false
+
+	## Set your configuration
+
+	./asadmin set resources.jdbc-connection-pool.DocDokuPLMPool.property.databaseName=
+	./asadmin set resources.jdbc-connection-pool.DocDokuPLMPool.property.serverName=
+	./asadmin set resources.jdbc-connection-pool.DocDokuPLMPool.property.user=
+	./asadmin set resources.jdbc-connection-pool.DocDokuPLMPool.property.password=
+
+	./asadmin set resources.custom-resource.docdokuplm.config.property.vaultPath=
+	./asadmin set resources.custom-resource.docdokuplm.config.property.codebase=
+
+	./asadmin set resources.custom-resource.auth.config.property."jwt\.enabled"=
+	./asadmin set resources.custom-resource.auth.config.property."jwt\.key"=
+	./asadmin set resources.custom-resource.auth.config.property."session\.enabled"=
+	./asadmin set resources.custom-resource.auth.config.property."basic\.header\.enabled"=
+
+	./asadmin set resources.custom-resource.elasticsearch.config.property.serverUri=
+	./asadmin set resources.custom-resource.elasticsearch.config.property.number_of_shards=
+	./asadmin set resources.custom-resource.elasticsearch.config.property.auto_expand_replicas=
+	./asadmin set resources.custom-resource.elasticsearch.config.property.number_of_replicas=
+	./asadmin set resources.custom-resource.elasticsearch.config.property.password=
+	./asadmin set resources.custom-resource.elasticsearch.config.property.username=
+	./asadmin set resources.custom-resource.elasticsearch.config.property.awsService=
+	./asadmin set resources.custom-resource.elasticsearch.config.property.awsRegion=
+	./asadmin set resources.custom-resource.elasticsearch.config.property.awsAccessKey=
+	./asadmin set resources.custom-resource.elasticsearch.config.property.awsSecretKey=
+
+	./asadmin set resources.custom-resource.office.config.property.office_home=
+	./asadmin set resources.custom-resource.office.config.property.office_port=
+
+
+	## Sample configuration - adapt it to your needs
+
+	#./asadmin set resources.jdbc-connection-pool.DocDokuPLMPool.property.databaseName=docdokuplm
+	#./asadmin set resources.jdbc-connection-pool.DocDokuPLMPool.property.serverName=localhost
+	#./asadmin set resources.jdbc-connection-pool.DocDokuPLMPool.property.user=docdoku_dbuser
+	#./asadmin set resources.jdbc-connection-pool.DocDokuPLMPool.property.password=password
+
+	#./asadmin set resources.custom-resource.docdokuplm.config.property.vaultPath=/var/lib/docdoku/vault
+	#./asadmin set resources.custom-resource.docdokuplm.config.property.codebase=http://localhost:8080
+
+	#./asadmin set resources.custom-resource.auth.config.property."jwt\.enabled"=true
+	#./asadmin set resources.custom-resource.auth.config.property."jwt\.key"=MyVerySercretPhrase
+	#./asadmin set resources.custom-resource.auth.config.property."session\.enabled"=false
+	#./asadmin set resources.custom-resource.auth.config.property."basic\.header\.enabled"=false
+
+	#./asadmin set resources.custom-resource.elasticsearch.config.property.serverUri=http://localhost:9200
+	#./asadmin set resources.custom-resource.elasticsearch.config.property.number_of_shards=5
+	#./asadmin set resources.custom-resource.elasticsearch.config.property.auto_expand_replicas="0-3"
+	#./asadmin set resources.custom-resource.elasticsearch.config.property.number_of_replicas=0
+	#./asadmin set resources.custom-resource.elasticsearch.config.property.password=
+	#./asadmin set resources.custom-resource.elasticsearch.config.property.username=
+	#./asadmin set resources.custom-resource.elasticsearch.config.property.awsService=es
+	#./asadmin set resources.custom-resource.elasticsearch.config.property.awsRegion=eu-west-1
+	#./asadmin set resources.custom-resource.elasticsearch.config.property.awsAccessKey=MyAwsKey
+	#./asadmin set resources.custom-resource.elasticsearch.config.property.awsSecretKey=MyAwsSecret
+
+	#./asadmin set resources.custom-resource.office.config.property.office_home=/usr/lib/libreoffice
+	#./asadmin set resources.custom-resource.office.config.property.office_port=8100
 
 ## Software Configuration & Installation
 
