@@ -108,6 +108,7 @@ Then some entries need to be added as additional properties:
 
 * ``vaultPath`` : defines the path of uploaded files (`/var/lib/docdoku`)
 * ``codebase`` : defines the base URL used in mails, refers to webapp address (use `http://localhost:9001` in default development configuration)
+* ``digestAlgorithm`` : optional, defines the digest algorithm used when storing the passwords inside the database (SHA-256, SHA-1...), MD5 is the default value
 
 You can also directly edit the config/domain.xml file in your application domain folder
 
