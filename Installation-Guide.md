@@ -231,6 +231,25 @@ You can also directly edit the config/domain.xml file in your application domain
 
 In `Configurations > server-config > JVM Settings`, in the tab `JVM Option`, you need to add the option `-Dfile.encoding=UTF-8`
 
+#### Database encryption
+
+Some sensible data need to be encrypted in the database.
+
+Generate a keystore or use an existing one.
+
+    keytool -genseckey -storetype JCEKS -keyalg AES -keysize 256 -keystore dplm.jceks
+
+One JNDI Custom Resource need to be created in `Resources / JNDI / Custom Resources` with **security.config** as JNDI name and **java.util.Properties** as resource type
+
+IMPORTANT: This JNDI resource has to be defined for the application to start
+
+Then some entries need to be added as additional properties:
+
+* ``keystoreLocation`` : defines the path of the keystore file
+* ``keystorePass`` : password for keystore file
+* ``keyAlias`` : key alias name
+* ``keystoreType`` : keystore type, default is JCEKS
+* ``keyPass`` : key password (default is value from the keystorePass entry)
 
 ## Asadmin command lines
 
@@ -249,7 +268,13 @@ All configurations can be done with the asadmin command
 	 --factoryclass org.glassfish.resources.custom.factory.PropertiesFactory \
 	 --property="" \
 	 auth.config
-
+  
+        ./asadmin create-custom-resource \
+	 --restype java.util.Properties \
+	 --factoryclass org.glassfish.resources.custom.factory.PropertiesFactory \
+	 --property="" \
+	 security.config
+    
 	## Elasticsearch config
 
 	./asadmin create-custom-resource \
