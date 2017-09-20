@@ -282,6 +282,11 @@ All configurations can be done with the asadmin command
 	./asadmin set resources.custom-resource.office.config.property.office_home=
 	./asadmin set resources.custom-resource.office.config.property.office_port=
 
+	./asadmin set resources.custom-resource.security.config.property.keystoreLocation=
+	./asadmin set resources.custom-resource.security.config.property.keystorePass=
+	./asadmin set resources.custom-resource.security.config.property.keyAlias=
+	./asadmin set resources.custom-resource.security.config.property.keystoreType=
+	./asadmin set resources.custom-resource.security.config.property.keyPass=
 
 	## Sample configuration - adapt it to your needs
 
@@ -311,6 +316,12 @@ All configurations can be done with the asadmin command
 
 	#./asadmin set resources.custom-resource.office.config.property.office_home=/usr/lib/libreoffice
 	#./asadmin set resources.custom-resource.office.config.property.office_port=8100
+
+	#./asadmin set resources.custom-resource.security.config.property.keystoreLocation=/path/to/dplm.jceks
+	#./asadmin set resources.custom-resource.security.config.property.keystorePass=MySecretPassword
+	#./asadmin set resources.custom-resource.security.config.property.keyAlias=mykey
+	#./asadmin set resources.custom-resource.security.config.property.keystoreType=JCEKS
+	#./asadmin set resources.custom-resource.security.config.property.keyPass=MySecretPassword
 
 ## Software Configuration & Installation
 
