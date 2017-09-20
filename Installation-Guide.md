@@ -1,3 +1,4 @@
+
 ## Introduction
 
 This page covers the installation and configuration of the software required to run the DocDokuPLM application. After that, you could jump to the [configuration page](Software-Configuration).
@@ -110,22 +111,6 @@ Then some entries need to be added as additional properties:
 * ``codebase`` : defines the base URL used in mails, refers to webapp address (use `http://localhost:9001` in default development configuration)
 * ``digestAlgorithm`` : optional, defines the digest algorithm used when storing the passwords inside the database (SHA-256, SHA-1...), MD5 is the default value
 
-You can also directly edit the config/domain.xml file in your application domain folder
-
-    <resources>
-       ...
-          <custom-resource factory-class="org.glassfish.resources.custom.factory.PropertiesFactory" res-type="java.util.Properties" jndi-name="docdokuplm.config">
-          <property name="vaultPath" value="/var/lib/docdoku"></property>
-          <property name="codebase" value="http://localhost:8080"></property>
-        </custom-resource>
-      </resources>
-      <servers>
-        <server config-ref="server-config" name="server">
-          ...
-          <resource-ref ref="docdokuplm.config"></resource-ref>
-        </server>
-      </servers>
-
 #### Security properties
 
 One JNDI Custom Resource need to be created in `Resources / JNDI / Custom Resources` with **auth.config** as JNDI name and **java.util.Properties** as resource type
@@ -138,25 +123,6 @@ Then some entries need to be added as additional properties:
 * ``jwt.key`` : your secret password (if not set a key will be randomly generated)
 * ``session.enabled`` : enable/disable Cookie Session SAM
 * ``basic.header.enabled`` : enable/disable Basic Header SAM
-
-You can also directly edit the config/domain.xml file in your application domain folder
-
-    <resources>
-       ...
-         <custom-resource factory-class="org.glassfish.resources.custom.factory.PropertiesFactory" res-type="java.util.Properties" jndi-name="auth.config">
-         <property name="jwt.enabled" value="true"></property>
-         <property name="jwt.key" value="my-secret-password-phrase-which-must-be-long-enough"></property>
-         <property name="basic.header.enabled" value="false"></property>
-         <property name="session.enabled" value="true"></property>
-        </custom-resource>
-      </resources>
-      <servers>
-        <server config-ref="server-config" name="server">
-          ...
-          <resource-ref ref="auth.config"></resource-ref>
-        </server>
-      </servers>
-
 
 #### Elasticsearch properties
 
@@ -180,26 +146,6 @@ If you use Amazon Elasticsearch Service, the following parameters must also be s
 * ``awsAccessKey`` : defines the AWS Access key to use to sign the requests
 * ``awsSecretKey`` : defines the AWS Secret key to use to sign the requests
 
-You can also directly edit the config/domain.xml file in your application domain folder
-
-    <resources>
-       ...
-          <custom-resource factory-class="org.glassfish.resources.custom.factory.PropertiesFactory" res-type="java.util.Properties" jndi-name="elasticsearch.config">
-          <property name="serverUri" value="http://localhost:9200"></property>
-          <property name="number_of_replicas" value="0"></property>
-          <property name="number_of_shards" value="5"></property>
-          <property name="auto_expand_replicas" value="0-3"></property>
-          <property name="username" value="elastic"></property>
-          <property name="password" value="changeme"></property>
-        </custom-resource>
-      </resources>
-      <servers>
-        <server config-ref="server-config" name="server">
-          ...
-          <resource-ref ref="elasticsearch.config"></resource-ref>
-        </server>
-      </servers>
-
 #### LibreOffice
 
 One JNDI Custom Resource need to be created in `Resources / JNDI / Custom Resources` with **office.config** as JNDI name and **java.util.Properties** as resource type
@@ -210,22 +156,6 @@ Then some entries need to be added as additional properties:
 
 * ``office_home`` : defines the path of LibreOffice home directory  (`/usr/lib/libreoffice `)
 * ``office_port`` : defines the port used by LibreOffice (8100)
-
-You can also directly edit the config/domain.xml file in your application domain folder
-
-    <resources>
-       ...
-          <custom-resource factory-class="org.glassfish.resources.custom.factory.PropertiesFactory" res-type="java.util.Properties" jndi-name="office.config">
-          <property name="office_home" value="/usr/lib/libreoffice"></property>
-          <property name="office_port" value="8100"></property>
-        </custom-resource>
-      </resources>
-      <servers>
-        <server config-ref="server-config" name="server">
-          ...
-          <resource-ref ref="office.config"></resource-ref>
-        </server>
-      </servers>
 
 #### JVM
 
