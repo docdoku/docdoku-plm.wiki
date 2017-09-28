@@ -23,10 +23,10 @@ Change submodule reference in docdoku-plm
 
 Making changes in eplmp (commiters of polarsys/eplmp)
 
-        # Use ssh  
-        git config submodule.eplmp.url git@github.com:polarsys/eplmp.git
+	# Use ssh 
+	git config submodule.eplmp.url git@github.com:polarsys/eplmp.git
 
-        # Keep up to date
+	# Keep up to date
 	git submodule update --remote --rebase -- eplmp
 	cd eplmp
 
@@ -34,13 +34,10 @@ Making changes in eplmp (commiters of polarsys/eplmp)
 
 	git commit -am "My commit message for eplmp repository ..."
 	git push origin HEAD:master
-	
+
 	# Dont forget to update eplmp reference in docdoku-plm if needed
 	cd ..
 	git commit -m "Update eplmp module ref to xxxxx...."
-
-
-
 
 ## DocDokuPLM web client
 
