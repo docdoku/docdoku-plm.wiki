@@ -4,7 +4,6 @@ This page describes the intricacies of DocDokuPLM development.
 
 To know DocDoku coding convention look at [Code Convention](https://github.com/docdoku/docdoku-plm/wiki/Code-Convention).
 
-
 ## Git flow for DocDokuPLM and eplmp submodule
 
 Update main project (docdoku-plm)
@@ -22,8 +21,12 @@ Change submodule reference in docdoku-plm
 	git commit -m "Update eplmp module ref to <commit-sha1>...."
 
 
-Making changes in eplmp
+Making changes in eplmp (commiters of polarsys/eplmp)
 
+        # Use ssh  
+        git config submodule.eplmp.url git@github.com:polarsys/eplmp.git
+
+        # Keep up to date
 	git submodule update --remote --rebase -- eplmp
 	cd eplmp
 
