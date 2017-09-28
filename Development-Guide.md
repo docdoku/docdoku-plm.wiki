@@ -17,9 +17,9 @@ Change submodule reference in docdoku-plm
 
 	cd eplmp
 	git fetch
-	git checkout -q 857cb4997a274f036888483d8551a4dca6edb909
+	git checkout -q <commit-sha1>
 	cd ..
-	git commit -m "Update eplmp module ref to 857cb499...."
+	git commit -m "Update eplmp module ref to <commit-sha1>...."
 
 
 Making changes in eplmp
