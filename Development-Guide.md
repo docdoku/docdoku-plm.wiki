@@ -2,7 +2,7 @@ This page describes the intricacies of DocDokuPLM development.
 
 ## Code Convention
 
-To know DocDoku coding convention look at [Code Convention](Code Convention).
+To know DocDoku coding convention look at [Code Convention](https://github.com/docdoku/docdoku-plm/wiki/Code-Convention).
 
 
 ## Git flow for DocDokuPLM and eplmp submodule
