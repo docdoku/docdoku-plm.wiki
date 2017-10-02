@@ -22,7 +22,7 @@ Change submodule reference in docdoku-plm
 
 Making changes in eplmp (commiters of polarsys/eplmp)
 
-	# Optionally to switch from https to ssh, issue the command inside eplmp folder: 
+	# To switch from https to ssh (optional), issue the command inside eplmp folder: 
 	git remote set-url origin git@github.com:polarsys/eplmp.git
 
 	# Keep up to date
