@@ -20,11 +20,10 @@ Change submodule reference in docdoku-plm
 	cd ..
 	git commit -m "Update eplmp module ref to <commit-sha1>...."
 
-
 Making changes in eplmp (commiters of polarsys/eplmp)
 
-	# Use ssh 
-	git config submodule.eplmp.url git@github.com:polarsys/eplmp.git
+	# Optionally to switch from https to ssh, issue the command inside eplmp folder: 
+	git remote set-url origin git@github.com:polarsys/eplmp.git
 
 	# Keep up to date
 	git submodule update --remote --rebase -- eplmp
