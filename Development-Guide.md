@@ -37,6 +37,7 @@ Making changes in eplmp (commiters of polarsys/eplmp)
 
 	# Dont forget to update eplmp reference in docdoku-plm if needed
 	cd ..
+	git add eplmp
 	git commit -m "Update eplmp module ref to xxxxx...."
 
 ## DocDokuPLM web client
