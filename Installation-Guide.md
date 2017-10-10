@@ -163,7 +163,7 @@ In `Configurations > server-config > JVM Settings`, in the tab `JVM Option`, you
 
 #### Database encryption
 
-Some sensible data need to be encrypted in the database.
+Some sensitive data need to be encrypted in the database.
 
 Generate a keystore or use an existing one.
 
