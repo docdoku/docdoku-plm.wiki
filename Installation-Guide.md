@@ -28,6 +28,7 @@ To download MySQL version 5 just follow this [link](http://dev.mysql.com/downloa
  
 Don't forget to copy a version of the [JDBC driver](http://www.mysql.fr/downloads/connector/j/), unzip the file and copy the *.jar file (i.e. mysql-connector-java-5.1.25-bin.jar) into `{glassfish install dir}/domains/{domainName}/lib` folder. 
 By entering `apt-get install libmysql-java` the jdbc jar file will be copied into /usr/share/java folder.
+Then create a symbolic link to the lib: `ln -s /usr/share/java/mysql-connector-java.jar {glassfish install dir}/domains/{domainName}/lib`
 
 ### LibreOffice
 
