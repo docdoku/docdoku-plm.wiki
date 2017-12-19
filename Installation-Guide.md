@@ -121,10 +121,10 @@ IMPORTANT: This JNDI resource has to be defined for the application to start
 
 Then some entries need to be added as additional properties:
 
-* ``jwt.enabled`` : enable/disable JWT SAM
+* ``jwt.enabled`` : enable or disable JWT support (default value is false)
 * ``jwt.key`` : your secret password (if not set a key will be randomly generated)
-* ``session.enabled`` : enable/disable Cookie Session SAM
-* ``basic.header.enabled`` : enable/disable Basic Header SAM
+* ``session.enabled`` : enable or disable Cookie support (default value is false)
+* ``basic.header.enabled`` : enable or disable Basic Header support (default value is false)
 
 #### Elasticsearch properties
 
