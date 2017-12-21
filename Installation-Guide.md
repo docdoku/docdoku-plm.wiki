@@ -254,6 +254,7 @@ All configurations can be done with the asadmin command
 	## Http Listener settings
 
 	./asadmin set server.network-config.protocols.protocol.http-listener-1.http.upload-timeout-enabled=false
+	./asadmin set server.network-config.protocols.protocol.http-listener-1.http.connection-upload-timeout-millis=-1
 
 	## Set your configuration
 
