@@ -12,7 +12,7 @@ To run **DocDokuPLM**, you also need a **JEE 7 Application Server** and a databa
  
 ### Glassfish and Payara
 
-DocDokuPLM need a Java EE 7 server. The server version depends on the DocDokuPLM version you plan to use. Please use the "server full" edition for 2.0 and 2.5 version
+DocDokuPLM need a Java EE 7 server. The server version depends on the DocDokuPLM version you plan to use. Please use the "server full" edition for 2.0 and 2.5 version.
 
 **DocDokuPLM 2.0**
 
