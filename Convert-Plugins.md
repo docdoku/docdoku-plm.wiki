@@ -1,7 +1,21 @@
 DocDokuPLM has a modularized architecture that makes it possible to extend the core feature set easily.
 For instance, the CAD files converters are provided as plugins.
 
-## Available converters
+## Converters deployment
+
+Converters are EARs that must be deployed under the same payara domain than the eplmp-server-ear.ear file. You can build them individually or you can build all of them by running `mvn clean install` at the project root directory.
+
+Converter list:
+
+* converter-all
+* converter-dae	
+* converter-ifc
+* converter-obj
+* converter-step 
+
+## Binaries/libraries
+
+Each converter rely on some binaries that must be available on your system. You have to install the following binaries/libraries.
 
 ### Meshconv
 
