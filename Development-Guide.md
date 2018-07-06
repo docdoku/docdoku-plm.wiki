@@ -4,41 +4,15 @@ This page describes the intricacies of DocDokuPLM development.
 
 To know DocDoku coding convention look at [Code Convention](https://github.com/docdoku/docdoku-plm/wiki/Code-Convention).
 
-## Git flow for DocDokuPLM and eplmp submodule
+## Git flow for DocDokuPLM
 
-Update main project (docdoku-plm)
+Fork this repo on github. Create a branch from the latest HEAD of the 'dev' branch and start your feature. Publish to your github clone and send us a PR in this repository.
 
-	git pull
-	git submodule sync --recursive
-	git submodule update --init --recursive
+## Git flow for Eplmp
 
-Change submodule reference in docdoku-plm
+Same as DocDokuPLM, fork the repo and send us some PR. 
 
-	cd eplmp
-	git fetch
-	git checkout -q <commit-sha1>
-	cd ..
-	git commit -m "Update eplmp module ref to <commit-sha1>...."
-
-Making changes in eplmp (commiters of polarsys/eplmp)
-
-	# Optionally, to switch from https to ssh
-	# issue the command inside eplmp folder: 
-	git remote set-url origin git@github.com:polarsys/eplmp.git
-
-	# Keep up to date
-	git submodule update --remote --rebase -- eplmp
-	cd eplmp
-
-	# eplmp modifications....
-
-	git commit -am "My commit message for eplmp repository ..."
-	git push origin HEAD:master
-
-	# Dont forget to update eplmp reference in docdoku-plm if needed
-	cd ..
-	git add eplmp
-	git commit -m "Update eplmp module ref to xxxxx...."
+https://github.com/polarsys/eplmp
 
 ## DocDokuPLM web client
 
