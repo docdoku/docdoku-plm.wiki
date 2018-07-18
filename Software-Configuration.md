@@ -8,7 +8,8 @@ You can either build the EAR from source or you can download it from [DocDokuPLM
 
 To build the software you will need few more software.
 * [Maven](http://maven.apache.org/) : Don't forget to set the MAVEN_HOME environment variable.
-* [NodeJS](http://nodejs.org/download/)
+* [NodeJS](http://nodejs.org/download/) (8+ LTS)
+* npm (latest)
 
 From the docdokuplm root directory:
 
