@@ -20,7 +20,7 @@ This version must be deployed on a Glassfish 4.0 application server. Download Gl
 
 **DocDokuPLM 2.5**
 
-This version must be deployed on Payara 4.1. You can download it from [Payara website](http://www.payara.fish/downloads).
+This version must be deployed on Payara 4.1. You can download it from [Payara website](http://www.payara.fish/downloads). Latest version: [fish.payara.distributions:payara:4.1.2.181](http://search.maven.org/remotecontent?filepath=fish/payara/distributions/payara/4.1.2.181/payara-4.1.2.181.zip)
 
 ### MySQL
 
