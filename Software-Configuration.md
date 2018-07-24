@@ -38,6 +38,8 @@ Then, from the docdokuplm root directory:
 
 ### DocDokuPLM 2.0
 
+[Glassfish 4](https://javaee.github.io/glassfish/).
+
 #### using the administrator console
 
 To deploy the modified docdoku-server-ear.ear, we have to start the glassfish server and log into the admin console (http://localhost:4848/).
@@ -54,6 +56,8 @@ By default, the port is 8080, but you can change it from there: Configurations >
 After that, the application is deployed and you can start using it at http://localhost:{port}.
 
 ### DocDokuPLM 2.5
+
+[fish.payara.distributions:payara:4.1.2.181](http://search.maven.org/remotecontent?filepath=fish/payara/distributions/payara/4.1.2.181/payara-4.1.2.181.zip)
 
 #### using the administrator console
 
