@@ -11,19 +11,40 @@ To build the software you will need few more software.
 * [NodeJS](http://nodejs.org/download/) (8+ LTS)
 * npm (latest)
 
-From the docdokuplm root directory:
+### DocDokuPLM 2.0
+
+From the `docdoku-plm` root directory:
 
     mvn install 
 
+### DocDokuPLM 2.5
+
+EPLMP must be built before docdokuplm for version 2.5
+
+
+    git clone https://github.com/polarsys/eplmp.git
+    cd eplmp
+    mvn clean install
+
+
+The ear is located in `eplmp-server/eplmp-server-ear/target/`
+
+Then, from the docdokuplm root directory:
+
+    mvn install 
+
+
 ## Deployment
 
-### using the administrator console
+### DocDokuPLM 2.0
+
+#### using the administrator console
 
 To deploy the modified docdoku-server-ear.ear, we have to start the glassfish server and log into the admin console (http://localhost:4848/).
 Then click on "Applications> Enterprise Applications> Deploy", browse your local drive to select the "docdoku-server-ear.ear" file and upload it to the server.
 By default, the port is 8080, but you can change it from there: Configurations > server-config > Network Config > Network Listeners > http-listener-1
 
-### from the command line
+#### From the command line
 
     {glassfish install dir}/bin/asadmin stop-domain {domainName};// If not already stopped
     cp {ear dir}/docdoku-server-ear.ear {glassfish install dir}/domains/{domainName}/autodeploy/;
@@ -31,3 +52,31 @@ By default, the port is 8080, but you can change it from there: Configurations >
     {glassfish install dir}/bin/asadmin start-domain {domainName};
 
 After that, the application is deployed and you can start using it at http://localhost:{port}.
+
+### DocDokuPLM 2.5
+
+#### using the administrator console
+
+To deploy the modified eplmp-server-ear.ear, we have to start the glassfish server and log into the admin console (http://localhost:4848/).
+Then click on "Applications> Enterprise Applications> Deploy", browse your local drive to select the "eplmp-server-ear.ear" file and upload it to the server.
+By default, the port is 8080, but you can change it from there: Configurations > server-config > Network Config > Network Listeners > http-listener-1
+
+#### From the command line
+
+    {glassfish install dir}/bin/asadmin stop-domain {domainName};// If not already stopped
+    cp {ear dir}/eplmp-server-ear.ear {glassfish install dir}/domains/{domainName}/autodeploy/;
+    {glassfish install dir}/bin/asadmin set server.http-service.http-listener.http-listener-1.port={port};
+    {glassfish install dir}/bin/asadmin start-domain {domainName};
+
+#### Plugins
+
+You can deploy some plugins in DocDokuPLM 2.5. Copy them to the autodeploy folder, or with asadmin command.
+
+Plugins available:
+
+* docdoku-plm/converter-all/converter-all-ear/target/converter-all-ear-2.5-SNAPSHOT.ear
+* docdoku-plm/converter-dae/converter-dae-ear/target/converter-dae-ear-2.5-SNAPSHOT.ear
+* docdoku-plm/converter-ifc/converter-ifc-ear/target/converter-ifc-ear-2.5-SNAPSHOT.ear
+* docdoku-plm/converter-obj/converter-obj-ear/target/converter-obj-ear-2.5-SNAPSHOT.ear
+* docdoku-plm/converter-step/converter-step-ear/target/converter-step-ear-2.5-SNAPSHOT.ear
+* docdoku-plm/importer-attributes/importer-attributes-ear/target/importer-attributes-ear-2.5-SNAPSHOT.ear
