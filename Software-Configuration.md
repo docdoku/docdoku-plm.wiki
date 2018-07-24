@@ -61,16 +61,16 @@ After that, the application is deployed and you can start using it at http://loc
 
 #### using the administrator console
 
-To deploy the modified eplmp-server-ear.ear, we have to start the glassfish server and log into the admin console (http://localhost:4848/).
+To deploy the modified eplmp-server-ear.ear, we have to start the payara server and log into the admin console (http://localhost:4848/).
 Then click on "Applications> Enterprise Applications> Deploy", browse your local drive to select the "eplmp-server-ear.ear" file and upload it to the server.
 By default, the port is 8080, but you can change it from there: Configurations > server-config > Network Config > Network Listeners > http-listener-1
 
 #### From the command line
 
-    {glassfish install dir}/bin/asadmin stop-domain {domainName};// If not already stopped
-    cp {ear dir}/eplmp-server-ear.ear {glassfish install dir}/domains/{domainName}/autodeploy/;
-    {glassfish install dir}/bin/asadmin set server.http-service.http-listener.http-listener-1.port={port};
-    {glassfish install dir}/bin/asadmin start-domain {domainName};
+    {payara install dir}/bin/asadmin stop-domain {domainName};// If not already stopped
+    cp {ear dir}/eplmp-server-ear.ear {payara install dir}/glassfish/domains/{domainName}/autodeploy/;
+    {payara install dir}/bin/asadmin set server.http-service.http-listener.http-listener-1.port={port};
+    {payara install dir}/bin/asadmin start-domain {domainName};
 
 #### Plugins
 
