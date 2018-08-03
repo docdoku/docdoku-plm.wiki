@@ -173,7 +173,7 @@ IMPORTANT: This JNDI resource has to be defined for the application to start
 
 Then some entries need to be added as additional properties:
 
-* ``keystoreLocation`` : defines the path of the keystore file
+* ``keystoreLocation`` : defines the path of the keystore file ( absolute path )
 * ``keystorePass`` : password for keystore file
 * ``keyAlias`` : key alias name
 * ``keystoreType`` : keystore type, default is JCEKS
