@@ -54,15 +54,15 @@ Of course, you may specify a better password or change `localhost` to the hostna
 
 ### Payarafish Configuration
 
-You can either use the preconfigured domain1 domain or create your own domain with the following command line: `{glassfish install dir}/bin/asadmin create-domain {domainName};`
+You can either use the preconfigured domain1 domain or create your own domain with the following command line: `{parayafish install dir}/bin/asadmin create-domain {domainName};`
 
-Then start the glassfish server: `{glassfish install dir}/bin/asadmin start-domain {domainName};` and log into the admin console `http://localhost:4848` or [create domain settings from command line](#asadmin-command-lines).
+Then start the parayafish server: `{parayafish install dir}/bin/asadmin start-domain {domainName};` and log into the admin console `http://localhost:4848` or [create domain settings from command line](#asadmin-command-lines).
  
 #### JDBC
 
 ###### JDBC Connection Pools
 
-Configure the jdbc connection pool. Go under `Resources > JDBC > Connection Pools` and click on `New`. Create your connection pool, you can name it `DocDokuPLMPool`, for the resource type you have to select `javax.sql.ConnectionPoolDataSource` and for the Driver Provider Database select `MySQL`. Then click `Next`.
+Configure the jdbc connection pool. Go under `Resources > JDBC > JDBC Connection Pools` and click on `New`. Create your connection pool, you can name it `DocDokuPLMPool`, for the resource type you have to select `javax.sql.ConnectionPoolDataSource` and for the Driver Provider Database select `MySQL`. Then click `Next`.
 
 Note that, depending on the application server, you may have a long list of parameters. Delete them all, and type only the four ones above. If, for some reasons, you prefer to keep all these parameters, check that the url parameter is valid for JEE conventions and includes the database name at its end. Be careful the url parameter may appear twice (as url and URL).
 
