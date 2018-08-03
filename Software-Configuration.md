@@ -30,13 +30,13 @@ Then, from the docdokuplm root directory,which shall recovered from the dedicate
 
 First if you don't have parayafish, download it from the following URL  [( fish.payara.distributions:payara:4.1.2.181 )](http://search.maven.org/remotecontent?filepath=fish/payara/distributions/payara/4.1.2.181/payara-4.1.2.181.zip). Unzip it and create a domain as describe [here](Installation-Guide#payara-configuration).
 
-### using the administrator console
+### Using the administrator console
 
 To deploy the modified eplmp-server-ear.ear, we have to start the payara server and log into the admin console (http://localhost:4848/).
 Then click on "Applications> Enterprise Applications> Deploy", browse your local drive to select the "eplmp-server-ear.ear" file and upload it to the server.
 By default, the port is 8080, but you can change it from there: Configurations > server-config > Network Config > Network Listeners > http-listener-1
 
-### From the command line
+### Using the command line
 
     {payara install dir}/bin/asadmin stop-domain {domainName};// If not already stopped
     cp {ear dir}/eplmp-server-ear.ear {payara install dir}/glassfish/domains/{domainName}/autodeploy/;
