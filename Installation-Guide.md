@@ -10,7 +10,7 @@ To run **DocDokuPLM**, you also need a **JEE 7 Application Server** and a databa
 
 **Payara** and **MySQL 5.7** are good choices but any JEE 7 compliant server works as well as SQLServer, PostGreSQL or Oracle for the RDMS part.
  
-### Payarafish
+### Payara
 
 DocDokuPLM need a Java EE 7 server. The server version depends on the DocDokuPLM version you plan to use. Please use the "server full" edition for 2.5 version.
 
@@ -50,9 +50,9 @@ Log into MySQL to create the DocDokuPLM database with the following command:
 Then create the MySQL user for the DocDokuPLM application: 
 `GRANT ALL PRIVILEGES ON docdokuplm.* TO 'docdokuplm_user'@'localhost' IDENTIFIED BY 'password';`
 
-Of course, you may specify a better password or change `localhost` to the hostname of the glassfish server if it's not installed on the same machine than MySQL.
+Of course, you may specify a better password or change `localhost` to the hostname of the Payara server if it's not installed on the same machine than MySQL.
 
-### Payarafish Configuration
+### Payara Configuration
 
 You can either use the preconfigured domain1 domain or create your own domain with the following command line: `{parayafish install dir}/bin/asadmin create-domain {domainName};`
 
