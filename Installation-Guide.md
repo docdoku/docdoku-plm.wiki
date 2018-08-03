@@ -22,9 +22,9 @@ This version must be deployed on Payara 4.1. You can download it from [Payara we
 
 To download MySQL version 5 just follow this [link](http://dev.mysql.com/downloads/mysql/).
  
-Don't forget to copy a version of the [JDBC driver](http://www.mysql.fr/downloads/connector/j/), unzip the file and copy the *.jar file (i.e. mysql-connector-java-5.1.25-bin.jar) into `{glassfish install dir}/domains/{domainName}/lib` folder. 
+Don't forget to copy a version of the [JDBC driver](http://www.mysql.fr/downloads/connector/j/), unzip the file and copy the *.jar file (i.e. mysql-connector-java-5.1.25-bin.jar) into `{parayafish install dir}/glassfish/domains/{domainName}/lib` folder. 
 By entering `apt-get install libmysql-java` the jdbc jar file will be copied into /usr/share/java folder.
-Then create a symbolic link to the lib: `ln -s /usr/share/java/mysql-connector-java.jar {glassfish install dir}/domains/{domainName}/lib`
+Then create a symbolic link to the lib: `ln -s /usr/share/java/mysql-connector-java.jar {parayafish install dir}/glassfish/domains/{domainName}/lib`
 
 ### LibreOffice
 
