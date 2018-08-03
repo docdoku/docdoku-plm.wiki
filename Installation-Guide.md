@@ -54,7 +54,7 @@ Of course, you may specify a better password or change `localhost` to the hostna
 
 ### Payara Configuration
 
-You can either use the preconfigured domain1 domain or create your own domain with the following command line: `{parayafish install dir}/bin/asadmin create-domain {domainName};`
+Create your own domain with the following command line: `{parayafish install dir}/bin/asadmin create-domain {domainName};`
 
 Then start the parayafish server: `{parayafish install dir}/bin/asadmin start-domain {domainName};` and log into the admin console `http://localhost:4848` or [create domain settings from command line](#asadmin-command-lines).
  
@@ -91,7 +91,7 @@ On `Resources > JavaMail Sessions`, add a mail session with `mail/docdokuSMTP` f
  
 #### Service HTTP
 
-Now, we need to fine tune the HTTP service in `Configurations > server-config > Network Listeners > Protocols > http-listener-1 > HTTP` with the following parameters:
+Now, we need to fine tune the HTTP service in `Configurations > server-config > Network Config > Network Listeners > Protocols > http-listener-1 > HTTP` with the following parameters:
 
     Upload Timeout = disabled
     Connection Upload Timeout = -1
