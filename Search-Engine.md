@@ -2,7 +2,7 @@ DocDokuPLM Indexer use the Elasticsearch Java API. To search file or part, youâ€
 
 ## Download and Install
 
-Elasticsearch can be downloaded directly from their [site](https://www.elastic.co/downloads/elasticsearch) in zip, tar.gz, deb, or rpm packages. Choose the 5.4.x version.
+Elasticsearch can be downloaded directly from their [site](https://www.elastic.co/downloads/elasticsearch) in zip, tar.gz, deb, or rpm packages. Choose the latest 5.x version.
 You can extract the archive file in a repertory and start using ElasticSearch.
 For linux plateform, prefer DEB packages or RPM packages. This includes installing an init script at /etc/init.d/elasticsearch which starts Elasticsearch on boot. 
 
