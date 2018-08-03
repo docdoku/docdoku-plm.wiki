@@ -28,7 +28,7 @@ Then, from the docdokuplm root directory,which shall recovered from the dedicate
 
 ## Deployment for DocDokuPLM 2.5 version
 
-[fish.payara.distributions:payara:4.1.2.181](http://search.maven.org/remotecontent?filepath=fish/payara/distributions/payara/4.1.2.181/payara-4.1.2.181.zip)
+First, if you don't have parayafish download it from the following URL : [fish.payara.distributions:payara:4.1.2.181](http://search.maven.org/remotecontent?filepath=fish/payara/distributions/payara/4.1.2.181/payara-4.1.2.181.zip)
 
 ### using the administrator console
 
