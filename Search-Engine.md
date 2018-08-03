@@ -11,18 +11,3 @@ For linux plateform, prefer DEB packages or RPM packages. This includes installi
 If you install ElasticSearch with DEB or RPM use $`sudo service elasticsearch start` and $`sudo service elasticsearch stop` to launch and stop elasticsearch. (You can automate the elasticsearch launch on debian OS with $`sudo update-rc.d elasticsearch defaults`.)
 
 Else you can run $`ELASTICSEARCH_HOME/bin/elasticsearch`.
-
-## Dynamic Scripting
-
-**Only for DocDokuPLM version 2.0**
-
-The indexing facility require the dynamic scripting enabled on elasticsearch.
-To enable this functionality, in elasticsearch change the elasticsearch configuration file and add this line:
-
-     script.inline: on  //for elasticsearch 2.*
-
-or 
-
-     script.disable_dynamic: false  //for elasticsearch 1.4+
-
-
