@@ -1,4 +1,4 @@
-<h1> Welcome to the DocDokuPLM project</h1><img src = "http://www.docdokuplm.com/wp-content/themes/docdokuplm2/library/images/plm_logo2.png" />
+<h1> Welcome to the DocDokuPLM project</h1><img src = "https://www.docdokuplm.com/wp-content/uploads/2018/08/DocDokuPLM.svg" />
 
 ## What is DocDokuPLM?
 
