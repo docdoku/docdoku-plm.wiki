@@ -165,7 +165,7 @@ Some sensitive data need to be encrypted in the database.
 
 Generate a keystore or use an existing one.
 
-    keytool -genseckey -storetype JCEKS -keyalg AES -keysize 256 -keystore dplm.jceks
+    keytool -genseckey -storetype PKCS12 -keyalg AES -keysize 256 -keystore dplm.pkcs12
 
 One JNDI Custom Resource need to be created in `Resources / JNDI / Custom Resources` with **security.config** as JNDI name and **java.util.Properties** as resource type
 
@@ -176,7 +176,7 @@ Then some entries need to be added as additional properties:
 * ``keystoreLocation`` : defines the path of the keystore file ( absolute path )
 * ``keystorePass`` : password for keystore file
 * ``keyAlias`` : key alias name
-* ``keystoreType`` : keystore type, default is JCEKS
+* ``keystoreType`` : keystore type, (`PKCS12`) must match the one used when creating the keystore, default is JCEKS
 * ``keyPass`` : key password (default is value from the keystorePass entry)
 
 ## Asadmin command lines
@@ -319,7 +319,7 @@ All configurations can be done with the asadmin command
 	#./asadmin set resources.custom-resource.security.config.property.keystoreLocation=/path/to/dplm.jceks
 	#./asadmin set resources.custom-resource.security.config.property.keystorePass=MySecretPassword
 	#./asadmin set resources.custom-resource.security.config.property.keyAlias=mykey
-	#./asadmin set resources.custom-resource.security.config.property.keystoreType=JCEKS
+	#./asadmin set resources.custom-resource.security.config.property.keystoreType=PKCS12
 	#./asadmin set resources.custom-resource.security.config.property.keyPass=MySecretPassword
 
 ## Software Configuration & Installation
