@@ -316,7 +316,7 @@ All configurations can be done with the asadmin command
 	#./asadmin set resources.custom-resource.office.config.property.office_home=/usr/lib/libreoffice
 	#./asadmin set resources.custom-resource.office.config.property.office_port=8100
 
-	#./asadmin set resources.custom-resource.security.config.property.keystoreLocation=/path/to/dplm.jceks
+	#./asadmin set resources.custom-resource.security.config.property.keystoreLocation=/path/to/dplm.pkcs12
 	#./asadmin set resources.custom-resource.security.config.property.keystorePass=MySecretPassword
 	#./asadmin set resources.custom-resource.security.config.property.keyAlias=mykey
 	#./asadmin set resources.custom-resource.security.config.property.keystoreType=PKCS12
