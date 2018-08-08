@@ -54,9 +54,11 @@ Of course, you may specify a better password or change `localhost` to the hostna
 
 ### Payara Configuration
 
-Create your own domain with the following command line: `{parayafish install dir}/bin/asadmin create-domain {domainName};`
+You can create your own domain with the following command line: `{parayafish install dir}/bin/asadmin create-domain {domainName}` and start it with `{parayafish install dir}/bin/asadmin start-domain {domainName}`.
 
-Then start the parayafish server: `{parayafish install dir}/bin/asadmin start-domain {domainName};` and log into the admin console `http://localhost:4848` or [create domain settings from command line](#asadmin-command-lines).
+Else you can just start one of defaults domain with one of those following command lines :`{parayafish install dir}/bin/asadmin start-domain domain1` or `{parayafish install dir}/bin/asadmin start-domain payaradomain`
+
+Once you've started the domain you can set it up by logging into the admin console `http://localhost:4848` or [create domain settings from command line](#asadmin-command-lines).
  
 #### JDBC
 
