@@ -25,7 +25,7 @@ By default DocdokuPLM will try to use
 
 	/opt/meshconv/meshconv
 
-To override this path, you need to modify the following properties file :
+If you don't want to use default configuration you must override this path in the configuration file, you need to modify the following properties file :
 
 	com/docdoku/server/converters/all/conf.properties
 
