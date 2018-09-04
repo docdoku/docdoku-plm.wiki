@@ -36,7 +36,7 @@ Supported formats are dxf,obj,off,ply,stl,3ds,wrl
 
 To convert Step and Iges files, we use Freecad.
 
-The converter relies on a python interpreter and the Freecad API. To install Freecad API on your system, refer to this [page](http://sourceforge.net/apps/mediawiki/free-cad/index.php?title=Main_Page)
+The converter relies on a python interpreter and the Freecad API. To install Freecad API on your system, refer to this [page](https://www.freecadweb.org/wiki/Installing)
 You may also need to edit the file depending on the location of FreeCad API : 
 com/docdoku/server/converters/obj/conf.properties:
 
