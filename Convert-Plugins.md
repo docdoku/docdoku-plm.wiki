@@ -19,7 +19,7 @@ Each converter rely on some binaries that must be available on your system. You 
 
 ### Meshconv
 
-To convert most of the 3D formats, we use meshconv. Please refer to this [page](http://www.cs.princeton.edu/~min/meshconv/) to install it on your server.
+To convert most of the 3D formats, we use meshconv. Please refer to this [page](http://www.patrickmin.com/meshconv/) to install it on your server.
 
 By default DocdokuPLM will try to use
 
