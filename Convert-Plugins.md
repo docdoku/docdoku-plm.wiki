@@ -21,7 +21,7 @@ Each converter rely on some binaries that must be available on your system. You 
 
 To convert most of the 3D formats, we use meshconv. Please refer to this [page](http://www.patrickmin.com/meshconv/) to install it on your server.
 
-By default DocdokuPLM will try to use
+By default DocdokuPLM will try to use file located to following path 
 
 	/opt/meshconv/meshconv
 
