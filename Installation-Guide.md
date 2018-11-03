@@ -135,7 +135,7 @@ Then some entries need to be added as additional properties:
 * ``serverUri`` : defines the Elasticsearch server uri, i.e. the HTTP REST endpoint (http://localhost:9200)
 * ``number_of_shards`` : defines the Elasticsearch number of shards (5)
 * ``auto_expand_replicas`` : defines the Elasticsearch auto expand replicas (0-3)
-* ``number_of_replicas`` : defines the Elasticsearch number of replicas (1)
+* ``number_of_replicas`` : defines the Elasticsearch number of replicas (0)
 * ``username`` : optional, defines the username to use to authenticate the HTTP requests (xpack default is elastic). 
 * ``password`` : optional, defines the password to use to authenticate the HTTP requests (xpack default is changeme).
 
