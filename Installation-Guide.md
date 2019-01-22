@@ -115,7 +115,9 @@ Then some entries need to be added as additional properties:
 
 One JNDI Custom Resource need to be created in `Resources / JNDI / Custom Resources` with **auth.config** as JNDI name and **java.util.Properties** as resource type
 
-IMPORTANT: This JNDI resource has to be defined for the application to start
+IMPORTANT: 
+* This JNDI resource has to be defined for the application to start
+* At least one of these properties have to be set at "true" to allow authentifacation
 
 Then some entries need to be added as additional properties:
 
