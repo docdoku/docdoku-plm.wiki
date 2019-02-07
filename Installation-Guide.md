@@ -81,6 +81,10 @@ Note also that default MySQL port is `3306`, but you may have another configurat
 
     port = 8889
 
+For MySQL 8.0:
+   
+    useSSL = false
+
 Finally, save and check your configuration by clicking on `Ping`. 
 
 ###### JDBC Resources
