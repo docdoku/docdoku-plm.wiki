@@ -46,10 +46,12 @@ By default, the port is 8080, but you can change it from there: Configurations >
 * git clone https://github.com/polarsys/eplmp.git
 * cd eplmp
 * git checkout 2.5.0
+* mvn clean install
 * cd ..
 * git clone https://github.com/docdoku/docdoku-plm
 * cd docdoku-plm
 * git checkout 2.5.0
+* mvn clean install
 
 
 You can deploy some plugins in DocDokuPLM 2.5. Copy them to the autodeploy folder, or with asadmin command.
