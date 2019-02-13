@@ -50,7 +50,7 @@ First you must clone eplmp repository and compile the new created directory with
     git checkout 2.5.0
     mvn clean install
 
-After you must clone docdoku-plm repository and compile the new created directory with the same version as eplmp
+Then you must clone docdoku-plm repository and compile the new created directory with the same version as eplmp
   
     cd ..
     git clone https://github.com/docdoku/docdoku-plm
