@@ -7,7 +7,7 @@ You can either build the EAR from source or you can download it from [DocDokuPLM
 ## Build for DocDokuPLM 2.5 version
 
 To build the software you will need few more software.
-* [Maven](http://maven.apache.org/) : Don't forget to set the MAVEN_HOME environment variable.
+* [Maven](http://maven.apache.org/): Don't forget to set the MAVEN_HOME environment variable.
 
 ### Note
 1. The ear generated will be locate in eplmp-server/eplmp-server-ear/target/
@@ -26,7 +26,7 @@ Then, from the docdokuplm root directory,which shall recovered from the dedicate
 
 ## Deployment for DocDokuPLM 2.5 version
 
-First if you don't have parayafish, download it from the following URL  [( fish.payara.distributions:payara:4.1.2.181 )](http://search.maven.org/remotecontent?filepath=fish/payara/distributions/payara/4.1.2.181/payara-4.1.2.181.zip). Unzip it and create a domain as describe [here](Installation-Guide#payara-configuration).
+First if you don't have payara server, download it from the following URL  [(fish.payara.distributions:payara:4.1.2.181)](http://search.maven.org/remotecontent?filepath=fish/payara/distributions/payara/4.1.2.181/payara-4.1.2.181.zip). Unzip it and create a domain as describe [here](Installation-Guide#payara-configuration).
 
 ### Using the administrator console
 
