@@ -24,7 +24,7 @@ Then, from the docdokuplm root directory,which shall recovered from the dedicate
 
     mvn install 
 
-## Deployment for DocDokuPLM 2.5 version
+## Deployment for DocDokuPLM 2.5.0 version
 
 First if you don't have payara server, download it from the following URL  [(fish.payara.distributions:payara:4.1.2.181)](http://search.maven.org/remotecontent?filepath=fish/payara/distributions/payara/4.1.2.181/payara-4.1.2.181.zip). Unzip it and create a domain as describe [here](Installation-Guide#payara-configuration).
 
@@ -66,6 +66,6 @@ Plugins available:
 * docdoku-plm/converter-all/converter-all-ear/target/converter-all-ear-2.5.0.ear
 * docdoku-plm/converter-dae/converter-dae-ear/target/converter-dae-ear-2.5.0.ear
 * docdoku-plm/converter-ifc/converter-ifc-ear/target/converter-ifc-ear-2.5.0.ear
-* docdoku-plm/converter-obj/converter-obj-ear/target/converter-obj-ear-2.5-SNAPSHOT.ear
-* docdoku-plm/converter-step/converter-step-ear/target/converter-step-ear-2.5-SNAPSHOT.ear
-* docdoku-plm/importer-attributes/importer-attributes-ear/target/importer-attributes-ear-2.5-SNAPSHOT.ear
+* docdoku-plm/converter-obj/converter-obj-ear/target/converter-obj-ear-2.5.0.ear
+* docdoku-plm/converter-step/converter-step-ear/target/converter-step-ear-2.5.0.ear
+* docdoku-plm/importer-attributes/importer-attributes-ear/target/importer-attributes-ear-2.5.0.ear
