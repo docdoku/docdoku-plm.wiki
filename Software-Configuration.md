@@ -1,6 +1,6 @@
 ## Introduction
 
-Once the prerequisite software have been [installed](Installation-Guide), it's time to deploy this application itself. This part is explained in this page. 
+Once the prerequisite software have been [installed](Installation-Guide), it's time to deploy the application itself. This part is explained in this page. 
 
 You can either build the EAR from source or you can download it from [DocDokuPLM website](http://www.docdokuplm.com/development-zone/) and jump to the configuration part.
 
@@ -8,8 +8,6 @@ You can either build the EAR from source or you can download it from [DocDokuPLM
 
 To build the software you will need few more software.
 * [Maven](http://maven.apache.org/) : Don't forget to set the MAVEN_HOME environment variable.
-* [NodeJS](http://nodejs.org/download/) (8+ LTS)
-* npm (latest)
 
 ### Note
 1. The ear generated will be locate in eplmp-server/eplmp-server-ear/target/
