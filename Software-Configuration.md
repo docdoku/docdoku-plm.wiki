@@ -63,9 +63,9 @@ You can deploy some plugins in DocDokuPLM 2.5. Copy them to the autodeploy folde
 
 Plugins available:
 
-* docdoku-plm/converter-all/converter-all-ear/target/converter-all-ear-2.5-SNAPSHOT.ear
-* docdoku-plm/converter-dae/converter-dae-ear/target/converter-dae-ear-2.5-SNAPSHOT.ear
-* docdoku-plm/converter-ifc/converter-ifc-ear/target/converter-ifc-ear-2.5-SNAPSHOT.ear
+* docdoku-plm/converter-all/converter-all-ear/target/converter-all-ear-2.5.0.ear
+* docdoku-plm/converter-dae/converter-dae-ear/target/converter-dae-ear-2.5.0.ear
+* docdoku-plm/converter-ifc/converter-ifc-ear/target/converter-ifc-ear-2.5.0.ear
 * docdoku-plm/converter-obj/converter-obj-ear/target/converter-obj-ear-2.5-SNAPSHOT.ear
 * docdoku-plm/converter-step/converter-step-ear/target/converter-step-ear-2.5-SNAPSHOT.ear
 * docdoku-plm/importer-attributes/importer-attributes-ear/target/importer-attributes-ear-2.5-SNAPSHOT.ear
