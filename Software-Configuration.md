@@ -58,8 +58,7 @@ Then you must clone docdoku-plm repository and compile the new created directory
     git checkout 2.5.0
     mvn clean install
 
-
-You can deploy some plugins in DocDokuPLM 2.5.0 Copy them to the autodeploy folder, or with asadmin command.
+You can deploy some plugins in DocDokuPLM 2.5.0 Copy them to the autodeploy folder({payara install dir}/glassfish/domains/<domain_name>/autodeploy), or with asadmin command.
 
 Plugins available:
 
