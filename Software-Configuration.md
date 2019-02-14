@@ -4,7 +4,7 @@ Once the prerequisite software have been [installed](Installation-Guide), it's t
 
 You can either build the EAR from source or you can download it from [DocDokuPLM website](http://www.docdokuplm.com/development-zone/) and jump to the configuration part.
 
-## Build for DocDokuPLM 2.5 version
+## Build for DocDokuPLM 2.5.X version
 
 To build the software you will need few more software.
 * [Maven](http://maven.apache.org/): Don't forget to set the MAVEN_HOME environment variable.
@@ -18,13 +18,18 @@ First, execute those commands line in a shell
 
     git clone https://github.com/polarsys/eplmp.git
     cd eplmp
-    mvn clean install
+    git checkout remotes/origin/develop
+    mvn install
+    cd ..
 
 Then, from the docdokuplm root directory,which shall recovered from the dedicated git directory do the following commande line
 
+    git clone https://github.com/docdoku/docdoku-plm
+    cd docdoku-plm
+    git checkout remotes/origin/develop
     mvn install 
 
-## Deployment for DocDokuPLM 2.5.0 version
+## Deployment for DocDokuPLM 2.5.X version
 
 First if you don't have payara server, download it from the following URL  [(fish.payara.distributions:payara:4.1.2.181)](http://search.maven.org/remotecontent?filepath=fish/payara/distributions/payara/4.1.2.181/payara-4.1.2.181.zip). Unzip it and create a domain as describe [here](Installation-Guide#payara-configuration).
 
@@ -47,7 +52,7 @@ First you must clone eplmp repository and compile the new created directory with
 
     git clone https://github.com/polarsys/eplmp.git
     cd eplmp
-    git checkout 2.5.0
+    git checkout remotes/origin/develop
     mvn clean install
     cd ..
 
@@ -55,7 +60,7 @@ Then you must clone docdoku-plm repository and compile the new created directory
   
     git clone https://github.com/docdoku/docdoku-plm
     cd docdoku-plm
-    git checkout 2.5.0
+    git checkout remotes/origin/develop
     mvn clean install
 
 You can deploy some plugins in DocDokuPLM 2.5.0. Copy them to the autodeploy folder ({payara install dir}/glassfish/domains/<domain_name>/autodeploy), or with asadmin command.
