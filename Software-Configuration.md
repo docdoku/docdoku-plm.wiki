@@ -26,7 +26,7 @@ Then, from the docdokuplm root directory,which shall recovered from the dedicate
 
     git clone https://github.com/docdoku/docdoku-plm
     cd docdoku-plm
-    git checkout remotes/origin/develop
+    git checkout remotes/origin/dev
     mvn install 
 
 ## Deployment for DocDokuPLM 2.5.X version
