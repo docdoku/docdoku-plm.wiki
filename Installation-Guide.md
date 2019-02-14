@@ -81,7 +81,7 @@ Note also that default MySQL port is `3306`, but you may have another configurat
 
     port = 8889
 
-For MySQL 8.0:
+For MySQL 8.0, you have to add this additional parameter:
    
     useSSL = false
 
