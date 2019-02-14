@@ -14,7 +14,7 @@ To build the software you will need few more software.
 2. EPLMP must be built before docdokuplm
 
 ### Build Process
-First, execute those commands line in a shell in order to recover and build EPLMP :
+First, execute these commands lines in a shell in order to recover and build EPLMP :
 
     git clone https://github.com/polarsys/eplmp.git
     cd eplmp
