@@ -121,7 +121,7 @@ One JNDI Custom Resource need to be created in `Resources / JNDI / Custom Resour
 
 IMPORTANT: 
 * This JNDI resource has to be defined for the application to start
-* At least one of these properties have to be set at "true" to allow authentifacation
+* At least one of these properties have to be set at "true" to allow authentication
 
 Then some entries need to be added as additional properties:
 
