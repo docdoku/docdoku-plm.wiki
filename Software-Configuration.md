@@ -48,28 +48,13 @@ By default, the port is 8080, but you can change it from there: Configurations >
 
 #### Plugins
 
-First you must clone eplmp repository and compile the new created directory with the good version (2.5.0) 
-
-    git clone https://github.com/polarsys/eplmp.git
-    cd eplmp
-    git checkout remotes/origin/develop
-    mvn clean install
-    cd ..
-
-Then you must clone docdoku-plm repository and compile the new created directory with the same version as eplmp
-  
-    git clone https://github.com/docdoku/docdoku-plm
-    cd docdoku-plm
-    git checkout remotes/origin/develop
-    mvn clean install
-
-You can deploy some plugins in DocDokuPLM 2.5.0. Copy them to the autodeploy folder ({payara install dir}/glassfish/domains/<domain_name>/autodeploy), or with asadmin command.
+You can deploy some plugins in DocDokuPLM 2.5.X. Copy them to the autodeploy folder ({payara install dir}/glassfish/domains/<domain_name>/autodeploy), or with asadmin command.
 
 Plugins available:
 
-* docdoku-plm/converter-all/converter-all-ear/target/converter-all-ear-2.5.0.ear
-* docdoku-plm/converter-dae/converter-dae-ear/target/converter-dae-ear-2.5.0.ear
-* docdoku-plm/converter-ifc/converter-ifc-ear/target/converter-ifc-ear-2.5.0.ear
-* docdoku-plm/converter-obj/converter-obj-ear/target/converter-obj-ear-2.5.0.ear
-* docdoku-plm/converter-step/converter-step-ear/target/converter-step-ear-2.5.0.ear
-* docdoku-plm/importer-attributes/importer-attributes-ear/target/importer-attributes-ear-2.5.0.ear
+* docdoku-plm/converter-all/converter-all-ear/target/converter-all-ear-2.5.X.ear
+* docdoku-plm/converter-dae/converter-dae-ear/target/converter-dae-ear-2.5.X.ear
+* docdoku-plm/converter-ifc/converter-ifc-ear/target/converter-ifc-ear-2.5.X.ear
+* docdoku-plm/converter-obj/converter-obj-ear/target/converter-obj-ear-2.5.X.ear
+* docdoku-plm/converter-step/converter-step-ear/target/converter-step-ear-2.5.X.ear
+* docdoku-plm/importer-attributes/importer-attributes-ear/target/importer-attributes-ear-2.5.X.ear
