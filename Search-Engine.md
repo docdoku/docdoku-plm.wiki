@@ -1,13 +1,13 @@
-DocDokuPLM Indexer use the Elasticsearch Java API. To search file or part, you’ll have to use ElasticSearch.
+DocDokuPLM Indexer relies on Elasticsearch to search file or part.
 
 ## Download and Install
 
-Elasticsearch can be downloaded directly from their [site](https://www.elastic.co/downloads/elasticsearch) in zip, tar.gz, deb, or rpm packages. Choose the latest 5.x version.
-You can extract the archive file in a repertory and start using ElasticSearch.
-For linux plateform, prefer DEB packages or RPM packages. This includes installing an init script at /etc/init.d/elasticsearch which starts Elasticsearch on boot. 
+Elasticsearch can be downloaded directly from their [site](https://www.elastic.co/downloads/elasticsearch) in zip, tar.gz, deb, or rpm packages. Choose the latest 6.x version.
+ 
+For Linux OS, prefer DEB packages or RPM packages that come with start/stop scripts.
 
 ## Launch
 
-If you install ElasticSearch with DEB or RPM use $`sudo service elasticsearch start` and $`sudo service elasticsearch stop` to launch and stop elasticsearch. (You can automate the elasticsearch launch on debian OS with $`sudo update-rc.d elasticsearch defaults`.)
+If you installed Elasticsearch with DEB or RPM use $`sudo service elasticsearch start` and $`sudo service elasticsearch stop` to launch and stop the server.
 
-Else you can run $`ELASTICSEARCH_HOME/bin/elasticsearch`.
+For a zip based installation, just run $`ELASTICSEARCH_HOME/bin/elasticsearch`.
