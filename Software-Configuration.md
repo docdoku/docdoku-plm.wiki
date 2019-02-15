@@ -10,8 +10,8 @@ To build the software you will need few more software.
 * [Maven](http://maven.apache.org/): Don't forget to set the MAVEN_HOME environment variable.
 
 ### Note
-1. The ear generated ("eplmp-server-ear.ear") will be located in eplmp/eplmp-server/eplmp-server-ear/target
-2. EPLMP must be built before docdokuplm
+1. The ear generated ("eplmp-server-ear.ear") will be located in the directory: eplmp/eplmp-server/eplmp-server-ear/target
+2. EPLMP must be built before docdokuplm. There is an unilateral dependence between docdokuplm and EPLMP: docdokuplm needs EPLMP to compile. 
 
 ### Build Process
 First, execute these commands lines in a shell in order to recover and build EPLMP :
