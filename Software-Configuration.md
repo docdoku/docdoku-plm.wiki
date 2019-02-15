@@ -27,6 +27,7 @@ Then, you can recover and build docdokuplm using the following command lines :
     cd docdoku-plm
     git checkout remotes/origin/dev
     mvn install
+    cd ../eplmp/eplmp-server/eplmp-server-ear/target/cd docdoku-plm
 
 Now check in directory eplmp/eplmp-server/eplmp-server-ear/target if eplmp-server-ear.ear file is present.
 
