@@ -11,7 +11,7 @@ To build the software you will need few more software.
 
 ### Note
 1. An Enterprise Application aRchive (ear) named eplmp-server-ear.ear will be generated.
-2. EPLMP must be built before docdokuplm. EPLMP must be created before docdokuplm. There is a one-way dependency between docdokuplm and EPLMP: docdokuplm needs compiled file archives (.jar) from EPLMP to compile.
+2. EPLMP must be built before docdokuplm. EPLMP must be created before docdokuplm. There is a one-way dependency between docdokuplm and EPLMP: docdokuplm needs some compiled files archives (.jar) from EPLMP to compile.
 ### Build Process
 First, execute these commands lines in a shell in order to recover and build EPLMP :
 
