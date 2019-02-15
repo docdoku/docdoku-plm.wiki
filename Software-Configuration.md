@@ -6,7 +6,7 @@ You can either build the EAR from source or you can download it from [DocDokuPLM
 
 ## Build for DocDokuPLM 2.5.X version
 
-To build the software you will need few more software.
+To build the software you will need a specific build automation tool called MAVEN.
 * [Maven](http://maven.apache.org/): Don't forget to set the MAVEN_HOME environment variable.
 
 ### Note
