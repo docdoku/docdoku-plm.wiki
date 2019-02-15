@@ -50,7 +50,7 @@ By default, the port is 8080, but you can change it from there: Configurations >
 
 #### Plugins
 
-You can deploy some plugins. A plugin is an ear file. Copy the ear plug-in file to the autodeploy folder  ({payara install dir}/glassfish/domains/<domain_name>/autodeploy), or use asadmin command.
+You can deploy some plugins. A plugin is an ear file. Copy the ear file corresponding to the plug-in to the autodeploy folder  ({payara install dir}/glassfish/domains/<domain_name>/autodeploy), or use asadmin command.
 
 Plugins available:
 
