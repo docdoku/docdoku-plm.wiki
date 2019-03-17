@@ -81,9 +81,11 @@ Note also that default MySQL port is `3306`, but you may have another configurat
 
     port = 8889
 
-For MySQL 8.0, you have to add this additional parameter:
+For MySQL 8.0, you may have to add these additional parameters:
    
     useSSL = false
+    allowPublicKeyRetrieval = true
+    serverTimeZone = UTC //or another time zone
 
 Finally, save and check your configuration by clicking on `Ping`. 
 
