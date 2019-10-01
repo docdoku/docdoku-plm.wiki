@@ -13,7 +13,7 @@ Don't forget to set the MAVEN_HOME environment variable.
 1. An enterprise application archive (ear) named "eplmp-server-ear.ear" will be generated.
 2. EPLMP must be built before docdokuplm. There is a one-way dependency between docdokuplm and EPLMP: docdokuplm needs some compiled files archives (.jar) from EPLMP to compile.
 ### Build Process
-First, execute these commands lines in a shell in order to recover and build EPLMP :
+First, execute these commands lines in a shell in order to build EPLMP:
 
     git clone https://github.com/polarsys/eplmp.git
     cd eplmp
@@ -21,7 +21,7 @@ First, execute these commands lines in a shell in order to recover and build EPL
     mvn install
     cd ..
 
-Then, you can recover and build docdokuplm using the following command lines :
+Then, you can proceed and build docdokuplm using the following command lines:
 
     git clone https://github.com/docdoku/docdoku-plm
     cd docdoku-plm
